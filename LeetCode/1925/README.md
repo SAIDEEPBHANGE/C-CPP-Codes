@@ -8,21 +8,23 @@ Example: `n=5`: `(3,4,5)` and `(4,3,5)` → answer `2`. For `n=4`, no hypotenuse
 ## Pattern clues
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | two legs determine square sum | nested enumeration |
+>
+> | Clue                                    | Pattern                  |
+> | --------------------------------------- | ------------------------ |
+> | two legs determine square sum           | nested enumeration       |
 > | repeated perfect-square membership test | precompute square lookup |
-> | values bounded by n | boolean table |
+> | values bounded by n                     | boolean table            |
 
 ## Approaches
 
 > **मराठी:** सोप्या उपायापासून सुरुवात करा आणि constraints नुसार योग्य optimization निवडा.
-> | Method | Status | Cost |
-> |---|---|---|
-> | Precompute squares and test all `(a,b)` | Source method, `O(n²)` time, `O(n²)` space |
-> | Triple loops over `(a,b,c)` | Correct brute force `O(n³)` / `O(1)` |
-> | Floating-point sqrt for each sum | Possible; rounding/integer checks needed |
-> | Count only `a<b` | Incorrect for ordered-leg count; would halve answers |
+>
+> | Method                                  | Status                                               | Cost |
+> | --------------------------------------- | ---------------------------------------------------- | ---- |
+> | Precompute squares and test all `(a,b)` | Source method, `O(n²)` time, `O(n²)` space           |
+> | Triple loops over `(a,b,c)`             | Correct brute force `O(n³)` / `O(1)`                 |
+> | Floating-point sqrt for each sum        | Possible; rounding/integer checks needed             |
+> | Count only `a<b`                        | Incorrect for ordered-leg count; would halve answers |
 
 ## Flowchart
 

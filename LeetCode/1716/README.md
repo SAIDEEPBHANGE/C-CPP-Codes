@@ -8,20 +8,22 @@ Example: `n=10`: first week `1+2+...+7=28`; पुढील Mondayपासू�
 ## Pattern clues
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | weekly schedule repeats with incrementing start | arithmetic series |
-> | complete 7-day blocks plus remainder | quotient/remainder decomposition |
-> | at most six leftover days | constant-time tail loop |
+>
+> | Clue                                            | Pattern                          |
+> | ----------------------------------------------- | -------------------------------- |
+> | weekly schedule repeats with incrementing start | arithmetic series                |
+> | complete 7-day blocks plus remainder            | quotient/remainder decomposition |
+> | at most six leftover days                       | constant-time tail loop          |
 
 ## Approaches
 
 > **मराठी:** सोप्या उपायापासून सुरुवात करा आणि constraints नुसार योग्य optimization निवडा.
-> | Method | Status | Cost |
-> |---|---|---|
-> | Simulate every day | Correct, `O(n)` time / `O(1)` space |
-> | Full weeks arithmetic sum + leftover loop | Selected, `O(1)` time / `O(1)` space |
-> | Multiply `n` by average deposit | Incorrect; weekly reset changes progression |
+>
+> | Method                                    | Status                                      | Cost |
+> | ----------------------------------------- | ------------------------------------------- | ---- |
+> | Simulate every day                        | Correct, `O(n)` time / `O(1)` space         |
+> | Full weeks arithmetic sum + leftover loop | Selected, `O(1)` time / `O(1)` space        |
+> | Multiply `n` by average deposit           | Incorrect; weekly reset changes progression |
 
 ## Flowchart
 
@@ -40,7 +42,7 @@ Full week `q` ची बेरीज `28+7q`; partial week पुढील Monda
 `totalMoney` `fullWeeks=n/7`, `remainingDays=n%7` काढतो. Full weeksचा sum `28*w + 7*w*(w-1)/2`; पुढचा Monday `1+w` पासून remainderपर्यंत values add. `main` उदाहरणांसाठी method call करतो.
 Dry run (`n=10`, `w=1`, remainder `3`):
 | Part | Calculation | Sum |
-|---|---|---:|
+| ------------ | ----------- | --: |
 | Week 0 | `1+...+7` | 28 |
 | Partial week | `8+9+10` | 27 |
 | Total | `28+27` | 55 |

@@ -8,21 +8,23 @@ Example: `n=3 (11₂)` → `11→01→00`, answer `2`. `n=6 (110₂)` → answer
 ## Pattern clues
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | Gray-code-like restricted bit transitions | inverse Gray-code transform |
-> | answer grows from high bits down | prefix XOR / bit manipulation |
-> | direct state BFS branches exponentially | exploit mathematical bit structure |
+>
+> | Clue                                      | Pattern                            |
+> | ----------------------------------------- | ---------------------------------- |
+> | Gray-code-like restricted bit transitions | inverse Gray-code transform        |
+> | answer grows from high bits down          | prefix XOR / bit manipulation      |
+> | direct state BFS branches exponentially   | exploit mathematical bit structure |
 
 ## Approaches
 
 > **मराठी:** सोप्या उपायापासून सुरुवात करा आणि constraints नुसार योग्य optimization निवडा.
-> | Method | Status | Cost |
-> |---|---|---|
-> | XOR with successive right shifts | Selected, correct `O(log n)` time, `O(1)` space |
-> | BFS over all reachable states | Correct for tiny `n`, exponential states |
-> | Count set bits / popcount | Incorrect; operation count is not Hamming weight |
-> | Greedy clear low bit each step | Incorrect unless move legality is modelled exactly |
+>
+> | Method                           | Status                                             | Cost |
+> | -------------------------------- | -------------------------------------------------- | ---- |
+> | XOR with successive right shifts | Selected, correct `O(log n)` time, `O(1)` space    |
+> | BFS over all reachable states    | Correct for tiny `n`, exponential states           |
+> | Count set bits / popcount        | Incorrect; operation count is not Hamming weight   |
+> | Greedy clear low bit each step   | Incorrect unless move legality is modelled exactly |
 
 ## Flowchart
 
@@ -42,11 +44,11 @@ Each iteration highest remaining prefix contribution XOR करून resultल�
 `minimumOneBitOperations` मध्ये `mask=n`; प्रत्येक loop `mask >>= 1`, नंतर `n ^= mask`. हे `n ^ (n>>1) ^ (n>>2) ...` म्हणजे Gray codeचे inverse prefix XOR. Sourceमध्ये फक्त हाच method आहे; `main` काही sample values print करतो.
 Dry run (`n=6`, binary `110`):
 | mask before | mask after shift | n after XOR |
-|---:|---:|---:|
+| ----------: | ---------------: | ----------: |
 | `110` | `011` | `101` |
 | `011` | `001` | `100` |
 | `001` | `000` | `100` |
-Answer `4`.
+| Answer `4`. |
 
 ## Edge cases
 

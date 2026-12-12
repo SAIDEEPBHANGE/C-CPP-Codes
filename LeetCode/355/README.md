@@ -16,11 +16,12 @@ Source: `355.cpp` (`Twitter` design class and demo `main`).
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is a design/stream-merge problem: many individually sorted tweet histories, request only the global top 10.
-> | Need | Pattern |
-> |---|---|
+>
+> | Need                            | Pattern                |
+> | ------------------------------- | ---------------------- |
 > | Merge newest items across users | Max-heap / k-way merge |
-> | Maintain relationships | Hash set per user |
-> | Order posts independent of IDs | Monotonic timestamp |
+> | Maintain relationships          | Hash set per user      |
+> | Order posts independent of IDs  | Monotonic timestamp    |
 
 ## 4. Approaches
 
@@ -62,11 +63,12 @@ The heap contains only the next unreported post from each user's reverse-time st
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Event | Heap action | Feed |
-> |---|---|---|
-> | User 1 posts 5, then 3 | latest is `(2,1,1)` | — |
-> | User 2 followed; posts 6 | seed `(3,2,0),(2,1,1)` | — |
-> | Pop 6, then 3, then 5 | advance user 1 after 3 | `[6,3,5]` |
+>
+> | Event                    | Heap action            | Feed      |
+> | ------------------------ | ---------------------- | --------- |
+> | User 1 posts 5, then 3   | latest is `(2,1,1)`    | —         |
+> | User 2 followed; posts 6 | seed `(3,2,0),(2,1,1)` | —         |
+> | Pop 6, then 3, then 5    | advance user 1 after 3 | `[6,3,5]` |
 
 ## 9. Complexity
 

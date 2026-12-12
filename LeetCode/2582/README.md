@@ -20,10 +20,11 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **periodic motion / modular arithmetic**.
-> | Quantity | Meaning |
-> |---|---|
-> | `n-1` | Seconds to travel one direction |
-> | `2*(n-1)` | Full out-and-back cycle |
+>
+> | Quantity       | Meaning                           |
+> | -------------- | --------------------------------- |
+> | `n-1`          | Seconds to travel one direction   |
+> | `2*(n-1)`      | Full out-and-back cycle           |
 > | `time % cycle` | Position within the current cycle |
 
 ## 4. Approaches
@@ -71,12 +72,13 @@ Dry run मध्ये पूर्ण फेरीतील phase वरून
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > `n=4,time=5`: cycle `6`, phase `5`. Since `5<4` is false, position = `4-(5-3)=2`.
+>
 > | Time | Phase | Person |
-> |---:|---:|---:|
-> | 0 | 0 | 1 |
-> | 3 | 3 | 4 |
-> | 5 | 5 | 2 |
-> | 6 | 0 | 1 |
+> | ---: | ----: | -----: |
+> |    0 |     0 |      1 |
+> |    3 |     3 |      4 |
+> |    5 |     5 |      2 |
+> |    6 |     0 |      1 |
 
 ## 9. Complexity
 

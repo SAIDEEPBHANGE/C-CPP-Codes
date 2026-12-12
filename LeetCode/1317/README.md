@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is a **bounded search with a digit predicate**.
-> | Task | Technique |
-> |---|---|
-> | Enumerate decompositions | Try `i` from 1 to `n-1` |
-> | Check no zero digits | Decimal string search |
-> | Need any valid answer | Stop at first valid split |
+>
+> | Task                     | Technique                 |
+> | ------------------------ | ------------------------- |
+> | Enumerate decompositions | Try `i` from 1 to `n-1`   |
+> | Check no zero digits     | Decimal string search     |
+> | Need any valid answer    | Stop at first valid split |
 
 ## 4. Approaches
 
@@ -74,10 +75,11 @@ Dry run मध्ये प्रत्येक उमेदवार आणि
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > For `n=11`:
-> | `i` | `n-i` | Contains zero? | Result |
-> |---:|---:|---|---|
-> | 1 | 10 | Yes | Continue |
-> | 2 | 9 | No | Return `[2,9]` |
+>
+> | `i` | `n-i` | Contains zero? | Result         |
+> | --: | ----: | -------------- | -------------- |
+> |   1 |    10 | Yes            | Continue       |
+> |   2 |     9 | No             | Return `[2,9]` |
 
 ## 9. Complexity
 

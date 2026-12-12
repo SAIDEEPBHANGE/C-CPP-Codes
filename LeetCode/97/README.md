@@ -31,7 +31,7 @@ Ask: What positions have been consumed? Which target character must be matched n
 3. **Tabulation:** `dp[i][j]` means first `i` chars of `s1` and first `j` chars of `s2` form first `i+j` chars of `s3`.
 4. **Space optimization (provided final):** Keep one row; `dp[j]` before update is from previous `s1` row, `dp[j-1]` is current row.
    | Approach | Time | Space | Pros | Cons |
-   |---|---:|---:|---|---|
+   | ----------- | ---------------------------: | -------------------: | ---------------- | ------------------------- |
    | Recursion | Exponential O(2^(m+n)) bound | O(m+n) stack | Direct choices | Repeated states |
    | Memoization | O(mn) | O(mn)+stack | Natural top-down | Recursion overhead |
    | Tabulation | O(mn) | O(mn) | Clear state grid | Full table |
@@ -76,7 +76,7 @@ Use `dp[i][j]`. The next target character is at index `i+j-1` for the state afte
 
 `s1="a", s2="b", s3="ab"`:
 | Step | Variables | Condition | Action | Result |
-|---|---|---|---|---|
+| ---- | ----------- | ------------------------------ | -------------------------- | --------------- |
 | 1 | `dp[0][0]` | No characters consumed | Initialize true | Start valid |
 | 2 | `i=1,j=0` | `s1[0]=='a' == s3[0]` | Take from `s1` | `dp[1][0]=true` |
 | 3 | `i=1,j=1` | Target index `1`; `s2[0]=='b'` | Transition from `dp[1][0]` | `dp[1][1]=true` |

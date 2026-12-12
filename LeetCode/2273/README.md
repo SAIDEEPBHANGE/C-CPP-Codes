@@ -14,11 +14,12 @@ Given words in order, remove a word if it is an anagram of the previous word in 
 ## 3. Pattern identification + cheat sheet
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | Compare adjacent words by anagram class | Canonical signature |
-> | Preserve first in each consecutive run | Scan and filter |
-> | Small words | Sort a copy as signature |
+>
+> | Clue                                    | Pattern                  |
+> | --------------------------------------- | ------------------------ |
+> | Compare adjacent words by anagram class | Canonical signature      |
+> | Preserve first in each consecutive run  | Scan and filter          |
+> | Small words                             | Sort a copy as signature |
 
 ## 4. Approaches
 

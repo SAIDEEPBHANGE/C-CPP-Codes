@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is a **sliding window with at most one zero**; window length minus one accounts for the required deletion.
-> | Window property | Interpretation |
-> |---|---|
-> | At most one zero | Deleting it leaves only ones |
-> | `right-left+1` | Window length |
-> | `right-left` | Kept length after one deletion |
+>
+> | Window property  | Interpretation                 |
+> | ---------------- | ------------------------------ |
+> | At most one zero | Deleting it leaves only ones   |
+> | `right-left+1`   | Window length                  |
+> | `right-left`     | Kept length after one deletion |
 
 ## 4. Approaches
 
@@ -75,12 +76,13 @@ Dry run मध्ये जास्तीत जास्त एक zero अस
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > For `[1,1,0,1]`:
+>
 > | Right index | Window after shrink | Zeros | `right-left` |
-> |---:|---|---:|---:|
-> | 0 | `[1]` | 0 | 0 |
-> | 1 | `[1,1]` | 0 | 1 |
-> | 2 | `[1,1,0]` | 1 | 2 |
-> | 3 | `[1,1,0,1]` | 1 | 3 |
+> | ----------: | ------------------- | ----: | -----------: |
+> |           0 | `[1]`               |     0 |            0 |
+> |           1 | `[1,1]`             |     0 |            1 |
+> |           2 | `[1,1,0]`           |     1 |            2 |
+> |           3 | `[1,1,0,1]`         |     1 |            3 |
 
 ## 9. Complexity
 

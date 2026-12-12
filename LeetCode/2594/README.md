@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **binary search on the answer** with a monotonic feasibility predicate.
-> | Candidate time `T` | Capacity per mechanic `r` |
-> |---|---|
-> | Feasible cars | `floor(sqrt(T/r))` |
-> | Predicate | total capacity `>= cars` |
-> | Search direction | Feasible -> try smaller; infeasible -> larger |
+>
+> | Candidate time `T` | Capacity per mechanic `r`                     |
+> | ------------------ | --------------------------------------------- |
+> | Feasible cars      | `floor(sqrt(T/r))`                            |
+> | Predicate          | total capacity `>= cars`                      |
+> | Search direction   | Feasible -> try smaller; infeasible -> larger |
 
 ## 4. Approaches
 
@@ -74,11 +75,12 @@ Dry run मध्ये वेळेवर binary search करून प्र�
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > Ranks `[4,2,3]`, `cars=10`; upper bound is `2*10²=200`.
-> | Time candidate | Capacities `(r=4,2,3)` | Total | Decision |
-> |---:|---|---:|---|
-> | 100 | 5, 7, 5 | 17 | feasible; search lower |
-> | 50 | 3, 5, 4 | 12 | feasible; search lower |
-> | 25 | 2, 3, 2 | 7 | infeasible; search higher |
+>
+> | Time candidate | Capacities `(r=4,2,3)` | Total | Decision                  |
+> | -------------: | ---------------------- | ----: | ------------------------- |
+> |            100 | 5, 7, 5                |    17 | feasible; search lower    |
+> |             50 | 3, 5, 4                |    12 | feasible; search lower    |
+> |             25 | 2, 3, 2                |     7 | infeasible; search higher |
 
 ## 9. Complexity
 

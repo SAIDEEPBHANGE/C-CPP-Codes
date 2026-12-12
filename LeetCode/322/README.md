@@ -91,11 +91,11 @@ Output: 2
 - Cons: amount मोठा असेल तर memory/time amount वर अवलंबून.
 - Code: `coinChangeDP`.
   | Approach | Time | Space | Pros | Cons |
-  |---|---:|---:|---|---|
+  | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------: | --------------: | ------------------------------ | -------------------------------- |
   | DFS brute force | Exponential | Recursion depth | Choices समजायला सोपे | Repeated subproblems, slow |
   | BFS on amounts | `O(amount*C)` | `O(amount)` | Minimum coin count = BFS level | Queue/visited memory |
   | Bottom-up DP | `O(amount*C)` | `O(amount)` | Standard, direct recurrence | मोठ्या amount साठी resource-heavy |
-  **Greedy** काही canonical coin systems मध्ये चालतो, पण arbitrary denominations साठी logically safe नाही. उदाहरण `[1,3,4]`, amount `6`: largest-first `4+1+1` म्हणजे 3 coins; optimum `3+3` म्हणजे 2. Brute force correct पण inefficient; DP/BFS हे constraints साठी स्वीकारार्ह.
+  | **Greedy** काही canonical coin systems मध्ये चालतो, पण arbitrary denominations साठी logically safe नाही. उदाहरण `[1,3,4]`, amount `6`: largest-first `4+1+1` म्हणजे 3 coins; optimum `3+3` म्हणजे 2. Brute force correct पण inefficient; DP/BFS हे constraints साठी स्वीकारार्ह. |
 
 ## 5. Flowchart
 
@@ -143,7 +143,7 @@ Amount `x` साठी आधीचे छोटे amounts compute झाल�
 
 Input: `coins=[1,2,5]`, `amount=6`
 | Step | Variables | Condition | Action | Result |
-|---:|---|---|---|---|
+| ---------------------------------------------------------------------------------------------: | ------------------------ | --------------------- | --------------------------- | ----------------- |
 | 1 | `dp[0]=0`, बाकी sentinel | Initialize | Amount zero ला zero coins | `[0,∞,∞,∞,∞,∞,∞]` |
 | 2 | `x=1` | Coins `1` fit | `dp[1]=dp[0]+1` | `dp[1]=1` |
 | 3 | `x=2` | Coins `1`,`2` fit | Best `1+1` coin or `2` coin | `dp[2]=1` |
@@ -151,7 +151,7 @@ Input: `coins=[1,2,5]`, `amount=6`
 | 5 | `x=4` | Coins `1`,`2` fit | `dp[3]+1=3`, `dp[2]+1=2` | `dp[4]=2` |
 | 6 | `x=5` | Coin `5` fits | `dp[0]+1=1` | `dp[5]=1` |
 | 7 | `x=6` | Coins `1`,`2`,`5` fit | Candidates `2`, `3`, `2` | `dp[6]=2` |
-Return `2`, for example `5+1` or `2+2+2`? लक्षात घ्या `2+2+2` मध्ये 3 coins; `dp[6]=2` हे `5+1` मुळे.
+| Return `2`, for example `5+1` or `2+2+2`? लक्षात घ्या `2+2+2` मध्ये 3 coins; `dp[6]=2` हे `5+1` मुळे. |
 
 ## 9. Complexity Analysis
 

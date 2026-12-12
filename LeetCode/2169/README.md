@@ -14,11 +14,12 @@ Given nonnegative `num1` and `num2`, repeatedly subtract the smaller from the la
 ## 3. Pattern identification + cheat sheet
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | Repeated subtraction of smaller | Euclidean algorithm |
-> | Many identical subtractions | Batch them with quotient |
-> | Stop at zero | Positive remainder loop |
+>
+> | Clue                            | Pattern                  |
+> | ------------------------------- | ------------------------ |
+> | Repeated subtraction of smaller | Euclidean algorithm      |
+> | Many identical subtractions     | Batch them with quotient |
+> | Stop at zero                    | Positive remainder loop  |
 
 ## 4. Approaches
 
@@ -52,11 +53,12 @@ flowchart TD
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | `a,b` before | Quotient added | Remainder, swap |
-> |---|---:|---|
-> | `18,12` | 1 | `(6,12)` → `(12,6)` |
-> | `12,6` | 2 | `(0,6)` → `(6,0)` |
-> Total `1+2=3`.
+>
+> | `a,b` before   | Quotient added | Remainder, swap     |
+> | -------------- | -------------: | ------------------- |
+> | `18,12`        |              1 | `(6,12)` → `(12,6)` |
+> | `12,6`         |              2 | `(0,6)` → `(6,0)`   |
+> | Total `1+2=3`. |
 
 ## 9. Complexity
 

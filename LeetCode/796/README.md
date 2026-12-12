@@ -16,11 +16,12 @@ Source: `796.cpp`; concatenation/search, manual shifts, and deque variants.
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > All rotations are cyclic substrings of `s+s`.
-> | Clue | Pattern |
-> |---|---|
-> | Circular shift matching | Concatenate string with itself |
-> | Need exact rotation | Equal lengths + substring search |
-> | Compare explicit shifts | Modular indexing / KMP |
+>
+> | Clue                    | Pattern                          |
+> | ----------------------- | -------------------------------- |
+> | Circular shift matching | Concatenate string with itself   |
+> | Need exact rotation     | Equal lengths + substring search |
+> | Compare explicit shifts | Modular indexing / KMP           |
 
 ## 4. Approaches
 
@@ -60,10 +61,11 @@ The doubled string contains every cyclic starting position.
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Input | Doubled string | Match? |
-> |---|---|---|
-> | `s=abcde`, `goal=cdeab` | `abcdeabcde` | yes |
-> | `s=abcde`, `goal=abced` | `abcdeabcde` | no |
+>
+> | Input                   | Doubled string | Match? |
+> | ----------------------- | -------------- | ------ |
+> | `s=abcde`, `goal=cdeab` | `abcdeabcde`   | yes    |
+> | `s=abcde`, `goal=abced` | `abcdeabcde`   | no     |
 
 ## 9. Complexity
 

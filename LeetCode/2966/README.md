@@ -13,7 +13,7 @@ Partition all numbers into groups of three so each group's maximum minus minimum
 
 Sort then greedily form consecutive fixed-size groups. हा मुख्य pattern आहे.
 | Clue | What it suggests |
-|---|---|
+| ------------------------------------------------------------------------ | ----------------------------------------------------------- |
 | Output depends on sort then greedily form consecutive fixed-size groups. | Keep only the relevant state; avoid unrelated recomputation |
 | Need to preserve the stated condition | State an invariant before coding |
 | Input scan/order matters | Update once per item and test boundaries |
@@ -53,10 +53,11 @@ Flow समजताना decision condition आणि update invariant शी 
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Step | State / action |
-> |---:|---|
-> | 1 | Sorted `[1,3,4,8,9,10]`: group `[1,3,4]`, range 3 |
-> | 2 | if `k=3` keep it. Next `[8,9,10]`, range 2. Output has two triples. |
+>
+> | Step | State / action                                                      |
+> | ---: | ------------------------------------------------------------------- |
+> |    1 | Sorted `[1,3,4,8,9,10]`: group `[1,3,4]`, range 3                   |
+> |    2 | if `k=3` keep it. Next `[8,9,10]`, range 2. Output has two triples. |
 
 ## 9. Complexity
 

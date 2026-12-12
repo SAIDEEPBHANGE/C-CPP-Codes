@@ -17,11 +17,12 @@ Source: `840.cpp`; brute and center/count optimized validators.
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > Fixed-size window enumeration + small-domain validation.
-> | Clue | Pattern |
-> |---|---|
-> | Every 3×3 placement | Sliding/fixed window |
-> | Values constrained to 1..9 | Frequency/seen array |
-> | Rows, cols, diagonals | Direct constant-size checks |
+>
+> | Clue                       | Pattern                     |
+> | -------------------------- | --------------------------- |
+> | Every 3×3 placement        | Sliding/fixed window        |
+> | Values constrained to 1..9 | Frequency/seen array        |
+> | Rows, cols, diagonals      | Direct constant-size checks |
 
 ## 4. Approaches
 
@@ -64,12 +65,13 @@ Check bounds before validating each candidate; only positions with `r+2 < rows` 
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Check on Lo Shu window | Result |
-> |---|---|
-> | Center is 5 | pass |
-> | Values 1..9 each appear once | pass |
-> | Three rows and columns total 15 | pass |
-> | Two diagonals total 15 | pass; count +1 |
+>
+> | Check on Lo Shu window          | Result         |
+> | ------------------------------- | -------------- |
+> | Center is 5                     | pass           |
+> | Values 1..9 each appear once    | pass           |
+> | Three rows and columns total 15 | pass           |
+> | Two diagonals total 15          | pass; count +1 |
 
 ## 9. Complexity
 

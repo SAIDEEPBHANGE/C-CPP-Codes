@@ -16,11 +16,12 @@ Source: `812.cpp`; `largestTriangleArea(vector<vector<int>>& points)`.
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > Small point sets and an objective over triples call for exhaustive combination enumeration plus a constant-time geometric formula.
-> | Need | Pattern |
-> |---|---|
-> | Select 3 distinct points | 3 nested loops |
+>
+> | Need                      | Pattern                  |
+> | ------------------------- | ------------------------ |
+> | Select 3 distinct points  | 3 nested loops           |
 > | Triangle from coordinates | Shoelace / cross product |
-> | Maximum over candidates | Running maximum |
+> | Maximum over candidates   | Running maximum          |
 
 ## 4. Approaches
 
@@ -62,10 +63,11 @@ Index ordering `i<j<k` visits every unordered triple exactly once.
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Points | Determinant magnitude | Area |
-> |---|---:|---:|
-> | `(0,0),(0,1),(1,0)` | 1 | 0.5 |
-> | `(0,0),(1,1),(2,2)` | 0 | 0 |
+>
+> | Points              | Determinant magnitude | Area |
+> | ------------------- | --------------------: | ---: |
+> | `(0,0),(0,1),(1,0)` |                     1 |  0.5 |
+> | `(0,0),(1,1),(2,2)` |                     0 |    0 |
 
 ## 9. Complexity
 

@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **minimum feasible value + monotonic adjustability**.
-> | Array property | Minimum achievable sum |
-> |---|---|
-> | Sum of nonzeros `S`, zeros `z` | `S+z` |
-> | Has a zero | Can increase minimum by any nonnegative amount |
-> | No zeros | Sum is fixed |
+>
+> | Array property                 | Minimum achievable sum                         |
+> | ------------------------------ | ---------------------------------------------- |
+> | Sum of nonzeros `S`, zeros `z` | `S+z`                                          |
+> | Has a zero                     | Can increase minimum by any nonnegative amount |
+> | No zeros                       | Sum is fixed                                   |
 
 ## 4. Approaches
 
@@ -71,11 +72,12 @@ Dry run मध्ये प्रत्येक शून्याला आध
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > Array 1 `[1,2,3,0]`: minimum sum 7, one zero. Array 2 `[5,4]`: fixed sum 9.
-> | Array | Minimum | Can increase? |
-> |---|---:|---|
-> | 1 | 7 | yes |
-> | 2 | 9 | no |
-> The first array can raise 7 to 9, so answer is 9.
+>
+> | Array                                             | Minimum | Can increase? |
+> | ------------------------------------------------- | ------: | ------------- |
+> | 1                                                 |       7 | yes           |
+> | 2                                                 |       9 | no            |
+> | The first array can raise 7 to 9, so answer is 9. |
 
 ## 9. Complexity
 

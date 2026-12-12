@@ -14,11 +14,12 @@ Support `change(index,number)` and `find(number)`. A change overwrites any exist
 ## 3. Pattern identification + cheat sheet
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Operation | Data structure |
-> |---|---|
-> | Overwrite by index | Index → current value map |
+>
+> | Operation                     | Data structure                 |
+> | ----------------------------- | ------------------------------ |
+> | Overwrite by index            | Index → current value map      |
 > | Find smallest index for value | Value → ordered set of indices |
-> | Remove stale association | Update both directions |
+> | Remove stale association      | Update both directions         |
 
 ## 4. Approaches
 

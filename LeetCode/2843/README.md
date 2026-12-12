@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **bounded enumeration + digit property check**.
-> | Check | Reason |
-> |---|---|
-> | Convert integer to string | Easy digit boundaries |
-> | Even string length | Required by definition |
-> | Sum each half | Compare digit totals |
+>
+> | Check                     | Reason                 |
+> | ------------------------- | ---------------------- |
+> | Convert integer to string | Easy digit boundaries  |
+> | Even string length        | Required by definition |
+> | Sum each half             | Compare digit totals   |
 
 ## 4. Approaches
 
@@ -77,11 +78,12 @@ Dry run मध्ये सम अंकसंख्या असलेल्य
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > For `1230`:
-> | Half | Digits | Sum |
-> |---|---|---:|
-> | Left | `1,2` | 3 |
-> | Right | `3,0` | 3 |
-> | Result | equal | counted |
+>
+> | Half   | Digits |     Sum |
+> | ------ | ------ | ------: |
+> | Left   | `1,2`  |       3 |
+> | Right  | `3,0`  |       3 |
+> | Result | equal  | counted |
 
 ## 9. Complexity
 

@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is a **fixed-width sliding window encoded as an integer bitmask**.
-> | Need | Technique |
-> |---|---|
-> | Window of `k` bits | Rolling binary value |
-> | Keep only last `k` bits | Mask `(1<<k)-1` |
-> | All possible codes | Need `2^k` distinct windows |
+>
+> | Need                    | Technique                   |
+> | ----------------------- | --------------------------- |
+> | Window of `k` bits      | Rolling binary value        |
+> | Keep only last `k` bits | Mask `(1<<k)-1`             |
+> | All possible codes      | Need `2^k` distinct windows |
 
 ## 4. Approaches
 
@@ -81,13 +82,14 @@ Dry run मध्ये rolling bit mask वापरून वेगवेग�
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > For `"0011", k=2`, windows:
-> | New bit | Rolling value | Window | New code? |
-> |---|---:|---|---|
-> | 0 | 0 | — | — |
-> | 0 | 0 | 00 | Yes |
-> | 1 | 1 | 01 | Yes |
-> | 1 | 3 | 11 | Yes |
-> Code `10` is missing, so false.
+>
+> | New bit                         | Rolling value | Window | New code? |
+> | ------------------------------- | ------------: | ------ | --------- |
+> | 0                               |             0 | —      | —         |
+> | 0                               |             0 | 00     | Yes       |
+> | 1                               |             1 | 01     | Yes       |
+> | 1                               |             3 | 11     | Yes       |
+> | Code `10` is missing, so false. |
 
 ## 9. Complexity
 

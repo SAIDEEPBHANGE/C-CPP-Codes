@@ -16,11 +16,12 @@ Source: `594.cpp`; `findLHS(vector<int>& nums)`.
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > When order is irrelevant and answer depends on equal-value counts, build a frequency map.
-> | Clue | Pattern |
-> |---|---|
-> | Duplicates contribute to length | Frequency counting |
-> | Difference exactly 1 | Pair keys `x` and `x+1` |
-> | Subsequence, not subarray | Input order can be ignored |
+>
+> | Clue                            | Pattern                    |
+> | ------------------------------- | -------------------------- |
+> | Duplicates contribute to length | Frequency counting         |
+> | Difference exactly 1            | Pair keys `x` and `x+1`    |
+> | Subsequence, not subarray       | Input order can be ignored |
 
 ## 4. Approaches
 
@@ -63,12 +64,13 @@ Same-value-only groups are skipped because their range is zero.
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
+>
 > | Key `x` | `freq[x]` | `freq[x+1]` | Candidate |
-> |---:|---:|---:|---:|
-> | 1 | 1 | 3 | 4 |
-> | 2 | 3 | 2 | 5 |
-> | 3 | 2 | absent | — |
-> | best | — | — | 5 |
+> | ------: | --------: | ----------: | --------: |
+> |       1 |         1 |           3 |         4 |
+> |       2 |         3 |           2 |         5 |
+> |       3 |         2 |      absent |         — |
+> |    best |         — |           — |         5 |
 
 ## 9. Complexity
 

@@ -40,7 +40,7 @@ Each iterationमध्ये exchanged empties आणि न exchange झाल
 दोन्ही source versions योग्य आहेत: `SolutionOriginal::numWaterBottles` आणि `SolutionOptimized::numWaterBottles`. `Result/totalDrank` हे आतापर्यंत प्यायलेल्या bottlesचे total; `numBottles/bottles` म्हणजे सध्याचे empties. `getFilled = bottles / numExchange`; remainder पुढच्या roundला carry होतो. `main` अनेक input pairs वर दोन्ही outputs तुलना करतो.
 Dry run (`9,3`):
 | Round | Empties before | New full | Remainder | Total drank |
-|---|---:|---:|---:|---:|
+| ----- | -------------: | -------: | --------: | ----------: |
 | Start | 9 | — | — | 9 |
 | 1 | 9 | 3 | 0 | 12 |
 | 2 | 3 | 1 | 0 | 13 |

@@ -16,7 +16,7 @@ Source: `396.cpp`; includes `maxRotateFunctionBrute` and `maxRotateFunctionOptim
 
 Repeatedly recomputing a weighted rotation suggests deriving the delta between consecutive states—repeated work avoid करायचं.
 | Clue | Pattern |
-|---|---|
+| --------------------------------- | --------------------------- |
 | Neighboring rotations overlap | Incremental recurrence |
 | Same total participates each step | Aggregate reuse |
 | Need maximum over all states | Rolling state + best-so-far |
@@ -56,12 +56,13 @@ Array rotate न करता फक्त score update होतो.
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | State for `[4,3,2,6]` | Calculation | Score |
-> |---|---|---:|
-> | `F(0)` | `0·4+1·3+2·2+3·6` | 25 |
-> | `F(1)` | `25+15-4·6` | 16 |
-> | `F(2)` | `16+15-4·2` | 23 |
-> | `F(3)` | `23+15-4·3` | 26 |
+>
+> | State for `[4,3,2,6]` | Calculation       | Score |
+> | --------------------- | ----------------- | ----: |
+> | `F(0)`                | `0·4+1·3+2·2+3·6` |    25 |
+> | `F(1)`                | `25+15-4·6`       |    16 |
+> | `F(2)`                | `16+15-4·2`       |    23 |
+> | `F(3)`                | `23+15-4·3`       |    26 |
 
 ## 9. Complexity
 

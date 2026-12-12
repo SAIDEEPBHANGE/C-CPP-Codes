@@ -8,21 +8,23 @@ Example: `[++X, X--, X++]`: changes `+1,-1,+1`, final `1`. Empty operation list 
 ## Pattern clues
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | operation has only increment/decrement effect | direct simulation |
-> | `X` location differs but effect same | inspect operator character |
-> | each operation independent | accumulate delta |
+>
+> | Clue                                          | Pattern                    |
+> | --------------------------------------------- | -------------------------- |
+> | operation has only increment/decrement effect | direct simulation          |
+> | `X` location differs but effect same          | inspect operator character |
+> | each operation independent                    | accumulate delta           |
 
 ## Approaches
 
 > **मराठी:** सोप्या उपायापासून सुरुवात करा आणि constraints नुसार योग्य optimization निवडा.
-> | Method | Status | Cost |
-> |---|---|---|
-> | Inspect middle character and update counter | Selected, `O(n)` / `O(1)` |
-> | Parse all operation strings into arithmetic expression | Correct but needless |
-> | Interpret prefix/postfix as different values | Incorrect; no expression evaluation occurs |
-> | Count only plus and ignore minus | Incorrect |
+>
+> | Method                                                 | Status                                     | Cost |
+> | ------------------------------------------------------ | ------------------------------------------ | ---- |
+> | Inspect middle character and update counter            | Selected, `O(n)` / `O(1)`                  |
+> | Parse all operation strings into arithmetic expression | Correct but needless                       |
+> | Interpret prefix/postfix as different values           | Incorrect; no expression evaluation occurs |
+> | Count only plus and ignore minus                       | Incorrect                                  |
 
 ## Flowchart
 
@@ -44,11 +46,12 @@ flowchart TD
 > **मराठी:** मुख्य observation समजल्यावर algorithm चे steps लक्षात ठेवणे सोपे होते.
 > `finalValueAfterOperations` loops over strings and checks `i[1]`; plus increments `X`, otherwise decrements. `main` runs sample arrays and prints final state.
 > Dry run (`["--X","X++","X++"]`):
+>
 > | Operation | Middle char | X after |
-> |---|---|---:|
-> | `--X` | `-` | -1 |
-> | `X++` | `+` | 0 |
-> | `X++` | `+` | 1 |
+> | --------- | ----------- | ------: |
+> | `--X`     | `-`         |      -1 |
+> | `X++`     | `+`         |       0 |
+> | `X++`     | `+`         |       1 |
 
 ## Edge cases
 

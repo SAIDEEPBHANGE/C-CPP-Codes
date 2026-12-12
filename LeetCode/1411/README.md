@@ -20,10 +20,11 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **finite-state dynamic programming**: group row patterns by transition behavior.
-> | Type | Row shape | Next-row count |
-> |---|---|---|
-> | A | all three different | `2A+2B` |
-> | B | first and third same | `2A+3B` |
+>
+> | Type | Row shape            | Next-row count |
+> | ---- | -------------------- | -------------- |
+> | A    | all three different  | `2A+2B`        |
+> | B    | first and third same | `2A+3B`        |
 
 ## 4. Approaches
 
@@ -75,11 +76,12 @@ Dry run मध्ये मागील रांगेच्या pattern व�
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > For row two, starting `A=B=6`:
-> | State | Calculation | Count |
-> |---|---|---:|
-> | `newA` | `2·6+2·6` | 24 |
-> | `newB` | `2·6+3·6` | 30 |
-> | Total | `24+30` | 54 |
+>
+> | State  | Calculation | Count |
+> | ------ | ----------- | ----: |
+> | `newA` | `2·6+2·6`   |    24 |
+> | `newB` | `2·6+3·6`   |    30 |
+> | Total  | `24+30`     |    54 |
 
 ## 9. Complexity
 

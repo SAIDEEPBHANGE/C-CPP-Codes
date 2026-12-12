@@ -20,10 +20,11 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > Use **cancellation by symmetric pairs**.
-> | `n` parity | Construction |
-> |---|---|
-> | Even | `±1, ±2, ...` |
-> | Odd | Same pairs plus `0` |
+>
+> | `n` parity | Construction        |
+> | ---------- | ------------------- |
+> | Even       | `±1, ±2, ...`       |
+> | Odd        | Same pairs plus `0` |
 
 ## 4. Approaches
 
@@ -75,10 +76,11 @@ Dry run मध्ये विरुद्ध चिन्हांच्या 
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > For `n=4`:
+>
 > | `i` | Appended values | Running sum |
-> |---:|---|---:|
-> | 1 | `1,-1` | 0 |
-> | 2 | `2,-2` | 0 |
+> | --: | --------------- | ----------: |
+> |   1 | `1,-1`          |           0 |
+> |   2 | `2,-2`          |           0 |
 
 ## 9. Complexity
 

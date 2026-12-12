@@ -14,11 +14,12 @@ Count index pairs `(i,j)` with `i<j`, equal values `nums[i]==nums[j]`, and `(i*j
 ## 3. Pattern identification + cheat sheet
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Condition | Technique |
-> |---|---|
-> | Pair indices `i<j` | Nested pair enumeration |
-> | Equality filters candidate pairs | Group indices by value |
-> | Extra modular predicate | Check product modulo `k` |
+>
+> | Condition                        | Technique                |
+> | -------------------------------- | ------------------------ |
+> | Pair indices `i<j`               | Nested pair enumeration  |
+> | Equality filters candidate pairs | Group indices by value   |
+> | Extra modular predicate          | Check product modulo `k` |
 
 ## 4. Approaches
 

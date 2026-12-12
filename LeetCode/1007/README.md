@@ -16,11 +16,12 @@ Source: `1007.cpp`; two candidate-checking/counting variants.
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > The common value must appear on at least one side of every domino; test only possible face values.
-> | Clue | Pattern |
-> |---|---|
-> | Values restricted to 1..6 | Enumerate candidates |
-> | Need all tops or all bottoms | Count flips both ways |
-> | One domino cannot be changed to target | Reject candidate |
+>
+> | Clue                                   | Pattern               |
+> | -------------------------------------- | --------------------- |
+> | Values restricted to 1..6              | Enumerate candidates  |
+> | Need all tops or all bottoms           | Count flips both ways |
+> | One domino cannot be changed to target | Reject candidate      |
 
 ## 4. Approaches
 
@@ -67,12 +68,13 @@ For a fixed target, each domino can be oriented independently.
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Domino | Top has 2? | Bottom has 2? | Top flip | Bottom flip |
-> |---|---|---|---:|---:|
-> | `(2,5)` | yes | no | 0 | 1 |
-> | `(1,2)` | no | yes | 1 | 0 |
-> | `(2,6)` | yes | no | 0 | 1 |
-> | Result across all | — | — | top total 2 | bottom total 3 |
+>
+> | Domino            | Top has 2? | Bottom has 2? |    Top flip |    Bottom flip |
+> | ----------------- | ---------- | ------------- | ----------: | -------------: |
+> | `(2,5)`           | yes        | no            |           0 |              1 |
+> | `(1,2)`           | no         | yes           |           1 |              0 |
+> | `(2,6)`           | yes        | no            |           0 |              1 |
+> | Result across all | —          | —             | top total 2 | bottom total 3 |
 
 ## 9. Complexity
 

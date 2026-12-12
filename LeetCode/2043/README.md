@@ -15,11 +15,12 @@ Maintain balances and support `transfer`, `deposit`, and `withdraw`. Account IDs
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is a small **stateful design / guarded mutation** problem.
-> | Clue | Pattern |
-> |---|---|
-> | Operations update shared state | Design a class |
-> | Validate before changing state | Guard clauses / atomic operation |
-> | Account IDs start at 1 | Convert to vector index with `id - 1` |
+>
+> | Clue                           | Pattern                               |
+> | ------------------------------ | ------------------------------------- |
+> | Operations update shared state | Design a class                        |
+> | Validate before changing state | Guard clauses / atomic operation      |
+> | Account IDs start at 1         | Convert to vector index with `id - 1` |
 
 ## 4. Approaches
 
@@ -55,11 +56,12 @@ Validate all relevant conditions first; only then update the balance vector.
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Call | Check | Balances after | Result |
-> |---|---|---|---|
-> | Initial | — | `[10,5]` | — |
-> | `transfer(1,2,7)` | valid; 10 ≥ 7 | `[3,12]` | `true` |
-> | `withdraw(2,13)` | 12 < 13 | `[3,12]` | `false` |
+>
+> | Call              | Check         | Balances after | Result  |
+> | ----------------- | ------------- | -------------- | ------- |
+> | Initial           | —             | `[10,5]`       | —       |
+> | `transfer(1,2,7)` | valid; 10 ≥ 7 | `[3,12]`       | `true`  |
+> | `withdraw(2,13)`  | 12 < 13       | `[3,12]`       | `false` |
 
 ## 9. Complexity
 

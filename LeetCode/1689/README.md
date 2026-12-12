@@ -8,22 +8,24 @@ Example: `32 = 10+11+11`, answer `3`; `82734` answer `8`. कारण digit `8`
 ## Pattern clues
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | each position digit independently needs unit contributions | greedy lower bound |
-> | deci-binary digit max is 1 | maximum digit determines count |
-> | input may exceed integer range | scan string, no parsing |
+>
+> | Clue                                                       | Pattern                        |
+> | ---------------------------------------------------------- | ------------------------------ |
+> | each position digit independently needs unit contributions | greedy lower bound             |
+> | deci-binary digit max is 1                                 | maximum digit determines count |
+> | input may exceed integer range                             | scan string, no parsing        |
 
 ## Approaches
 
 > **मराठी:** सोप्या उपायापासून सुरुवात करा आणि constraints नुसार योग्य optimization निवडा.
-> | Method | Status | Complexity |
-> |---|---|---|
-> | Scan and take maximum digit | Selected, correct `O(L)` / `O(1)` |
-> | Early exit when digit `9` appears | Correct same asymptotic; small constant optimization |
-> | `max_element` over chars | Correct `O(L)` / `O(1)` |
-> | Convert whole string to integer then process | Unsafe for long input and unnecessary |
-> | Return sum of digits | Incorrect; one deci-binary number contributes multiple positions simultaneously |
+>
+> | Method                                       | Status                                                                          | Complexity |
+> | -------------------------------------------- | ------------------------------------------------------------------------------- | ---------- |
+> | Scan and take maximum digit                  | Selected, correct `O(L)` / `O(1)`                                               |
+> | Early exit when digit `9` appears            | Correct same asymptotic; small constant optimization                            |
+> | `max_element` over chars                     | Correct `O(L)` / `O(1)`                                                         |
+> | Convert whole string to integer then process | Unsafe for long input and unnecessary                                           |
+> | Return sum of digits                         | Incorrect; one deci-binary number contributes multiple positions simultaneously |
 
 ## Flowchart
 
@@ -45,7 +47,7 @@ Maximum possible digit `9` मिळाल्यावर पुढील scan �
 `minPartitions_Linear` प्रत्येक digitसाठी `result=max(result,c-'0')`. Lower bound: digit `d` असलेल्या positionवर `d` वेगळे `1`s लागतात; upper bound: प्रत्येक digitच्या rankपर्यंत एक deci-binary number तयार करता येतो. `minPartitions_EarlyExit` 9 वर थांबतो; STL version `max_element`. `main` तिन्ही compare करतो.
 Dry run (`82734`):
 | Digit | Current maximum |
-|---:|---:|
+| ----: | --------------: |
 | 8 | 8 |
 | 2 | 8 |
 | 7 | 8 |

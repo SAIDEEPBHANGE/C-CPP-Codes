@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **greedy scheduling with ordered future deadlines**.
-> | Event | Required action |
-> |---|---|
-> | Rain on full lake | Impossible |
-> | Dry day before next rain | Drain that lake by its deadline |
-> | Multiple choices | Drain the lake whose next rain is earliest |
+>
+> | Event                    | Required action                            |
+> | ------------------------ | ------------------------------------------ |
+> | Rain on full lake        | Impossible                                 |
+> | Dry day before next rain | Drain that lake by its deadline            |
+> | Multiple choices         | Drain the lake whose next rain is earliest |
 
 ## 4. Approaches
 
@@ -81,14 +82,15 @@ Dry run मध्ये मागील पावसानंतर उपलब
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > Correct plan for `[1,2,0,1,2]`:
-> | Day | Event | Action/state |
-> |---:|---|---|
-> | 0 | Rain lake 1 | Lake 1 full |
-> | 1 | Rain lake 2 | Lakes 1,2 full |
-> | 2 | Dry | Drain lake 1 |
-> | 3 | Rain lake 1 | Safe |
-> | 4 | Rain lake 2 | Flood unless another dry day existed |
-> Thus this exact input is **impossible**; a dry day cannot drain both lakes. (Any returned plan must be checked against this.)
+>
+> |                                                                                                                           Day | Event       | Action/state                         |
+> | ----------------------------------------------------------------------------------------------------------------------------: | ----------- | ------------------------------------ |
+> |                                                                                                                             0 | Rain lake 1 | Lake 1 full                          |
+> |                                                                                                                             1 | Rain lake 2 | Lakes 1,2 full                       |
+> |                                                                                                                             2 | Dry         | Drain lake 1                         |
+> |                                                                                                                             3 | Rain lake 1 | Safe                                 |
+> |                                                                                                                             4 | Rain lake 2 | Flood unless another dry day existed |
+> | Thus this exact input is **impossible**; a dry day cannot drain both lakes. (Any returned plan must be checked against this.) |
 
 ## 9. Complexity
 

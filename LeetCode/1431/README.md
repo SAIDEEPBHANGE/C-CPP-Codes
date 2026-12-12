@@ -20,9 +20,10 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is a **global extremum followed by independent comparisons**.
-> | Step | Operation |
-> |---|---|
-> | Find threshold | Maximum current candies |
+>
+> | Step           | Operation                    |
+> | -------------- | ---------------------------- |
+> | Find threshold | Maximum current candies      |
 > | Evaluate child | `count + extra >= threshold` |
 > | Preserve order | Append one boolean per child |
 
@@ -76,12 +77,13 @@ Dry run मध्ये सध्याच्या कमाल संख्य
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > `candies=[2,3,5,1]`, extra `3`, maximum `5`:
+>
 > | Child count | Updated | `>=5` |
-> |---:|---:|---|
-> | 2 | 5 | true |
-> | 3 | 6 | true |
-> | 5 | 8 | true |
-> | 1 | 4 | false |
+> | ----------: | ------: | ----- |
+> |           2 |       5 | true  |
+> |           3 |       6 | true  |
+> |           5 |       8 | true  |
+> |           1 |       4 | false |
 
 ## 9. Complexity
 

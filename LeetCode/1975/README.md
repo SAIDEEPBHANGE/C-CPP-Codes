@@ -8,21 +8,23 @@ Example: `[[1,-1],[-1,1]]`: two negatives (even), all magnitudes can be positive
 ## Pattern clues
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | operation flips a pair of signs | parity invariant |
-> | values change sign, not magnitude | sum absolute values |
+>
+> | Clue                                            | Pattern                    |
+> | ----------------------------------------------- | -------------------------- |
+> | operation flips a pair of signs                 | parity invariant           |
+> | values change sign, not magnitude               | sum absolute values        |
 > | odd negative count forces one residual negative | smallest magnitude penalty |
 
 ## Approaches
 
 > **मराठी:** सोप्या उपायापासून सुरुवात करा आणि constraints नुसार योग्य optimization निवडा.
-> | Method | Status | Cost |
-> |---|---|---|
-> | Sum absolute values, track negative parity and min magnitude | Selected `O(RC)` / `O(1)` |
-> | Explicitly apply flips/search states | Correct for tiny matrices, exponential and unnecessary |
-> | Always make every value positive | Incorrect when negative count odd and no zero |
-> | Track only negative count, ignore minimum magnitude | Incorrect; penalty depends on smallest absolute value |
+>
+> | Method                                                       | Status                                                 | Cost |
+> | ------------------------------------------------------------ | ------------------------------------------------------ | ---- |
+> | Sum absolute values, track negative parity and min magnitude | Selected `O(RC)` / `O(1)`                              |
+> | Explicitly apply flips/search states                         | Correct for tiny matrices, exponential and unnecessary |
+> | Always make every value positive                             | Incorrect when negative count odd and no zero          |
+> | Track only negative count, ignore minimum magnitude          | Incorrect; penalty depends on smallest absolute value  |
 
 ## Flowchart
 

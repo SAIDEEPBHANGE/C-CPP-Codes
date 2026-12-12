@@ -13,7 +13,7 @@ Given non-overlapping rectangles in an n×n grid, determine whether two parallel
 
 Sweep line over interval endpoints; count separated groups. हा मुख्य pattern आहे.
 | Clue | What it suggests |
-|---|---|
+| ---------------------------------------------------- | ----------------------------------------------------------- |
 | Output depends on sweep line over interval endpoints | Keep only the relevant state; avoid unrelated recomputation |
 | Need to preserve the stated condition | State an invariant before coding |
 | Input scan/order matters | Update once per item and test boundaries |
@@ -53,9 +53,10 @@ Flow समजताना decision condition आणि update invariant शी 
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Step | State / action |
-> |---:|---|
-> | 1 | Projection intervals `[0,1],[2,3],[4,5]`: each interval closes before the next begins → 3 groups → two separating gaps. |
+>
+> | Step | State / action                                                                                                          |
+> | ---: | ----------------------------------------------------------------------------------------------------------------------- |
+> |    1 | Projection intervals `[0,1],[2,3],[4,5]`: each interval closes before the next begins → 3 groups → two separating gaps. |
 
 ## 9. Complexity
 

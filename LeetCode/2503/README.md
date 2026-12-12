@@ -20,12 +20,13 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **offline queries + flood fill + minimum frontier**.
-> | Signal | Technique |
-> |---|---|
-> | Queries differ only by a threshold | Sort queries |
-> | Reachability expands from one start | BFS / graph traversal |
-> | Lowest-valued unvisited frontier is next useful | Min-heap |
-> | Return answers in input order | Save indices or map each threshold |
+>
+> | Signal                                          | Technique                          |
+> | ----------------------------------------------- | ---------------------------------- |
+> | Queries differ only by a threshold              | Sort queries                       |
+> | Reachability expands from one start             | BFS / graph traversal              |
+> | Lowest-valued unvisited frontier is next useful | Min-heap                           |
+> | Return answers in input order                   | Save indices or map each threshold |
 
 ## 4. Approaches
 
@@ -78,11 +79,12 @@ Code मधील state आणि updates हे sorted queries साठी min
 Dry run मध्ये sorted queries साठी min-heap मधून frontier वाढवणे कसे घडते ते प्रत्येक टप्प्यावर तपासा.
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Threshold | Newly processed frontier values | Cumulative points |
-> |---:|---|---:|
-> | 5 | `1,2,2,3,3` | 5 |
-> | 6 | `5,5,1` | 8 |
-> For `[[1,2,3],[2,5,7],[3,5,1]]`, the two cells valued 5 are excluded at query 5 (strict comparison), then become reachable at query 6.
+>
+> |                                                                                                                              Threshold | Newly processed frontier values | Cumulative points |
+> | -------------------------------------------------------------------------------------------------------------------------------------: | ------------------------------- | ----------------: |
+> |                                                                                                                                      5 | `1,2,2,3,3`                     |                 5 |
+> |                                                                                                                                      6 | `5,5,1`                         |                 8 |
+> | For `[[1,2,3],[2,5,7],[3,5,1]]`, the two cells valued 5 are excluded at query 5 (strict comparison), then become reachable at query 6. |
 
 ## 9. Complexity
 

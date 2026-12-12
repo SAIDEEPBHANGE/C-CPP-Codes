@@ -58,12 +58,13 @@ Opener दिसला की push करा. Closer दिसल्यावर
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > `"{[]}"`:
-> | char | stack before | action | stack after |
-> |:---:|---|---|---|
-> | `{` | `[]` | push | `{` |
-> | `[` | `{` | push | `{ [` |
-> | `]` | `{ [` | match/pop | `{` |
-> | `}` | `{` | match/pop | empty → true |
+>
+> | char | stack before | action    | stack after  |
+> | :--: | ------------ | --------- | ------------ |
+> | `{`  | `[]`         | push      | `{`          |
+> | `[`  | `{`          | push      | `{ [`        |
+> | `]`  | `{ [`        | match/pop | `{`          |
+> | `}`  | `{`          | match/pop | empty → true |
 
 ## 9. Complexity
 

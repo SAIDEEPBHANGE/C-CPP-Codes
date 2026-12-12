@@ -8,21 +8,23 @@ Example: `[1,-3,2,3,-4]`: subarray `[2,3]` sum `5`; `[-3,2,3,-4]` sum `-2`; maxi
 ## Pattern clues
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | maximum positive subarray sum | Kadane |
+>
+> | Clue                                     | Pattern                           |
+> | ---------------------------------------- | --------------------------------- |
+> | maximum positive subarray sum            | Kadane                            |
 > | maximum magnitude includes negative sums | maximum and minimum subarray sums |
-> | contiguous range, linear scan desired | rolling prefix state |
+> | contiguous range, linear scan desired    | rolling prefix state              |
 
 ## Approaches
 
 > **मराठी:** सोप्या उपायापासून सुरुवात करा आणि constraints नुसार योग्य optimization निवडा.
-> | Method | Status | Cost |
-> |---|---|---|
-> | Track max-ending and min-ending sums | Selected `O(n)` / `O(1)` |
-> | Enumerate all subarrays with running sum | Correct brute force `O(n²)` / `O(1)` |
-> | Source recursion for every start | Correct but `O(n²)` time, `O(n)` stack |
-> | Maximum sum alone then abs | Incorrect; large-magnitude negative range may win |
+>
+> | Method                                   | Status                                            | Cost |
+> | ---------------------------------------- | ------------------------------------------------- | ---- |
+> | Track max-ending and min-ending sums     | Selected `O(n)` / `O(1)`                          |
+> | Enumerate all subarrays with running sum | Correct brute force `O(n²)` / `O(1)`              |
+> | Source recursion for every start         | Correct but `O(n²)` time, `O(n)` stack            |
+> | Maximum sum alone then abs               | Incorrect; large-magnitude negative range may win |
 
 ## Flowchart
 
@@ -43,7 +45,7 @@ Positive Kadane negative-ending state discard करतो; minimum version posi
 `maxAbsoluteSumKadane`: `currMax/currMin` हे current indexला end होणारे best max/min sums; `maxSum/minSum` global values. Final `max(maxSum,abs(minSum))`. Brute method nested subarray scan; recursion `AllPossible` suffix sums explore करतो; `compareMethods` तिन्ही answers दाखवतो.
 Dry run (`[1,-3,2,3,-4]`):
 | x | max-ending after reset | min-ending after reset | Best max / min |
-|---:|---:|---:|---:|
+| --: | ---------------------: | ---------------------: | -------------: |
 | 1 | 1 | 0 | 1 / 0 |
 | -3 | 0 | -3 | 1 / -3 |
 | 2 | 2 | 0 | 2 / -3 |

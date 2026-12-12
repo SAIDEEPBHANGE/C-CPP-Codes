@@ -16,11 +16,12 @@ Source: `788.cpp`; brute force, digit classification DP, and digit-DP variants.
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is digit classification with a “valid and changed at least once” state; for large bounds use digit DP.
-> | Need | Pattern |
-> |---|---|
-> | Classify whole number | Invalid / same / changed |
-> | Count all values up to bound | Digit DP with `tight` |
-> | Require at least one changed digit | Boolean state `changed` |
+>
+> | Need                               | Pattern                  |
+> | ---------------------------------- | ------------------------ |
+> | Classify whole number              | Invalid / same / changed |
+> | Count all values up to bound       | Digit DP with `tight`    |
+> | Require at least one changed digit | Boolean state `changed`  |
 
 ## 4. Approaches
 
@@ -67,11 +68,12 @@ Leading zero digits represent shorter numbers; they stay unchanged and never cre
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Number | Digits classified | Outcome |
-> |---:|---|---|
-> | 25 | 2 changed, 5 changed | valid and changed → good |
-> | 18 | 1 same, 8 same | valid but unchanged → not good |
-> | 27 | 2 changed, 7 invalid | invalid → not good |
+>
+> | Number | Digits classified    | Outcome                        |
+> | -----: | -------------------- | ------------------------------ |
+> |     25 | 2 changed, 5 changed | valid and changed → good       |
+> |     18 | 1 same, 8 same       | valid but unchanged → not good |
+> |     27 | 2 changed, 7 invalid | invalid → not good             |
 
 ## 9. Complexity
 

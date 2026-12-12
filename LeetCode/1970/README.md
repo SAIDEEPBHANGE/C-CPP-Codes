@@ -8,21 +8,23 @@ Example: `2x2`, flood order `[(1,1),(2,1),(1,2),(2,2)]`: after day 1 and day 2, 
 ## Pattern clues
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | connectivity changes as cells flood | dynamic connectivity |
+>
+> | Clue                                         | Pattern                                          |
+> | -------------------------------------------- | ------------------------------------------------ |
+> | connectivity changes as cells flood          | dynamic connectivity                             |
 > | asks latest feasible day, monotone over time | binary search + connectivity, or reverse process |
-> | reversing floods adds land | DSU union operations |
+> | reversing floods adds land                   | DSU union operations                             |
 
 ## Approaches
 
 > **मराठी:** सोप्या उपायापासून सुरुवात करा आणि constraints नुसार योग्य optimization निवडा.
-> | Method | Status | Cost |
-> |---|---|---|
-> | Reverse flood order with DSU + virtual top/bottom | Selected, `O(RC α(RC))` |
-> | Binary search day and run BFS/DFS | Correct, about `O(RC log(RC))` |
-> | Forward DFS after each flood | Correct but source naive repeated search; can be very slow, conservative worst `O(D*C*R*C)` |
-> | Flood days with no reachability test | Incorrect; connectivity, not flooded count, decides crossing |
+>
+> | Method                                            | Status                                                                                      | Cost |
+> | ------------------------------------------------- | ------------------------------------------------------------------------------------------- | ---- |
+> | Reverse flood order with DSU + virtual top/bottom | Selected, `O(RC α(RC))`                                                                     |
+> | Binary search day and run BFS/DFS                 | Correct, about `O(RC log(RC))`                                                              |
+> | Forward DFS after each flood                      | Correct but source naive repeated search; can be very slow, conservative worst `O(D*C*R*C)` |
+> | Flood days with no reachability test              | Incorrect; connectivity, not flooded count, decides crossing                                |
 
 ## Flowchart
 

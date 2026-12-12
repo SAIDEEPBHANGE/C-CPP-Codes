@@ -101,12 +101,12 @@ Queue मध्ये reachable indices ठेवा. प्रत्येक i
 - Pros: iterative आहे, recursion लागत नाही; standard interview solution.
 - Code: `wordBreakDP`; recommended default.
   | Approach | Time | Space | Pros | Cons |
-  |---|---:|---:|---|---|
+  | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------: | -------------: | ---------------------------- | --------------------------------------- |
   | Plain recursion | Exponential worst case | `O(n)` stack | Simple decisions | Repeated suffix work |
   | DFS + memo | `O(nDL)` | `O(n)` + stack | Top-down and clear | Recursion and dictionary scans |
   | BFS | `O(nDL)` | `O(n)` | Reachability view, iterative | Queue and visited management |
   | Tabulation | `O(nDL)` | `O(n)` | Predictable iterative DP | `substr` and repeated dictionary checks |
-  Blindly choosing the longest dictionary word (greedy) is not safe: one locally valid word can lead to a suffix that cannot be segmented, while a shorter prefix can work.
+  | Blindly choosing the longest dictionary word (greedy) is not safe: one locally valid word can lead to a suffix that cannot be segmented, while a shorter prefix can work. |
 
 ## 5. Flowchart
 
@@ -152,12 +152,12 @@ Code मध्ये `for (string word : wordDict)` प्रत्येक dic
 
 Input: `s="leetcode"`, dictionary `["leet","code"]`. Prefix DP:
 | Step | Variables | Condition | Action | Result |
-|---:|---|---|---|---|
+| -----------------------------------------------------------------------------------------------------------------: | ------------------ | ----------------------------------------- | -------------------- | ------------- |
 | 1 | `dp[0]` | Empty prefix | Base case true | `dp[0]=true` |
 | 2 | `i=4`, word `leet` | `dp[0]` true and `s[0..4)="leet"` | Mark end 4 reachable | `dp[4]=true` |
 | 3 | `i=8`, word `code` | `dp[4]` true and `s[4..8)="code"` | Mark end 8 reachable | `dp[8]=true` |
 | 4 | `i=8` | Other words do not improve boolean result | Finish | Return `true` |
-Other intermediate positions stay false unless a dictionary word ends there and its preceding prefix is reachable.
+| Other intermediate positions stay false unless a dictionary word ends there and its preceding prefix is reachable. |
 
 ## 9. Complexity Analysis
 

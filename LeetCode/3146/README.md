@@ -13,7 +13,7 @@ The strings contain the same characters in different orders. Sum the absolute di
 
 Character-to-index mapping; sum absolute positional distances. हा मुख्य pattern आहे.
 | Clue | What it suggests |
-|---|---|
+| -------------------------------------------- | ----------------------------------------------------------- |
 | Output depends on character-to-index mapping | Keep only the relevant state; avoid unrelated recomputation |
 | Need to preserve the stated condition | State an invariant before coding |
 | Input scan/order matters | Update once per item and test boundaries |
@@ -53,10 +53,11 @@ Flow समजताना decision condition आणि update invariant शी 
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Step | State / action |
-> |---:|---|
-> | 1 | s=`abc`, t=`bac`: positions for a=(0,1), b=(1,0), c=(2,2) |
-> | 2 | sum=1+1+0=2. |
+>
+> | Step | State / action                                            |
+> | ---: | --------------------------------------------------------- |
+> |    1 | s=`abc`, t=`bac`: positions for a=(0,1), b=(1,0), c=(2,2) |
+> |    2 | sum=1+1+0=2.                                              |
 
 ## 9. Complexity
 

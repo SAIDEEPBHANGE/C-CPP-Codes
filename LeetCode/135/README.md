@@ -60,12 +60,13 @@ flowchart TD
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > Ratings `[1,0,2]`:
-> | Pass | candies after pass |
-> |---|---|
-> | Initialize | `[1,1,1]` |
-> | Left→right | `[1,1,2]` |
-> | Right→left | `[2,1,2]` |
-> | Sum | `5` |
+>
+> | Pass       | candies after pass |
+> | ---------- | ------------------ |
+> | Initialize | `[1,1,1]`          |
+> | Left→right | `[1,1,2]`          |
+> | Right→left | `[2,1,2]`          |
+> | Sum        | `5`                |
 
 ## 9. Complexity
 

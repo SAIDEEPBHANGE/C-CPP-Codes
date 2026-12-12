@@ -56,12 +56,13 @@ Absolute valuesने integer quotient आणि remainder काढा. प्�
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > `1/6`: integer part `0`, remainder 1; fractional processing:
-> | remainder before | saved index | digit `(r*10)/6` | new remainder |
-> |---:|---:|---:|---:|
-> | 1 | after decimal point | 1 | 4 |
-> | 4 | next position | 6 | 4 |
-> | 4 | already seen | — | insert `(` there, append `)` |
-> Result: `"0.1(6)"`.
+>
+> |    remainder before |         saved index | digit `(r*10)/6` |                new remainder |
+> | ------------------: | ------------------: | ---------------: | ---------------------------: |
+> |                   1 | after decimal point |                1 |                            4 |
+> |                   4 |       next position |                6 |                            4 |
+> |                   4 |        already seen |                — | insert `(` there, append `)` |
+> | Result: `"0.1(6)"`. |
 
 ## 9. Complexity
 

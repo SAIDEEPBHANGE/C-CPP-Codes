@@ -52,11 +52,12 @@ Interleavingमुळे original random targetचा clone लगेच `target
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > Original `A→B`, `A.random=B`, `B.random=null`:
-> | Phase | Links |
-> |---|---|
-> | Interleave | `A→A'→B→B'` |
+>
+> | Phase      | Links                            |
+> | ---------- | -------------------------------- |
+> | Interleave | `A→A'→B→B'`                      |
 > | Random set | `A'.random=B'`, `B'.random=null` |
-> | Separate | original `A→B`; copy `A'→B'` |
+> | Separate   | original `A→B`; copy `A'→B'`     |
 
 ## 9. Complexity
 

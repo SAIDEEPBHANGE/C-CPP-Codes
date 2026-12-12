@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **modulo equivalence classes + greedy MEX construction**.
-> | Concept | Meaning |
-> |---|---|
-> | `num mod value` | Invariant under ±`value` operations |
-> | Remainder count | How many targets in that class can be filled |
-> | Consume classes in order | Construct values `0,1,2,...` greedily |
+>
+> | Concept                  | Meaning                                      |
+> | ------------------------ | -------------------------------------------- |
+> | `num mod value`          | Invariant under ±`value` operations          |
+> | Remainder count          | How many targets in that class can be filled |
+> | Consume classes in order | Construct values `0,1,2,...` greedily        |
 
 ## 4. Approaches
 
@@ -71,12 +72,13 @@ Dry run मध्ये समान remainder असलेल्या उप�
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > `nums=[1,2,3,4,5]`, `value=3` has remainders: `1,2,0,1,2`.
-> | Target `k` | Needed remainder | Remaining count before | Action |
-> |---:|---:|---:|---|
-> | 0 | 0 | 1 | consume |
-> | 1 | 1 | 2 | consume |
-> | 2 | 2 | 2 | consume |
-> | 3 | 0 | 0 | stop; answer 3 |
+>
+> | Target `k` | Needed remainder | Remaining count before | Action         |
+> | ---------: | ---------------: | ---------------------: | -------------- |
+> |          0 |                0 |                      1 | consume        |
+> |          1 |                1 |                      2 | consume        |
+> |          2 |                2 |                      2 | consume        |
+> |          3 |                0 |                      0 | stop; answer 3 |
 
 ## 9. Complexity
 

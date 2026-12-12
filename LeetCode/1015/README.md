@@ -16,11 +16,12 @@ Source: `1015.cpp`; `smallestRepunitDivByK(int k)`.
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > Repunit values grow exponentially, but divisibility needs only the remainder.
-> | Need | Pattern |
-> |---|---|
-> | Append digit 1 | `remainder = (remainder*10+1)%k` |
-> | Avoid giant integer | Modular arithmetic |
-> | Prove finite search | Pigeonhole / repeated remainder |
+>
+> | Need                | Pattern                          |
+> | ------------------- | -------------------------------- |
+> | Append digit 1      | `remainder = (remainder*10+1)%k` |
+> | Avoid giant integer | Modular arithmetic               |
+> | Prove finite search | Pigeonhole / repeated remainder  |
 
 ## 4. Approaches
 
@@ -62,11 +63,12 @@ Every step stores the remainder of the current repunit, never the number itself.
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Length | Update for `k=3` | Remainder |
-> |---:|---|---:|
-> | 1 | `(0·10+1)%3` | 1 |
-> | 2 | `(1·10+1)%3` | 2 |
-> | 3 | `(2·10+1)%3` | 0 → answer 3 |
+>
+> | Length | Update for `k=3` |    Remainder |
+> | -----: | ---------------- | -----------: |
+> |      1 | `(0·10+1)%3`     |            1 |
+> |      2 | `(1·10+1)%3`     |            2 |
+> |      3 | `(2·10+1)%3`     | 0 → answer 3 |
 
 ## 9. Complexity
 

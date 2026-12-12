@@ -26,10 +26,10 @@ Ask: What is the state? It is `(row, column, word index, visited path)`. How do 
 1. **Brute-force DFS + backtracking (provided):** Start at every matching first character; recursively try all four neighbors, marking/restoring cells. Correct, worst-case exponential.
 2. **Pruned DFS (provided):** Reject impossible length, compare character counts, and optionally reverse word to begin at the rarer endpoint. The core search is unchanged; these are heuristics/pruning.
    | Approach | Time | Space | Pros | Cons |
-   |---|---:|---:|---|---|
+   | -------------------------------------------------------------------------------------------------------------------- | ----------------------------: | ------------------------: | ------------------------------ | ----------------------------------------------- |
    | Basic DFS | O(RC·4^L) worst case | O(L) stack | Simple and complete | Large branching |
    | Pruned DFS | Same worst case; often faster | O(L)+O(Σ) frequency array | Rejects impossible cases early | Extra checks; heuristics don't alter worst case |
-   `R,C` grid dimensions and `L` word length. Frequency check is necessary but not sufficient: adjacency still matters.
+   | `R,C` grid dimensions and `L` word length. Frequency check is necessary but not sufficient: adjacency still matters. |
 
 ## 5. Flowchart
 
@@ -65,7 +65,7 @@ DFS state includes current cell and next word index. Reject invalid coordinates,
 
 For a path matching `"AB"`:
 | Step | Variables | Condition | Action | Result |
-|---|---|---|---|---|
+| ---- | -------------------------- | ----------------- | --------------------- | --------------------- |
 | 1 | Start at cell `A`, `idx=0` | Character matches | Mark `A` visited | Continue |
 | 2 | Neighbor `B`, `idx=1` | Character matches | Mark `B` visited | Continue |
 | 3 | `idx==word.size()` | All letters used | Return true | Path found |

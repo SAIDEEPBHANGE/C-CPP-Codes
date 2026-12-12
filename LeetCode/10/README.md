@@ -31,12 +31,12 @@ Ask: Are we matching the whole input? What does `*` repeat? Does a choice consum
 3. **Tabulation:** Fill suffix DP from bottom-right. `dp[i][j]` means `s[i..]` matches `p[j..]`. For `x*`, use `dp[i][j+2]` (zero) or `firstMatch && dp[i+1][j]` (consume one and keep `*`).
 4. **Space-optimized DP (provided final variant):** Keep current and next text rows. It is correct because row `i` depends only on row `i+1` and later columns in current row.
    | Approach | Time | Space | Pros | Cons |
-   |---|---:|---:|---|---|
+   | ----------- | ---------------------: | ------------: | ----------------------- | --------------------------------------------------------------------------------------------------------------------------- |
    | Recursion | Exponential worst case | O(m+n) stack | Directly mirrors rules | Repeats subproblems |
    | Memoization | O(mn) | O(mn) + stack | Natural and efficient | Recursion/table |
    | Tabulation | O(mn) | O(mn) | Iterative and clear | Full table |
    | Two-row DP | O(mn) | O(m) | Lowest practical memory | Update order matters |
-   `m=|s|`, `n=|p|`. Greedy wildcard matching is not generally safe here because `*` can match zero or many and backtracking may be required.
+   | `m=         |                      s |        `, `n= | p                       | `. Greedy wildcard matching is not generally safe here because `*` can match zero or many and backtracking may be required. |
 
 ## 5. Flowchart
 
@@ -75,7 +75,7 @@ In [`10.cpp`](./10.cpp), `solveRecursive`, `solveMemo`, `isMatchTabulation`, and
 
 For `s="aa", p="a*"`:
 | Step | Variables | Condition | Action | Result |
-|---|---|---|---|---|
+| ---- | --------- | ------------------------ | ----------------------- | ---------------------- |
 | 1 | `i=0,j=0` | `a` matches; next is `*` | Try zero (`j=2`) | Fails: text remains |
 | 2 | `i=0,j=0` | `a` matches | Consume one (`i=1,j=0`) | Continue at `a*` |
 | 3 | `i=1,j=0` | `a` matches; next is `*` | Try zero (`j=2`) | Fails: one `a` remains |

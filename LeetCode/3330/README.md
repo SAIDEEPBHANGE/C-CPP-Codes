@@ -13,7 +13,7 @@ A key may have been held too long, causing one run of identical adjacent charact
 
 Run-length encoding; count local excess choices. हा मुख्य pattern आहे.
 | Clue | What it suggests |
-|---|---|
+| ------------------------------------- | ----------------------------------------------------------- |
 | Output depends on run-length encoding | Keep only the relevant state; avoid unrelated recomputation |
 | Need to preserve the stated condition | State an invariant before coding |
 | Input scan/order matters | Update once per item and test boundaries |
@@ -53,10 +53,11 @@ Flow समजताना decision condition आणि update invariant शी 
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Step | State / action |
-> |---:|---|
-> | 1 | Runs in `abbcccc`: lengths 1,2,4 |
-> | 2 | add 0+1+3 to base 1 → 5 possibilities. |
+>
+> | Step | State / action                         |
+> | ---: | -------------------------------------- |
+> |    1 | Runs in `abbcccc`: lengths 1,2,4       |
+> |    2 | add 0+1+3 to base 1 → 5 possibilities. |
 
 ## 9. Complexity
 

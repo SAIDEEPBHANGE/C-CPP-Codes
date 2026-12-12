@@ -94,12 +94,12 @@ Longest Common Subsequence, one-string insertion/deletion, आणि sequence al
 - Cons: full table नसल्याने exact edit sequence reconstruct करणे अवघड.
 - Recommended: length-only answer साठी `minDistanceOptimized`.
   | Approach | Time | Space | Pros | Cons |
-  |---|---:|---:|---|---|
+  | --------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------: | --------------: | --------------------------- | ------------------------------------ |
   | Plain recursion | Exponential worst case | `O(m+n)` stack | Operation choices intuitive | Repeated work |
   | Memoization | `O(mn)` | `O(mn)` + stack | Top-down DP | Recursion overhead |
   | Tabulation | `O(mn)` | `O(mn)` | Full state table | Memory usage |
   | Two-row DP | `O(mn)` | `O(n)` | Space efficient | Edit operations reconstruct करणे कठीण |
-  Brute force correct पण inefficient. Mismatch वर फक्त एक operation निवडणारा greedy **योग्य नाही**; local choice चा परिणाम उरलेल्या suffix वर अवलंबून असतो.
+  | Brute force correct पण inefficient. Mismatch वर फक्त एक operation निवडणारा greedy **योग्य नाही**; local choice चा परिणाम उरलेल्या suffix वर अवलंबून असतो. |
 
 ## 5. Flowchart
 
@@ -146,7 +146,7 @@ Match असेल तर cost वाढत नाही. Mismatch असेल 
 
 `word1="horse"`, `word2="ros"`. Row prefix `word1`; column prefix `word2`.
 | Prefix of `word1` \ Prefix of `word2` | `""` | `r` | `ro` | `ros` |
-|---|---:|---:|---:|---:|
+| ------------------------------------- | -----------------: | --------: | ---------------------------------------: | -----------: |
 | `""` | 0 | 1 | 2 | 3 |
 | `h` | 1 | 1 | 2 | 3 |
 | `ho` | 2 | 2 | 1 | 2 |
@@ -154,12 +154,12 @@ Match असेल तर cost वाढत नाही. Mismatch असेल 
 | `hors` | 4 | 3 | 3 | 2 |
 | `horse` | 5 | 4 | 4 | 3 |
 | Step | Variables | Condition | Action | Result |
-|---:|---|---|---|---|
+| ---: | --- | --- | --- | --- |
 | 1 | `i=1,j=1`: `h`,`r` | Mismatch | `1 + min(insert=1, delete=1, replace=0)` | `dp[1][1]=1` |
 | 2 | `i=2,j=2`: `o`,`o` | Match | Copy diagonal `dp[1][1]` | `dp[2][2]=1` |
 | 3 | `i=3,j=1`: `r`,`r` | Match | Copy diagonal `dp[2][0]` | `dp[3][1]=2` |
 | 4 | `i=5,j=3`: `e`,`s` | Mismatch | `1 + min(insert=2, delete=2, replace=3)` | `dp[5][3]=3` |
-Return `3`.
+| Return `3`. |
 
 ## 9. Complexity Analysis
 

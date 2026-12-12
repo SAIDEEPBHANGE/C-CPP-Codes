@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **direct constraint scan / divisibility test**.
-> | Array position | Test |
-> |---|---|
-> | C++ index `i` | Convert to 1-based position `i+1` |
-> | Special condition | `n % (i+1) == 0` |
-> | Contribution | `nums[i]*nums[i]` |
+>
+> | Array position    | Test                              |
+> | ----------------- | --------------------------------- |
+> | C++ index `i`     | Convert to 1-based position `i+1` |
+> | Special condition | `n % (i+1) == 0`                  |
+> | Contribution      | `nums[i]*nums[i]`                 |
 
 ## 4. Approaches
 
@@ -73,13 +74,14 @@ Dry run मध्ये प्रत्येक एक-आधारित index
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > For `[1,2,3,4]`:
-> | `i` | Position `i+1` | `4 % position` | Contribution |
-> |---:|---:|---:|---:|
-> | 0 | 1 | 0 | 1 |
-> | 1 | 2 | 0 | 4 |
-> | 2 | 3 | 1 | 0 |
-> | 3 | 4 | 0 | 16 |
-> Total `21`.
+>
+> |         `i` | Position `i+1` | `4 % position` | Contribution |
+> | ----------: | -------------: | -------------: | -----------: |
+> |           0 |              1 |              0 |            1 |
+> |           1 |              2 |              0 |            4 |
+> |           2 |              3 |              1 |            0 |
+> |           3 |              4 |              0 |           16 |
+> | Total `21`. |
 
 ## 9. Complexity
 

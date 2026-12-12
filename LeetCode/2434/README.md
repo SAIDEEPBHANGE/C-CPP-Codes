@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **greedy + stack + suffix minimum**. A stack constrains output order; future minimum character determines whether waiting can improve the next output.
-> | Question | Data |
-> |---|---|
-> | Smallest character still to come | `minChar[i]` suffix array |
-> | Character that must come out last-in-first-out | stack |
-> | Safe pop condition | stack top `<=` minimum remaining suffix char |
+>
+> | Question                                       | Data                                         |
+> | ---------------------------------------------- | -------------------------------------------- |
+> | Smallest character still to come               | `minChar[i]` suffix array                    |
+> | Character that must come out last-in-first-out | stack                                        |
+> | Safe pop condition                             | stack top `<=` minimum remaining suffix char |
 
 ## 4. Approaches
 
@@ -73,12 +74,13 @@ Dry run मध्ये उर्वरित suffix मधील किमा�
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > For `"zza"`:
-> | Read | Stack after push | Remaining minimum | Output action |
-> |---|---|---|---|
-> | z | `z` | a | wait |
-> | z | `zz` | a | wait |
-> | a | `zza` | end | pop `a,z,z` |
-> Final output: `azz`.
+>
+> | Read                 | Stack after push | Remaining minimum | Output action |
+> | -------------------- | ---------------- | ----------------- | ------------- |
+> | z                    | `z`              | a                 | wait          |
+> | z                    | `zz`             | a                 | wait          |
+> | a                    | `zza`            | end               | pop `a,z,z`   |
+> | Final output: `azz`. |
 
 ## 9. Complexity
 

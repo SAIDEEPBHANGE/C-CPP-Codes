@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **count contiguous runs / one-pass DP**.
-> | Current character | State |
-> |---|---|
-> | `'1'` | Extend current run; add its length |
-> | `'0'` | Reset run length |
-> | Run length `r` | Adds `r(r+1)/2` total over the run |
+>
+> | Current character | State                              |
+> | ----------------- | ---------------------------------- |
+> | `'1'`             | Extend current run; add its length |
+> | `'0'`             | Reset run length                   |
+> | Run length `r`    | Adds `r(r+1)/2` total over the run |
 
 ## 4. Approaches
 
@@ -76,12 +77,13 @@ Dry run मध्ये सलग ones च्या suffix ची लांब�
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > For `"1110"`:
+>
 > | Character | Current run | Added substrings | Total |
-> |---|---:|---:|---:|
-> | 1 | 1 | 1 | 1 |
-> | 1 | 2 | 2 | 3 |
-> | 1 | 3 | 3 | 6 |
-> | 0 | 0 | 0 | 6 |
+> | --------- | ----------: | ---------------: | ----: |
+> | 1         |           1 |                1 |     1 |
+> | 1         |           2 |                2 |     3 |
+> | 1         |           3 |                3 |     6 |
+> | 0         |           0 |                0 |     6 |
 
 ## 9. Complexity
 

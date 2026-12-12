@@ -43,7 +43,7 @@ flowchart TD
 `threeConsecutiveOdds` index `2` पासून scan करतो आणि current तसेच मागील दोन valuesचे `%2` truthiness तपासतो. `main` test arrays print करतो; solutionचा output फक्त bool आहे.
 Dry run (`[2,4,1,3,5]`):
 | `i` | Triple | All odd? |
-|---:|---|---|
+| --: | ------- | ---------- |
 | 2 | `2,4,1` | No |
 | 3 | `4,1,3` | No |
 | 4 | `1,3,5` | Yes → true |

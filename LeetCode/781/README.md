@@ -16,11 +16,12 @@ Source: `781.cpp`; `numRabbits(vector<int>& answers)`.
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > Identical reports imply bounded group sizes; group observed counts with ceiling division.
-> | Clue | Pattern |
-> |---|---|
-> | Report says “others” | Add one to get group capacity |
-> | More reports than one group fits | Ceiling number of groups |
-> | Minimize unseen entities | Greedy grouping by report value |
+>
+> | Clue                             | Pattern                         |
+> | -------------------------------- | ------------------------------- |
+> | Report says “others”             | Add one to get group capacity   |
+> | More reports than one group fits | Ceiling number of groups        |
+> | Minimize unseen entities         | Greedy grouping by report value |
 
 ## 4. Approaches
 
@@ -62,11 +63,12 @@ Incomplete groups still require the full group size.
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
+>
 > | Answer `x` | Frequency | Group size | Groups | Rabbits |
-> |---:|---:|---:|---:|---:|
-> | 1 | 2 | 2 | 1 | 2 |
-> | 2 | 1 | 3 | 1 | 3 |
-> | total | — | — | — | 5 |
+> | ---------: | --------: | ---------: | -----: | ------: |
+> |          1 |         2 |          2 |      1 |       2 |
+> |          2 |         1 |          3 |      1 |       3 |
+> |      total |         — |          — |      — |       5 |
 
 ## 9. Complexity
 

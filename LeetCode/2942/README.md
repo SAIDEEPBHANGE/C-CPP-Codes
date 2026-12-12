@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is a **linear scan + string membership test**.
-> | Need | Operation |
-> |---|---|
-> | Preserve original order | Scan indices ascending |
-> | Test whether character occurs | `string::find` |
-> | Avoid duplicate indices | Append once per word |
+>
+> | Need                          | Operation              |
+> | ----------------------------- | ---------------------- |
+> | Preserve original order       | Scan indices ascending |
+> | Test whether character occurs | `string::find`         |
+> | Avoid duplicate indices       | Append once per word   |
 
 ## 4. Approaches
 
@@ -73,11 +74,12 @@ Dry run मध्ये प्रत्येक शब्दात अक्ष
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > Words `["apple","banana","cherry"]`, `x='a'`:
-> | Index | Word | Contains `a`? | Result |
-> |---:|---|---|---|
-> | 0 | apple | yes | `[0]` |
-> | 1 | banana | yes | `[0,1]` |
-> | 2 | cherry | no | `[0,1]` |
+>
+> | Index | Word   | Contains `a`? | Result  |
+> | ----: | ------ | ------------- | ------- |
+> |     0 | apple  | yes           | `[0]`   |
+> |     1 | banana | yes           | `[0,1]` |
+> |     2 | cherry | no            | `[0,1]` |
 
 ## 9. Complexity
 

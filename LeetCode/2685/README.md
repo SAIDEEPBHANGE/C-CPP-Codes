@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **connected components + degree/edge count invariant**.
-> | Component fact | Expected in complete graph |
-> |---|---|
-> | `v` vertices | `v*(v-1)/2` undirected edges |
-> | Sum of adjacency-list degrees | `v*(v-1)` |
-> | Source DFS edge counter | Counts both directions |
+>
+> | Component fact                | Expected in complete graph   |
+> | ----------------------------- | ---------------------------- |
+> | `v` vertices                  | `v*(v-1)/2` undirected edges |
+> | Sum of adjacency-list degrees | `v*(v-1)`                    |
+> | Source DFS edge counter       | Counts both directions       |
 
 ## 4. Approaches
 
@@ -74,12 +75,13 @@ Dry run मध्ये DFS ने vertices आणि त्यांचे ए�
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > For a complete 3-node component:
-> | Quantity | Value |
-> |---|---:|
-> | vertices | 3 |
-> | adjacency entries | 6 |
-> | expected `3*(3-1)` | 6 |
-> | complete? | yes |
+>
+> | Quantity           | Value |
+> | ------------------ | ----: |
+> | vertices           |     3 |
+> | adjacency entries  |     6 |
+> | expected `3*(3-1)` |     6 |
+> | complete?          |   yes |
 
 ## 9. Complexity
 

@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **greedy subsequence selection**. For binary groups (the problem constraints), every transition can be included.
-> | Condition | Action |
-> |---|---|
-> | First position | Always take |
+>
+> | Condition                        | Action                          |
+> | -------------------------------- | ------------------------------- |
+> | First position                   | Always take                     |
 > | Group differs from last selected | Take word and update last group |
-> | Same as last selected | Skip |
+> | Same as last selected            | Skip                            |
 
 ## 4. Approaches
 
@@ -75,13 +76,14 @@ Dry run मध्ये group बदलल्यावर पुढचा शब
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > Words `[a,b,c,d,e]`, groups `[1,1,2,2,3]`:
-> | Word | Group | Selected? | Result |
-> |---|---:|---|---|
-> | a | 1 | yes, first | `[a]` |
-> | b | 1 | no | `[a]` |
-> | c | 2 | yes | `[a,c]` |
-> | d | 2 | no | `[a,c]` |
-> | e | 3 | yes | `[a,c,e]` |
+>
+> | Word | Group | Selected?  | Result    |
+> | ---- | ----: | ---------- | --------- |
+> | a    |     1 | yes, first | `[a]`     |
+> | b    |     1 | no         | `[a]`     |
+> | c    |     2 | yes        | `[a,c]`   |
+> | d    |     2 | no         | `[a,c]`   |
+> | e    |     3 | yes        | `[a,c,e]` |
 
 ## 9. Complexity
 

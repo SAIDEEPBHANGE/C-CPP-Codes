@@ -86,12 +86,12 @@ State `(index, prevIndex)`. Current element skip करा; किंवा `pre
 - Cons: `tails` स्वतः input मधील actual LIS असतेच असे नाही; sequence reconstruct करण्यासाठी parent/index arrays लागतात.
 - Code: `lengthOfLIS_BinarySearch`; large input साठी recommended.
   | Approach | Time | Space | Pros | Cons |
-  |---|---:|---:|---|---|
+  | -------------------------------------------------------------------------------------------------------------------------------------------------------- | -----------: | --------------: | ------------------------------ | --------------------------------------- |
   | Plain take/skip recursion | Exponential | `O(n)` stack | Decisions स्पष्ट | Repeated/exponential work |
   | Memoized take/skip | `O(n²)` | `O(n²)` + stack | Top-down recurrence | 2D table |
   | Bottom-up DP | `O(n²)` | `O(n)` | Easy to understand/reconstruct | Slow for large `n` |
   | Binary search `tails` | `O(n log n)` | `O(n)` | Fast length | Tails is not necessarily the LIS itself |
-  **Wrong:** equality allow करणारा `>=` comparison strict LIS बिघडवतो. **Correct but slower:** quadratic DP. **Optimal for length:** binary-search method.
+  | **Wrong:** equality allow करणारा `>=` comparison strict LIS बिघडवतो. **Correct but slower:** quadratic DP. **Optimal for length:** binary-search method. |
 
 ## 5. Flowchart
 
@@ -133,7 +133,7 @@ flowchart TD
 
 Input: `[10,9,2,5,3,7,101,18]`
 | Step | Variables | Condition | Action | `tails` |
-|---:|---|---|---|---|
+| -----------------------------------------------------------------------------------------------: | --------- | --------------------- | ------- | ------------- |
 | 1 | `num=10` | `lower_bound` end | Append | `[10]` |
 | 2 | `num=9` | First `>=9` is `10` | Replace | `[9]` |
 | 3 | `num=2` | First `>=2` is `9` | Replace | `[2]` |
@@ -142,7 +142,7 @@ Input: `[10,9,2,5,3,7,101,18]`
 | 6 | `num=7` | Search reaches end | Append | `[2,3,7]` |
 | 7 | `num=101` | Search reaches end | Append | `[2,3,7,101]` |
 | 8 | `num=18` | First `>=18` is `101` | Replace | `[2,3,7,18]` |
-Final `tails.size() = 4`. येथे `tails` अखेर एक valid LIS झाली, पण प्रत्येक input मध्ये तसे होईलच असे नाही.
+| Final `tails.size() = 4`. येथे `tails` अखेर एक valid LIS झाली, पण प्रत्येक input मध्ये तसे होईलच असे नाही. |
 
 ## 9. Complexity Analysis
 

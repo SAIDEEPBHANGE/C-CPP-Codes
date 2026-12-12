@@ -88,11 +88,11 @@ Build systems, task scheduling, package dependencies आणि course planning �
 - Cons: indegree व adjacency दोन्ही योग्य direction मध्ये तयार करावी लागते.
 - **Final recommended:** Kahn's algorithm; iterative आणि course scheduling शी intuitive mapping.
   | Approach | Time | Space | Pros | Cons |
-  |---|---:|---:|---|---|
+  | ---------------------------------------------------------------------------------------------------------------------------------------------------------- | -------: | -------: | ----------------------------------- | -------------------------- |
   | Separate DFS passes | `O(V+E)` | `O(V+E)` | Cycle/order stages स्पष्ट | Graph पुन्हा traverse होतो |
   | Three-state DFS | `O(V+E)` | `O(V+E)` | एक traversal, compact cycle logic | Recursion stack लागू शकतो |
   | Kahn's BFS | `O(V+E)` | `O(V+E)` | Iterative, indegree-based reasoning | Indegree bookkeeping आवश्यक |
-  Cycle असताना partial `order` परत करणे चुकीचे; LeetCode contract नुसार `[]` द्यायचे. Multiple correct topological orders असू शकतात—एकच अपेक्षित order आहे असे समजू नका.
+  | Cycle असताना partial `order` परत करणे चुकीचे; LeetCode contract नुसार `[]` द्यायचे. Multiple correct topological orders असू शकतात—एकच अपेक्षित order आहे असे समजू नका. |
 
 ## 5. Flowchart
 
@@ -145,7 +145,7 @@ Indegree zero म्हणजे अजून काहीही prerequisite �
 
 Input: `n=4`, prerequisites `[[1,0],[2,0],[3,1],[3,2]]`
 | Step | Variables | Condition | Action | Result |
-|---:|---|---|---|---|
+| ---: | ----------- | ----------------- | ------------------------------------------ | --------------------------------- |
 | 1 | edges | `[a,b]` | Add `b → a` | `0→1`, `0→2`, `1→3`, `2→3` |
 | 2 | indegree | all edges counted | Find zero-indegree | `indegree=[0,1,1,2]`, queue `[0]` |
 | 3 | pop `0` | queue nonempty | Add `0`; decrease indegree of `1`,`2` | order `[0]`, queue `[1,2]` |

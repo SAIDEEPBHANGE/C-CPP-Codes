@@ -14,11 +14,12 @@ Return every recipe that can eventually be made from the initial supplies and ot
 ## 3. Pattern identification + cheat sheet
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | Items unlock after prerequisites | Dependency graph |
-> | Every prerequisite must be satisfied | Indegree counter |
-> | Process newly ready nodes | Kahn's BFS/topological traversal |
+>
+> | Clue                                 | Pattern                          |
+> | ------------------------------------ | -------------------------------- |
+> | Items unlock after prerequisites     | Dependency graph                 |
+> | Every prerequisite must be satisfied | Indegree counter                 |
+> | Process newly ready nodes            | Kahn's BFS/topological traversal |
 
 ## 4. Approaches
 

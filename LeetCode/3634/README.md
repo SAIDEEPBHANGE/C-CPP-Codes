@@ -13,7 +13,7 @@ Remove the fewest elements so the maximum remaining value is at most k times the
 
 Sort + sliding window / longest valid range. हा मुख्य pattern आहे.
 | Clue | What it suggests |
-|---|---|
+| -------------------------------------------------------------- | ----------------------------------------------------------- |
 | Output depends on sort + sliding window / longest valid range. | Keep only the relevant state; avoid unrelated recomputation |
 | Need to preserve the stated condition | State an invariant before coding |
 | Input scan/order matters | Update once per item and test boundaries |
@@ -53,11 +53,12 @@ Flow समजताना decision condition आणि update invariant शी 
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Step | State / action |
-> |---:|---|
-> | 1 | Sorted `[1,2,2,4,5]`, k=2: right=2 holds window `[1,2,2]` |
-> | 2 | right=3 makes 4>2, shrink left |
-> | 3 | final longest valid window length 3 → removals 2. |
+>
+> | Step | State / action                                            |
+> | ---: | --------------------------------------------------------- |
+> |    1 | Sorted `[1,2,2,4,5]`, k=2: right=2 holds window `[1,2,2]` |
+> |    2 | right=3 makes 4>2, shrink left                            |
+> |    3 | final longest valid window length 3 → removals 2.         |
 
 ## 9. Complexity
 

@@ -61,10 +61,11 @@ flowchart TD
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > `"ab"` → `"aa"`:
-> | i | pair | forward map | reverse check | result |
-> |---:|---|---|---|---|
-> | 0 | a→a | `{a:a}` | target a unused | continue |
-> | 1 | b→a | b not mapped | a already maps back to a | false |
+>
+> |   i | pair | forward map  | reverse check            | result   |
+> | --: | ---- | ------------ | ------------------------ | -------- |
+> |   0 | a→a  | `{a:a}`      | target a unused          | continue |
+> |   1 | b→a  | b not mapped | a already maps back to a | false    |
 
 ## 9. Complexity
 

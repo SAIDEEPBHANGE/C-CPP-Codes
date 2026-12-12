@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **fix the peak + best feasible side values**.
-> | Fixed center `j` | Need |
-> |---|---|
-> | Left side | Minimum value before `j` that is `< nums[j]` |
-> | Right side | Minimum value after `j` that is `< nums[j]` |
-> | Candidate | `leftMin + nums[j] + rightMin` |
+>
+> | Fixed center `j` | Need                                         |
+> | ---------------- | -------------------------------------------- |
+> | Left side        | Minimum value before `j` that is `< nums[j]` |
+> | Right side       | Minimum value after `j` that is `< nums[j]`  |
+> | Candidate        | `leftMin + nums[j] + rightMin`               |
 
 ## 4. Approaches
 
@@ -77,11 +78,12 @@ Dry run मध्ये प्रत्येक मधल्या स्था
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > For `[8,6,1,5,3]`, peak index 3 (value 5):
-> | Side | Values inspected | Smallest value `<5` |
-> |---|---|---:|
-> | Left | 8, 6, 1 | 1 |
-> | Right | 3 | 3 |
-> | Candidate | `1+5+3` | 9 |
+>
+> | Side      | Values inspected | Smallest value `<5` |
+> | --------- | ---------------- | ------------------: |
+> | Left      | 8, 6, 1          |                   1 |
+> | Right     | 3                |                   3 |
+> | Candidate | `1+5+3`          |                   9 |
 
 ## 9. Complexity
 

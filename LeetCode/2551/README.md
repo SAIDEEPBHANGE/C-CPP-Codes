@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is a **partition boundary contribution** problem. Fixed endpoints cancel when comparing partitions.
-> | Observation | Result |
-> |---|---|
-> | Cut between `i` and `i+1` contributes to two bag endpoints | Contribution is `weights[i]+weights[i+1]` |
-> | Exactly `k` bags | Choose exactly `k-1` cuts |
-> | Max minus min score | Sum largest `k-1` cut values minus smallest `k-1` |
+>
+> | Observation                                                | Result                                            |
+> | ---------------------------------------------------------- | ------------------------------------------------- |
+> | Cut between `i` and `i+1` contributes to two bag endpoints | Contribution is `weights[i]+weights[i+1]`         |
+> | Exactly `k` bags                                           | Choose exactly `k-1` cuts                         |
+> | Max minus min score                                        | Sum largest `k-1` cut values minus smallest `k-1` |
 
 ## 4. Approaches
 
@@ -74,12 +75,13 @@ Code मधील state आणि updates हे cut जवळील दोन �
 Dry run मध्ये cut जवळील दोन वजनांच्या बेरीजांची क्रमवारी लावणे कसे घडते ते प्रत्येक टप्प्यावर तपासा.
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Adjacent sum | Sorted |
-> |---|---|
-> | `1+3=4` | 4 |
-> | `3+5=8` | 6 |
-> | `5+1=6` | 8 |
-> For `k=2`, use one value from each end: high `8`, low `4`, answer `4`.
+>
+> | Adjacent sum                                                           | Sorted |
+> | ---------------------------------------------------------------------- | ------ |
+> | `1+3=4`                                                                | 4      |
+> | `3+5=8`                                                                | 6      |
+> | `5+1=6`                                                                | 8      |
+> | For `k=2`, use one value from each end: high `8`, low `4`, answer `4`. |
 
 ## 9. Complexity
 

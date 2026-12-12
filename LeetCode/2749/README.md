@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **algebraic reduction + bit counting**.
-> | Transform | Check |
-> |---|---|
-> | Remove `k*num2` from `num1` | `x = num1-k*num2` |
-> | Minimum number of powers-of-two terms | `popcount(x)` |
-> | Exactly `k` terms required | `popcount(x) <= k <= x` |
+>
+> | Transform                             | Check                   |
+> | ------------------------------------- | ----------------------- |
+> | Remove `k*num2` from `num1`           | `x = num1-k*num2`       |
+> | Minimum number of powers-of-two terms | `popcount(x)`           |
+> | Exactly `k` terms required            | `popcount(x) <= k <= x` |
 
 ## 4. Approaches
 
@@ -71,10 +72,11 @@ Dry run मध्ये प्रत्येक operation count साठी �
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > For `num1=5,num2=2`:
-> | `k` | `x=5-2k` | popcount | Mathematical check |
-> |---:|---:|---:|---|
-> | 1 | 3 | 2 | fails `popcount<=k` |
-> | 2 | 1 | 1 | fails `x>=k`; source would incorrectly accept |
+>
+> | `k` | `x=5-2k` | popcount | Mathematical check                            |
+> | --: | -------: | -------: | --------------------------------------------- |
+> |   1 |        3 |        2 | fails `popcount<=k`                           |
+> |   2 |        1 |        1 | fails `x>=k`; source would incorrectly accept |
 
 ## 9. Complexity
 

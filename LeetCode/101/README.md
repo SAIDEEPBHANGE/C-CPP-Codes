@@ -55,12 +55,13 @@ Outer आणि inner child pairs उलट दिशेने तपासल�
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > Root children `2,2`, outer grandchildren `3,3`, inner `4,4`:
-> | Pair | Comparison | Result |
-> |---|---|---|
-> | root left/right | `2 == 2` | continue |
-> | outer: left.left/right.right | `3 == 3` | true |
-> | inner: left.right/right.left | `4 == 4` | true |
-> | combined | both mirror pairs true | true |
+>
+> | Pair                         | Comparison             | Result   |
+> | ---------------------------- | ---------------------- | -------- |
+> | root left/right              | `2 == 2`               | continue |
+> | outer: left.left/right.right | `3 == 3`               | true     |
+> | inner: left.right/right.left | `4 == 4`               | true     |
+> | combined                     | both mirror pairs true | true     |
 
 ## 9. Complexity
 

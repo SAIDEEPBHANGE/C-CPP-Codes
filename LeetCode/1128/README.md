@@ -14,11 +14,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > Canonicalize each item, then count prior occurrences with a hash map.
-> | Situation | Technique |
-> |---|---|
-> | Order-insensitive pair | Sort/canonicalize endpoints |
-> | Count all matching pairs | Add previous frequency |
-> | Fixed small key domain | Array counter can replace map |
+>
+> | Situation                | Technique                     |
+> | ------------------------ | ----------------------------- |
+> | Order-insensitive pair   | Sort/canonicalize endpoints   |
+> | Count all matching pairs | Add previous frequency        |
+> | Fixed small key domain   | Array counter can replace map |
 
 ## 4. Approaches
 
@@ -57,11 +58,12 @@ For `[a,b]`, form `(min(a,b), max(a,b))`; source encodes it as `min*10+max` (val
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > Input `[[1,2],[2,1],[1,2]]`:
-> | Domino | Key | Prior count | Added pairs | New count |
-> |---|---:|---:|---:|---:|
-> | `[1,2]` | 12 | 0 | 0 | 1 |
-> | `[2,1]` | 12 | 1 | 1 | 2 |
-> | `[1,2]` | 12 | 2 | 2 | 3 |
+>
+> | Domino  | Key | Prior count | Added pairs | New count |
+> | ------- | --: | ----------: | ----------: | --------: |
+> | `[1,2]` |  12 |           0 |           0 |         1 |
+> | `[2,1]` |  12 |           1 |           1 |         2 |
+> | `[1,2]` |  12 |           2 |           2 |         3 |
 
 ## 9. Complexity
 

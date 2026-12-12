@@ -13,7 +13,7 @@ Maintain a bounded FIFO packet queue. Reject duplicate `(source,destination,time
 
 Queue + duplicate set + destination/time index. हा मुख्य pattern आहे.
 | Clue | What it suggests |
-|---|---|
+| ----------------------------------------------------------------- | ----------------------------------------------------------- |
 | Output depends on queue + duplicate set + destination/time index. | Keep only the relevant state; avoid unrelated recomputation |
 | Need to preserve the stated condition | State an invariant before coding |
 | Input scan/order matters | Update once per item and test boundaries |
@@ -53,11 +53,12 @@ Flow समजताना decision condition आणि update invariant शी 
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Step | State / action |
-> |---:|---|
-> | 1 | Capacity 2: add A, add B, add C → evict A |
-> | 2 | queue `[B,C]` |
-> | 3 | forward returns B. |
+>
+> | Step | State / action                            |
+> | ---: | ----------------------------------------- |
+> |    1 | Capacity 2: add A, add B, add C → evict A |
+> |    2 | queue `[B,C]`                             |
+> |    3 | forward returns B.                        |
 
 ## 9. Complexity
 

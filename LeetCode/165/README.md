@@ -55,10 +55,11 @@ flowchart TD
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > `"1.2"` vs `"1.10"`:
-> | component | v1 | v2 | decision |
-> |---:|---:|---:|---|
-> | 0 | 1 | 1 | equal |
-> | 1 | 2 | 10 | return -1 |
+>
+> | component |  v1 |  v2 | decision  |
+> | --------: | --: | --: | --------- |
+> |         0 |   1 |   1 | equal     |
+> |         1 |   2 |  10 | return -1 |
 
 ## 9. Complexity
 

@@ -8,21 +8,23 @@ Example: two disjoint routes `0→1→3` and `0→2→3`, each total time `5`: s
 ## Pattern clues
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | positive weighted shortest paths | Dijkstra |
+>
+> | Clue                                   | Pattern                     |
+> | -------------------------------------- | --------------------------- |
+> | positive weighted shortest paths       | Dijkstra                    |
 > | count all ways achieving best distance | shortest-distance + ways DP |
-> | equal candidate distance | add predecessor path counts |
+> | equal candidate distance               | add predecessor path counts |
 
 ## Approaches
 
 > **मराठी:** सोप्या उपायापासून सुरुवात करा आणि constraints नुसार योग्य optimization निवडा.
-> | Method | Status | Cost |
-> |---|---|---|
-> | Dijkstra with `dist[]` and `ways[]` | Selected, `O((V+E)logV)` |
-> | Floyd-Warshall then count paths | Not enough by itself to count paths; cubic distances and separate counting needed |
-> | DFS enumerate every path | Correct for tiny graph but exponential |
-> | On shorter relaxation add counts instead of replace | Incorrect; older longer-distance paths are not shortest |
+>
+> | Method                                              | Status                                                                            | Cost |
+> | --------------------------------------------------- | --------------------------------------------------------------------------------- | ---- |
+> | Dijkstra with `dist[]` and `ways[]`                 | Selected, `O((V+E)logV)`                                                          |
+> | Floyd-Warshall then count paths                     | Not enough by itself to count paths; cubic distances and separate counting needed |
+> | DFS enumerate every path                            | Correct for tiny graph but exponential                                            |
+> | On shorter relaxation add counts instead of replace | Incorrect; older longer-distance paths are not shortest                           |
 
 ## Flowchart
 
@@ -54,12 +56,13 @@ Shorter path resets ways; equal shortest path contributes another route.
 > **मराठी:** मुख्य observation समजल्यावर algorithm चे steps लक्षात ठेवणे सोपे होते.
 > `countPaths` stores `{neighbor,time}` both directions, initializes `time[0]=0`, `ways[0]=1`, then priority-queue Dijkstra. Strict improvement replaces ways and pushes; equality adds modulo. Stale longer entries are skipped. The source also prints adjacency/debug traces to stdout, unlike a judge-only implementation.
 > Dry run (two equal routes to destination):
-> | Relaxation | New distance | Ways update |
-> |---|---:|---|
-> | `0→1` | 2 | `ways[1]=1` |
-> | `0→2` | 2 | `ways[2]=1` |
-> | `1→3` | 5 | `ways[3]=1` |
-> | `2→3` | 5 | equal: `ways[3]=2` |
+>
+> | Relaxation | New distance | Ways update        |
+> | ---------- | -----------: | ------------------ |
+> | `0→1`      |            2 | `ways[1]=1`        |
+> | `0→2`      |            2 | `ways[2]=1`        |
+> | `1→3`      |            5 | `ways[3]=1`        |
+> | `2→3`      |            5 | equal: `ways[3]=2` |
 
 ## Edge cases
 

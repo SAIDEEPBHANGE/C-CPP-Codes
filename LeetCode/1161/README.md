@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **level-order tree traversal** or DFS with a level-indexed accumulator.
-> | Need | Pattern |
-> |---|---|
-> | Aggregate one level at a time | BFS queue |
-> | Aggregate by depth | DFS + sums array |
-> | Earliest tie | Update only on strict `>` |
+>
+> | Need                          | Pattern                   |
+> | ----------------------------- | ------------------------- |
+> | Aggregate one level at a time | BFS queue                 |
+> | Aggregate by depth            | DFS + sums array          |
+> | Earliest tie                  | Update only on strict `>` |
 
 ## 4. Approaches
 
@@ -77,11 +78,12 @@ Dry run मध्ये BFS ने प्रत्येक पातळीच�
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > For level sums `[1,7,-1]`:
+>
 > | Level | Sum | Best level after comparison |
-> |---:|---:|---:|
-> | 1 | 1 | 1 |
-> | 2 | 7 | 2 |
-> | 3 | -1 | 2 |
+> | ----: | --: | --------------------------: |
+> |     1 |   1 |                           1 |
+> |     2 |   7 |                           2 |
+> |     3 |  -1 |                           2 |
 
 ## 9. Complexity
 

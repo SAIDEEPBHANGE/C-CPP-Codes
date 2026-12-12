@@ -51,12 +51,13 @@ flowchart TD
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > `1→2→3`:
-> | curr | saved next | rewire | prev/curr after |
-> |---:|---:|---|---|
-> | 1 | 2 | `1→null` | `1 / 2` |
-> | 2 | 3 | `2→1` | `2 / 3` |
-> | 3 | null | `3→2` | `3 / null` |
-> Return 3.
+>
+> |      curr | saved next | rewire   | prev/curr after |
+> | --------: | ---------: | -------- | --------------- |
+> |         1 |          2 | `1→null` | `1 / 2`         |
+> |         2 |          3 | `2→1`    | `2 / 3`         |
+> |         3 |       null | `3→2`    | `3 / null`      |
+> | Return 3. |
 
 ## 9. Complexity
 

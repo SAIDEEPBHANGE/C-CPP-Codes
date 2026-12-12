@@ -20,10 +20,11 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is a **simulation with ordered phases**: first apply local rules in original traversal order, then compact the result.
-> | Phase | Invariant |
-> |---|---|
-> | Merge scan | Each adjacent pair is considered once, left to right |
-> | Zero handling | Nonzero values retain their relative order |
+>
+> | Phase         | Invariant                                            |
+> | ------------- | ---------------------------------------------------- |
+> | Merge scan    | Each adjacent pair is considered once, left to right |
+> | Zero handling | Nonzero values retain their relative order           |
 
 ## 4. Approaches
 
@@ -77,11 +78,12 @@ Code मधील state आणि updates हे डावीकडून merge 
 Dry run मध्ये डावीकडून merge pass आणि नंतर zero हलवणे कसे घडते ते प्रत्येक टप्प्यावर तपासा.
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Stage | Array |
-> |---|---|
-> | Start | `[2,2,0,4,4,8]` |
+>
+> | Stage           | Array           |
+> | --------------- | --------------- |
+> | Start           | `[2,2,0,4,4,8]` |
 > | Merge 2s and 4s | `[4,0,8,8,0,0]` |
-> | Move zeros | `[4,8,8,0,0,0]` |
+> | Move zeros      | `[4,8,8,0,0,0]` |
 
 ## 9. Complexity
 

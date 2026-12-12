@@ -56,12 +56,13 @@ Window मधील uniqueness invariant राखण्यासाठी `left
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > `"abba"`:
-> | right | char | previous | left | current length | best |
-> |---:|:---:|---:|---:|---:|---:|
-> | 0 | a | -1 | 0 | 1 | 1 |
-> | 1 | b | -1 | 0 | 2 | 2 |
-> | 2 | b | 1 | 2 | 1 | 2 |
-> | 3 | a | 0 (<left) | 2 | 2 | 2 |
+>
+> | right | char |  previous | left | current length | best |
+> | ----: | :--: | --------: | ---: | -------------: | ---: |
+> |     0 |  a   |        -1 |    0 |              1 |    1 |
+> |     1 |  b   |        -1 |    0 |              2 |    2 |
+> |     2 |  b   |         1 |    2 |              1 |    2 |
+> |     3 |  a   | 0 (<left) |    2 |              2 |    2 |
 
 ## 9. Complexity
 

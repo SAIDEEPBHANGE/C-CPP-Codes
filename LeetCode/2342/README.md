@@ -14,11 +14,12 @@ Choose two different array elements with equal digit sums and maximize their sum
 ## 3. Pattern identification + cheat sheet
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | Pair key is a derived property | Hash map by digit sum |
-> | Need best pair sum | Keep largest prior value per key |
-> | Process each value once | Streaming aggregation |
+>
+> | Clue                           | Pattern                          |
+> | ------------------------------ | -------------------------------- |
+> | Pair key is a derived property | Hash map by digit sum            |
+> | Need best pair sum             | Keep largest prior value per key |
+> | Process each value once        | Streaming aggregation            |
 
 ## 4. Approaches
 

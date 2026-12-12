@@ -13,7 +13,7 @@ Among rectangles, choose the one with the longest diagonal; if diagonals tie, ch
 
 One-pass lexicographic best selection using a tie-break. हा मुख्य pattern आहे.
 | Clue | What it suggests |
-|---|---|
+| -------------------------------------------------------------------------- | ----------------------------------------------------------- |
 | Output depends on one-pass lexicographic best selection using a tie-break. | Keep only the relevant state; avoid unrelated recomputation |
 | Need to preserve the stated condition | State an invariant before coding |
 | Input scan/order matters | Update once per item and test boundaries |
@@ -53,10 +53,11 @@ Flow समजताना decision condition आणि update invariant शी 
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Step | State / action |
-> |---:|---|
-> | 1 | For `[9,3]`, best=(90,27). For `[8,6]`, 100>90, so best=(100,48) |
-> | 2 | return 48. |
+>
+> | Step | State / action                                                   |
+> | ---: | ---------------------------------------------------------------- |
+> |    1 | For `[9,3]`, best=(90,27). For `[8,6]`, 100>90, so best=(100,48) |
+> |    2 | return 48.                                                       |
 
 ## 9. Complexity
 

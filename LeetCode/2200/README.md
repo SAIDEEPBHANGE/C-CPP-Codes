@@ -14,11 +14,12 @@ An index `i` is k-distant if some index `j` has `nums[j]==key` and `|i-j|<=k`. R
 ## 3. Pattern identification + cheat sheet
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | Each key position covers `[j-k,j+k]` | Interval generation |
-> | Output must be sorted and unique | Merge overlapping intervals |
-> | Array bounds matter | Clamp to `[0,n-1]` |
+>
+> | Clue                                 | Pattern                     |
+> | ------------------------------------ | --------------------------- |
+> | Each key position covers `[j-k,j+k]` | Interval generation         |
+> | Output must be sorted and unique     | Merge overlapping intervals |
+> | Array bounds matter                  | Clamp to `[0,n-1]`          |
 
 ## 4. Approaches
 

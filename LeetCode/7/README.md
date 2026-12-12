@@ -53,7 +53,7 @@ Source चे public methods `reverseMath`, `reverseUsingLongLong`, `reverseUsin
 
 `x=-120`:
 | digit | rev आधी | rev नंतर | x नंतर |
-|---:|---:|---:|---:|
+| ----: | ------: | -----------: | ----: |
 | 0 | 0 | 0 | -12 |
 | -2 | 0 | -2 | -1 |
 | -1 | -2 | -21 | 0 |

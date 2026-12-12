@@ -16,11 +16,12 @@ Source: `762.cpp`; three variants: trial division, Kernighan + prime set, and bi
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > Combine bit counting with a tiny bounded primality test.
-> | Subtask | Pattern |
-> |---|---|
-> | Count 1 bits | `popcount` / Kernighan |
-> | Test count primality | Trial division / small lookup |
-> | Count lies in small range | Prime bitmask |
+>
+> | Subtask                   | Pattern                       |
+> | ------------------------- | ----------------------------- |
+> | Count 1 bits              | `popcount` / Kernighan        |
+> | Test count primality      | Trial division / small lookup |
+> | Count lies in small range | Prime bitmask                 |
 
 ## 4. Approaches
 
@@ -64,11 +65,12 @@ Prime counts fit in the small range of possible bit positions.
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
+>
 > | Value | Binary | Set bits | Prime? | Count |
-> |---:|---|---:|---|---:|
-> | 6 | `110` | 2 | yes | 1 |
-> | 7 | `111` | 3 | yes | 2 |
-> | 8 | `1000` | 1 | no | 2 |
+> | ----: | ------ | -------: | ------ | ----: |
+> |     6 | `110`  |        2 | yes    |     1 |
+> |     7 | `111`  |        3 | yes    |     2 |
+> |     8 | `1000` |        1 | no     |     2 |
 
 ## 9. Complexity
 

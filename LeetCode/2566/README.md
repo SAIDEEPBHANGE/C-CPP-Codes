@@ -20,10 +20,11 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is a **greedy digit transformation**: positional place value means the first eligible digit has the largest effect.
-> | Goal | Digit to locate | Replacement |
-> |---|---|---|
-> | Maximize | First digit not `9` | Replace all its copies with `9` |
-> | Minimize | First (leading) digit | Replace all copies with `0` |
+>
+> | Goal     | Digit to locate       | Replacement                     |
+> | -------- | --------------------- | ------------------------------- |
+> | Maximize | First digit not `9`   | Replace all its copies with `9` |
+> | Minimize | First (leading) digit | Replace all copies with `0`     |
 
 ## 4. Approaches
 
@@ -71,11 +72,12 @@ Code मधील state आणि updates हे स्थानमूल्य 
 Dry run मध्ये स्थानमूल्य पाहून निवडलेल्या अंकाच्या सर्व occurrences बदलणे कसे घडते ते प्रत्येक टप्प्यावर तपासा.
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Copy | Selected digit | Result |
-> |---|---|---|
-> | max `"9288"` | first non-9 = `2` | `"9988"` |
-> | min `"9288"` | first digit = `9` | `"0288"` |
-> | numeric difference | — | `9988-288=9700` |
+>
+> | Copy               | Selected digit    | Result          |
+> | ------------------ | ----------------- | --------------- |
+> | max `"9288"`       | first non-9 = `2` | `"9988"`        |
+> | min `"9288"`       | first digit = `9` | `"0288"`        |
+> | numeric difference | —                 | `9988-288=9700` |
 
 ## 9. Complexity
 

@@ -14,11 +14,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **2D dynamic programming** using the smallest neighboring square.
-> | Cell | DP value |
-> |---|---|
-> | Matrix value is 0 | 0 |
-> | First row/column and value 1 | 1 |
-> | Other one cell | `1+min(top,left,diagonal)` |
+>
+> | Cell                         | DP value                   |
+> | ---------------------------- | -------------------------- |
+> | Matrix value is 0            | 0                          |
+> | First row/column and value 1 | 1                          |
+> | Other one cell               | `1+min(top,left,diagonal)` |
 
 ## 4. Approaches
 
@@ -62,13 +63,14 @@ flowchart TD
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > For `[[1,1],[1,1]]`:
-> | Cell | Top | Left | Diagonal | `dp` |
-> |---|---:|---:|---:|---:|
-> | (0,0) | — | — | — | 1 |
-> | (0,1) | — | 1 | — | 1 |
-> | (1,0) | 1 | — | — | 1 |
-> | (1,1) | 1 | 1 | 1 | 2 |
-> Total `1+1+1+2=5`.
+>
+> | Cell               | Top | Left | Diagonal | `dp` |
+> | ------------------ | --: | ---: | -------: | ---: |
+> | (0,0)              |   — |    — |        — |    1 |
+> | (0,1)              |   — |    1 |        — |    1 |
+> | (1,0)              |   1 |    — |        — |    1 |
+> | (1,1)              |   1 |    1 |        1 |    2 |
+> | Total `1+1+1+2=5`. |
 
 ## 9. Complexity
 

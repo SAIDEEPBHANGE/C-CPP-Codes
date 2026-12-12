@@ -13,7 +13,7 @@ Choose spell damage values for maximum total damage; choosing damage `x` forbids
 
 Weighted interval scheduling / take-or-skip DP on sorted unique values. हा मुख्य pattern आहे.
 | Clue | What it suggests |
-|---|---|
+| ----------------------------------------------------------------------------------------- | ----------------------------------------------------------- |
 | Output depends on weighted interval scheduling / take-or-skip dp on sorted unique values. | Keep only the relevant state; avoid unrelated recomputation |
 | Need to preserve the stated condition | State an invariant before coding |
 | Input scan/order matters | Update once per item and test boundaries |
@@ -53,11 +53,12 @@ Flow समजताना decision condition आणि update invariant शी 
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Step | State / action |
-> |---:|---|
-> | 1 | Weights: 1→2, 3→3, 4→4. At 1, take=2 |
-> | 2 | at 3, previous compatible is none, take=3 |
-> | 3 | at 4, 1 is compatible, take=2+4=6. |
+>
+> | Step | State / action                            |
+> | ---: | ----------------------------------------- |
+> |    1 | Weights: 1→2, 3→3, 4→4. At 1, take=2      |
+> |    2 | at 3, previous compatible is none, take=3 |
+> |    3 | at 4, 1 is compatible, take=2+4=6.        |
 
 ## 9. Complexity
 

@@ -34,7 +34,7 @@ Ask: Should I rotate direction at each step, or consume one row/column boundary 
 2. **Four boundaries (provided optimized):** Maintain `top,bottom,left,right`; fill each perimeter in four runs, shrink boundaries. Check remaining rows/columns before lower sides to avoid duplicates.
 3. **Layer traversal (provided):** Derive each ring's first/last coordinates and fill its four sides.
    | Approach | Time | Space | Pros | Cons |
-   |---|---:|---:|---|---|
+   | -------------------- | ----: | -----------: | ---------------------- | --------------------------- |
    | Direction simulation | O(n²) | O(n²) output | Mirrors movement | Direction/visited checks |
    | Boundary traversal | O(n²) | O(n²) output | Clear no-visited logic | Careful boundary conditions |
    | Layer traversal | O(n²) | O(n²) output | Ring-centric | Center/single-row guards |
@@ -74,7 +74,7 @@ Initialize zero matrix and `num=1`. Fill top, right, bottom if rows remain, left
 
 `n=2`:
 | Step | Variables | Condition | Action | Result |
-|---|---|---|---|---|
+| ---- | ------------------------------------- | ------------------ | --------------------------- | ---------------- |
 | 1 | `top=0,bottom=1,left=0,right=1,num=1` | Boundaries overlap | Fill top row | `1 2` |
 | 2 | — | — | `top=1`; fill right column | bottom-right = 3 |
 | 3 | `top=1<=bottom=1` | Row remains | Fill bottom right-to-left | bottom-left = 4 |

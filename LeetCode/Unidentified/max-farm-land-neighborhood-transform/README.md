@@ -34,12 +34,13 @@ Revise how the program transforms a matrix: for each cell, sum the available val
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > For the 3×3 matrix `{{1,0,1},{0,1,0},{1,0,1}}`, trace the center and a corner:
-> | Input | State | Action | Result |
-> |---|---|---|---|
-> | Center `(1,1)` | Sum `0` | Add all nine in-bounds values | Sum `5` |
-> | Center `(1,1)` | Sum `5` | Store `int(sqrt(5))` | `d[1][1] = 2` |
-> | Corner `(0,0)` | Sum `0` | Add its in-bounds 2×2 values | Sum `2` |
-> | Corner `(0,0)` | Sum `2` | Store `int(sqrt(2))` | `d[0][0] = 1` |
+>
+> | Input          | State   | Action                        | Result        |
+> | -------------- | ------- | ----------------------------- | ------------- |
+> | Center `(1,1)` | Sum `0` | Add all nine in-bounds values | Sum `5`       |
+> | Center `(1,1)` | Sum `5` | Store `int(sqrt(5))`          | `d[1][1] = 2` |
+> | Corner `(0,0)` | Sum `0` | Add its in-bounds 2×2 values  | Sum `2`       |
+> | Corner `(0,0)` | Sum `2` | Store `int(sqrt(2))`          | `d[0][0] = 1` |
 
 ## 7. Pseudocode
 

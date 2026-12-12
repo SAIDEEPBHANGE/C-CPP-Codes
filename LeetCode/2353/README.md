@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is an **ordered ranking / mutable key** design problem. Ratings change, but a top-item query must remain fast.
-> | Requirement | Representation |
-> |---|---|
-> | Food's current rating | `foodrate` map |
-> | Food's cuisine | `foodcui` map |
-> | Cuisine ranking | set of `(-rating, food)` pairs |
+>
+> | Requirement           | Representation                 |
+> | --------------------- | ------------------------------ |
+> | Food's current rating | `foodrate` map                 |
+> | Food's cuisine        | `foodcui` map                  |
+> | Cuisine ranking       | set of `(-rating, food)` pairs |
 
 ## 4. Approaches
 
@@ -73,12 +74,13 @@ Code मधील state आणि updates हे rating आणि नावा�
 Dry run मध्ये rating आणि नावावर क्रमबद्ध set ठेवणे कसे घडते ते प्रत्येक टप्प्यावर तपासा.
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | State/operation | Japanese set (ordered) | Answer |
-> |---|---|---|
-> | Initialize Sushi 4, Ramen 4 | `{(-4,Ramen),(-4,Sushi)}` | — |
-> | `highestRated("Japanese")` | same | `Ramen` |
-> | `changeRating("Sushi",6)` | `{(-6,Sushi),(-4,Ramen)}` | — |
-> | `highestRated("Japanese")` | same | `Sushi` |
+>
+> | State/operation             | Japanese set (ordered)    | Answer  |
+> | --------------------------- | ------------------------- | ------- |
+> | Initialize Sushi 4, Ramen 4 | `{(-4,Ramen),(-4,Sushi)}` | —       |
+> | `highestRated("Japanese")`  | same                      | `Ramen` |
+> | `changeRating("Sushi",6)`   | `{(-6,Sushi),(-4,Ramen)}` | —       |
+> | `highestRated("Japanese")`  | same                      | `Sushi` |
 
 ## 9. Complexity
 

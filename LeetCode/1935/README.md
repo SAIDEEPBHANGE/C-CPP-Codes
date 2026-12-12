@@ -8,21 +8,23 @@ Example: `text="hello world"`, broken=`"ad"` → `hello` works, `world` has `d`,
 ## Pattern clues
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
+>
+> | Clue                                   | Pattern              |
+> | -------------------------------------- | -------------------- |
 > | fixed alphabet of 26 lowercase letters | boolean lookup table |
-> | each word independently valid/invalid | tokenize and scan |
-> | repeated character membership checks | preprocess lookup |
+> | each word independently valid/invalid  | tokenize and scan    |
+> | repeated character membership checks   | preprocess lookup    |
 
 ## Approaches
 
 > **मराठी:** सोप्या उपायापासून सुरुवात करा आणि constraints नुसार योग्य optimization निवडा.
-> | Method | Status | Cost |
-> |---|---|---|
-> | For each char, `string.find` among broken letters | Correct source v1; roughly `O(T*B)` |
-> | Mark broken letters, scan each word once | Selected v2; `O(B+T)` |
-> | Remove broken chars then count remaining words | Incorrect; a partially typed word is untypeable |
-> | Compare whole word with broken string | Incorrect; membership, not equality, matters |
+>
+> | Method                                            | Status                                          | Cost |
+> | ------------------------------------------------- | ----------------------------------------------- | ---- |
+> | For each char, `string.find` among broken letters | Correct source v1; roughly `O(T*B)`             |
+> | Mark broken letters, scan each word once          | Selected v2; `O(B+T)`                           |
+> | Remove broken chars then count remaining words    | Incorrect; a partially typed word is untypeable |
+> | Compare whole word with broken string             | Incorrect; membership, not equality, matters    |
 
 ## Flowchart
 
@@ -45,10 +47,11 @@ flowchart TD
 > **मराठी:** मुख्य observation समजल्यावर algorithm चे steps लक्षात ठेवणे सोपे होते.
 > `canBeTypedWords_v2` builds `broken[26]`, streams words with `stringstream`, checks characters and breaks at first bad one. v1 uses `find` for every broken letter in each word. Both count words, not letters; `main` compares versions.
 > Dry run (`"hello world"`, broken=`"ad"`):
-> | Word | Broken hit? | Count after |
-> |---|---|---:|
-> | hello | none | 1 |
-> | world | `d` | 1 |
+>
+> | Word  | Broken hit? | Count after |
+> | ----- | ----------- | ----------: |
+> | hello | none        |           1 |
+> | world | `d`         |           1 |
 
 ## Edge cases
 

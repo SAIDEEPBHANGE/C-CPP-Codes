@@ -20,10 +20,11 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > Look for a **fixed-difference subsequence** in a sorted/unique array. Membership queries are a good fit for a hash set.
-> | Approach | Work | Use |
-> |---|---:|---|
-> | Three nested index loops | `O(n^3)` | Direct reference/brute force |
-> | Hash set + two expected `O(1)` lookups | `O(n)` expected | Source's optimized method |
+>
+> | Approach                               |            Work | Use                          |
+> | -------------------------------------- | --------------: | ---------------------------- |
+> | Three nested index loops               |        `O(n^3)` | Direct reference/brute force |
+> | Hash set + two expected `O(1)` lookups | `O(n)` expected | Source's optimized method    |
 
 ## 4. Approaches
 
@@ -71,11 +72,12 @@ Code मधील state आणि updates हे पहिल्या मूल
 Dry run मध्ये पहिल्या मूल्यावरून उर्वरित दोन मूल्ये शोधणे कसे घडते ते प्रत्येक टप्प्यावर तपासा.
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
+>
 > | `x` | `x+3` exists? | `x+6` exists? | Count |
-> |---:|---|---|---:|
-> | 0 | 3: no | — | 0 |
-> | 1 | 4: yes | 7: yes | 1 |
-> | 4 | 7: yes | 10: yes | 2 |
+> | --: | ------------- | ------------- | ----: |
+> |   0 | 3: no         | —             |     0 |
+> |   1 | 4: yes        | 7: yes        |     1 |
+> |   4 | 7: yes        | 10: yes       |     2 |
 
 ## 9. Complexity
 

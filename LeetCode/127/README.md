@@ -88,14 +88,14 @@ Queue मध्ये `(word, distance)` ठेवा. प्रत्येक 
 - उपयोग: start व target दोन्ही माहीत असतील आणि graph मोठा असेल.
 - सावधगिरी: दोन frontiers जोडताना distance counting अचूक ठेवावी.
   | Approach | Time | Space | Pros | Cons |
-  |---|---:|---:|---|---|
+  | ------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------: | ------: | ----------------------------- | -------------------------------------- |
   | DFS + backtracking | Exponential worst case | `O(NL)` | Exhaustive path idea समजते | Shortest path साठी खूप slow |
   | Queue BFS | `O(N * 26 * L^2)` | `O(NL)` | सोपा आणि shortestness स्पष्ट | मोठा reachable region explore होऊ शकतो |
   | Level BFS | `O(N * 26 * L^2)` | `O(NL)` | Distance levels दिसायला सोपे | BFS पेक्षा asymptotically वेगळा नाही |
   | Bidirectional BFS | Worst-case standard BFS bound | `O(NL)` | अनेकदा कमी states explore करतो | दोन दिशांचे frontiers manage करावे लागतात |
-  **Logically wrong:** BFS मध्ये visited न करता एखादा word वारंवार enqueue करणे search ला अनावश्यकपणे वाढवते आणि cycle असल्यास अडचण निर्माण करते.  
-  **Correct but inefficient:** DFS सर्व paths तपासतो.  
-  **योग्य निवड:** shortest path साठी BFS; मोठ्या search साठी bidirectional BFS.
+  | **Logically wrong:** BFS मध्ये visited न करता एखादा word वारंवार enqueue करणे search ला अनावश्यकपणे वाढवते आणि cycle असल्यास अडचण निर्माण करते. |
+  | **Correct but inefficient:** DFS सर्व paths तपासतो. |
+  | **योग्य निवड:** shortest path साठी BFS; मोठ्या search साठी bidirectional BFS. |
 
 ## 5. Flowchart
 
@@ -144,7 +144,7 @@ Queue मधील शब्द level-by-level बाहेर पडतात; 
 
 Input: `hit`, `cog`, `["hot","dot","dog","lot","log","cog"]`
 | Step | Variables | Condition | Action | Result |
-|---:|---|---|---|---|
+| ---: | ----------------- | ----------------------- | --------------------------------------------- | -------------------------- |
 | 1 | Queue `[(hit,1)]` | `cog` dictionary मध्ये आहे | Search सुरू | Distance 1 |
 | 2 | Pop `hit` | `hit != cog` | `hot` तयार होऊन dictionary मध्ये मिळतो; enqueue | `[(hot,2)]` |
 | 3 | Pop `hot` | Target नाही | `dot`, `lot` enqueue | `[(dot,3),(lot,3)]` |

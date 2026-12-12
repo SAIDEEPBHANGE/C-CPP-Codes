@@ -29,7 +29,7 @@ Ask: What indices can be reached with the current number of jumps? When have I f
 2. **Memoization / tabulation:** State is minimum jumps from index `i` to end; evaluate reachable successors. O(n²), O(n) memory.
 3. **Greedy layer expansion (provided final):** `currentEnd` is the end of the current jump-count layer; `farthest` is the next layer's farthest reachable index. When scan reaches `currentEnd`, commit one jump and set the next boundary.
    | Approach | Time | Space | Pros | Cons |
-   |---|---:|---:|---|---|
+   | ---------------------- | ----------: | ---------: | ------------------------------- | --------------------------------------------------- |
    | Recursive search | Exponential | O(n) stack | Clear choices | Repeats work |
    | Memoization/tabulation | O(n²) | O(n) | Easy to reason about optimality | Slower than necessary |
    | Greedy | O(n) | O(1) | Optimal and simple | Needs layer invariant and reachable-input guarantee |
@@ -67,7 +67,7 @@ Think of BFS without explicitly queuing indices. All indices in `[previousEnd+1,
 
 `[2,3,1,1,4]`:
 | Step | Variables | Condition | Action | Result |
-|---|---|---|---|---|
+| ---- | ------------------------- | -------------------- | ------------------------------- | -------------------------- |
 | 1 | `i=0,end=0,far=0,jumps=0` | Scan index 0 | `far=max(0,0+2)=2`; at boundary | jumps=1, end=2 |
 | 2 | `i=1,end=2` | Inside current layer | `far=max(2,1+3)=4` | Next layer reaches index 4 |
 | 3 | `i=2,end=2` | Boundary reached | jumps=2, end=4 | Destination reached |

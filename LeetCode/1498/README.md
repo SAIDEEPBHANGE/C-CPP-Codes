@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **sort + two pointers + combinatorial counting**.
-> | Condition | Count |
-> |---|---|
-> | `nums[l]+nums[r] <= target` | `2^(r-l)` |
-> | Otherwise | Decrease `r` |
-> | Modulo powers | Precompute powers of two |
+>
+> | Condition                   | Count                    |
+> | --------------------------- | ------------------------ |
+> | `nums[l]+nums[r] <= target` | `2^(r-l)`                |
+> | Otherwise                   | Decrease `r`             |
+> | Modulo powers               | Precompute powers of two |
 
 ## 4. Approaches
 
@@ -76,12 +77,13 @@ Dry run मध्ये क्रमवारीनंतर two pointers आण
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > For sorted `[3,5,6,7]`, target `9`:
-> | `l,r` | Min+max | Add | New count |
-> |---|---:|---:|---:|
-> | 0,3 | 10 | —, decrement `r` | 0 |
-> | 0,2 | 9 | `2²=4` | 4 |
-> | 1,2 | 11 | —, decrement `r` | 4 |
-> | 1,1 | 10 | —, decrement `r`; loop ends | 4 |
+>
+> | `l,r` | Min+max |                         Add | New count |
+> | ----- | ------: | --------------------------: | --------: |
+> | 0,3   |      10 |            —, decrement `r` |         0 |
+> | 0,2   |       9 |                      `2²=4` |         4 |
+> | 1,2   |      11 |            —, decrement `r` |         4 |
+> | 1,1   |      10 | —, decrement `r`; loop ends |         4 |
 
 ## 9. Complexity
 

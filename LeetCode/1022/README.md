@@ -44,7 +44,7 @@ Traversalमध्ये absent child ला `0` contribution मिळतो; l
 Source मधील `sumRootToLeaf_Recursive` निवडा. `sum = (sum << 1) | node->val` म्हणजे आधीच्या bits ला जागा देऊन नवीन bit जोडणे; recursive return left+right leaf totals. `sumRootToLeaf_IterativeDFS` आणि `sumRootToLeaf_BFS` हाच invariant अनुक्रमे stack/queueने राखतात. `main` फक्त तीन पद्धतींची तुलना करतो.
 Dry run (`1` root, children `0,1`):
 | Node | Prefix before | Prefix after | Leaf contribution |
-|---|---:|---:|---:|
+| ------- | ------------: | -----------: | ----------------: |
 | root 1 | 0 | 1 | — |
 | left 0 | 1 | 2 (`10₂`) | 2 |
 | right 1 | 1 | 3 (`11₂`) | 3 |

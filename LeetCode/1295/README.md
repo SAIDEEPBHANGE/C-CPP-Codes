@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is a simple **per-element digit property** scan.
-> | Method | When useful |
-> |---|---|
-> | Repeated division by 10 | Avoid temporary strings |
-> | `to_string` length | Clearest for general decimal formatting |
-> | Digit-length bounds | Fast if input ranges are fixed |
+>
+> | Method                  | When useful                             |
+> | ----------------------- | --------------------------------------- |
+> | Repeated division by 10 | Avoid temporary strings                 |
+> | `to_string` length      | Clearest for general decimal formatting |
+> | Digit-length bounds     | Fast if input ranges are fixed          |
 
 ## 4. Approaches
 
@@ -77,12 +78,13 @@ Dry run मध्ये प्रत्येक संख्येचे अं
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > Input `[12,345,2,7896]`:
+>
 > | Number | Digits | Even? | Count |
-> |---:|---:|---|---:|
-> | 12 | 2 | Yes | 1 |
-> | 345 | 3 | No | 1 |
-> | 2 | 1 | No | 1 |
-> | 7896 | 4 | Yes | 2 |
+> | -----: | -----: | ----- | ----: |
+> |     12 |      2 | Yes   |     1 |
+> |    345 |      3 | No    |     1 |
+> |      2 |      1 | No    |     1 |
+> |   7896 |      4 | Yes   |     2 |
 
 ## 9. Complexity
 

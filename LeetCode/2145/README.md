@@ -14,11 +14,12 @@ The hidden sequence has adjacent differences given by `differences`, and every v
 ## 3. Pattern identification + cheat sheet
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | Adjacent differences fix all relative values | Prefix sums |
-> | Unknown starting offset | Shift the whole prefix profile |
-> | Every shifted value must fit one interval | Range-width counting |
+>
+> | Clue                                         | Pattern                        |
+> | -------------------------------------------- | ------------------------------ |
+> | Adjacent differences fix all relative values | Prefix sums                    |
+> | Unknown starting offset                      | Shift the whole prefix profile |
+> | Every shifted value must fit one interval    | Range-width counting           |
 
 ## 4. Approaches
 

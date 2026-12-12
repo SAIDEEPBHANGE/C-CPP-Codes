@@ -14,11 +14,12 @@ Split `s` into consecutive groups of exactly `k` characters. Pad only the final 
 ## 3. Pattern identification + cheat sheet
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | Fixed-size sequential chunks | Index stepping / substring |
-> | Last chunk may be incomplete | Remainder-based padding |
-> | Need exact group width | `k - (n % k)` only if remainder nonzero |
+>
+> | Clue                         | Pattern                                 |
+> | ---------------------------- | --------------------------------------- |
+> | Fixed-size sequential chunks | Index stepping / substring              |
+> | Last chunk may be incomplete | Remainder-based padding                 |
+> | Need exact group width       | `k - (n % k)` only if remainder nonzero |
 
 ## 4. Approaches
 

@@ -16,12 +16,13 @@ Source: `838.cpp`; `pushDominoes(string dominoes)`.
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > Only initial force positions matter; process intervals between consecutive forces.
-> | Boundary forces | Interval result |
-> |---|---|
-> | `L ... L` | all `L` |
-> | `R ... R` | all `R` |
-> | `R ... L` | fill inward; possible center dot |
-> | `L ... R` | unchanged |
+>
+> | Boundary forces | Interval result                  |
+> | --------------- | -------------------------------- |
+> | `L ... L`       | all `L`                          |
+> | `R ... R`       | all `R`                          |
+> | `R ... L`       | fill inward; possible center dot |
+> | `L ... R`       | unchanged                        |
 
 ## 4. Approaches
 
@@ -70,11 +71,12 @@ The sentinels `L` before the string and `R` after it make edge gaps follow the s
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Input gap | Distances | Result |
-> |---|---|---|
-> | `R...L` | `R` and `L` move inward | `RR.LL` |
-> | `L.....R` | forces point outward | unchanged |
-> | `R...R` | same direction | `RRRRR` including boundaries' gap |
+>
+> | Input gap | Distances               | Result                            |
+> | --------- | ----------------------- | --------------------------------- |
+> | `R...L`   | `R` and `L` move inward | `RR.LL`                           |
+> | `L.....R` | forces point outward    | unchanged                         |
+> | `R...R`   | same direction          | `RRRRR` including boundaries' gap |
 
 ## 9. Complexity
 

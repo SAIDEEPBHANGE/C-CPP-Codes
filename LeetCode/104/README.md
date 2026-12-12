@@ -49,12 +49,13 @@ Depth(node) = 0 if null; अन्यथा `1 + max(depth(left), depth(right))`
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > Tree `1` with left `2` → `2.left=4`, right `3`:
+>
 > | Node | left depth | right depth | returned depth |
-> |---|---:|---:|---:|
-> | 4 | 0 | 0 | 1 |
-> | 2 | 1 | 0 | 2 |
-> | 3 | 0 | 0 | 1 |
-> | 1 | 2 | 1 | 3 |
+> | ---- | ---------: | ----------: | -------------: |
+> | 4    |          0 |           0 |              1 |
+> | 2    |          1 |           0 |              2 |
+> | 3    |          0 |           0 |              1 |
+> | 1    |          2 |           1 |              3 |
 
 ## 9. Complexity
 

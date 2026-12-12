@@ -20,12 +20,13 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **arithmetic-series aggregation**.
-> | Quantity | Formula |
-> |---|---|
-> | Sum `1...n` | `n(n+1)/2` |
-> | Number of multiples of `m` | `k=floor(n/m)` |
-> | Sum of multiples | `m*k(k+1)/2` |
-> | Difference | `total - 2*divisibleSum` |
+>
+> | Quantity                   | Formula                  |
+> | -------------------------- | ------------------------ |
+> | Sum `1...n`                | `n(n+1)/2`               |
+> | Number of multiples of `m` | `k=floor(n/m)`           |
+> | Sum of multiples           | `m*k(k+1)/2`             |
+> | Difference                 | `total - 2*divisibleSum` |
 
 ## 4. Approaches
 
@@ -69,12 +70,13 @@ Dry run मध्ये एकूण बेरजेतून प्रत्य
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > `n=10,m=3`:
-> | Value | Calculation |
-> |---|---:|
-> | Total | `10*11/2 = 55` |
-> | `k` | `10/3 = 3` |
+>
+> | Value         |    Calculation |
+> | ------------- | -------------: |
+> | Total         | `10*11/2 = 55` |
+> | `k`           |     `10/3 = 3` |
 > | Divisible sum | `3*3*4/2 = 18` |
-> | Answer | `55-2*18 = 19` |
+> | Answer        | `55-2*18 = 19` |
 
 ## 9. Complexity
 

@@ -14,11 +14,12 @@ Count all nonempty contiguous subarrays whose elements are all zero.
 ## 3. Pattern identification + cheat sheet
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | Contiguous all-zero ranges | Consecutive run |
-> | Count subarrays ending at current index | Rolling DP |
-> | Run length `r` | Add `r` new subarrays |
+>
+> | Clue                                    | Pattern               |
+> | --------------------------------------- | --------------------- |
+> | Contiguous all-zero ranges              | Consecutive run       |
+> | Count subarrays ending at current index | Rolling DP            |
+> | Run length `r`                          | Add `r` new subarrays |
 
 ## 4. Approaches
 

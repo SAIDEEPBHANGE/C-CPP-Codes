@@ -13,7 +13,7 @@ Find the smallest axis-aligned rectangle containing every 1 in a binary grid. A 
 
 Single grid scan maintaining coordinate extrema. हा मुख्य pattern आहे.
 | Clue | What it suggests |
-|---|---|
+| ------------------------------------------------------------------ | ----------------------------------------------------------- |
 | Output depends on single grid scan maintaining coordinate extrema. | Keep only the relevant state; avoid unrelated recomputation |
 | Need to preserve the stated condition | State an invariant before coding |
 | Input scan/order matters | Update once per item and test boundaries |
@@ -53,11 +53,12 @@ Flow समजताना decision condition आणि update invariant शी 
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Step | State / action |
-> |---:|---|
-> | 1 | On the sample, ones occur at rows {0,1}, columns {0,1} |
-> | 2 | height=1-0+1=2, width=2 |
-> | 3 | area=4. |
+>
+> | Step | State / action                                         |
+> | ---: | ------------------------------------------------------ |
+> |    1 | On the sample, ones occur at rows {0,1}, columns {0,1} |
+> |    2 | height=1-0+1=2, width=2                                |
+> |    3 | area=4.                                                |
 
 ## 9. Complexity
 

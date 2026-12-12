@@ -60,7 +60,7 @@ Failed branch वर board आणि तिन्ही occupancy marks restore 
 
 एका blank `(r,c)` वर:
 | candidate | row used? | col used? | box used? | action |
-|---:|:---:|:---:|:---:|---|
+| -----------------: | :-------: | :-------: | :-------: | ------------------------- |
 | 1 | yes | — | — | skip |
 | 2 | no | no | no | place, mark, recurse |
 | deeper state fails | | | | restore `.` and all marks |

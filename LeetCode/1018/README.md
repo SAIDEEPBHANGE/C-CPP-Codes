@@ -16,11 +16,12 @@ Source: `1018.cpp`; `prefixesDivBy5(vector<int>& nums)`.
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > Streaming number construction with a small fixed modulus.
-> | Need | Pattern |
-> |---|---|
-> | Append next binary digit | `value = 2*value + bit` |
-> | Only divisibility matters | Keep remainder modulo 5 |
-> | One result per prefix | Append boolean each step |
+>
+> | Need                      | Pattern                  |
+> | ------------------------- | ------------------------ |
+> | Append next binary digit  | `value = 2*value + bit`  |
+> | Only divisibility matters | Keep remainder modulo 5  |
+> | One result per prefix     | Append boolean each step |
 
 ## 4. Approaches
 
@@ -61,11 +62,12 @@ Only remainder is needed because values with the same remainder stay equivalent 
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
+>
 > | Bit | Calculation | Remainder | Divisible? |
-> |---:|---|---:|---|
-> | 0 | `(0·2+0)%5` | 0 | true |
-> | 1 | `(0·2+1)%5` | 1 | false |
-> | 1 | `(1·2+1)%5` | 3 | false |
+> | --: | ----------- | --------: | ---------- |
+> |   0 | `(0·2+0)%5` |         0 | true       |
+> |   1 | `(0·2+1)%5` |         1 | false      |
+> |   1 | `(1·2+1)%5` |         3 | false      |
 
 ## 9. Complexity
 

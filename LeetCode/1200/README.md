@@ -14,11 +14,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > Sorting makes nearest values adjacent; scan adjacent gaps.
-> | Goal | Technique |
-> |---|---|
-> | Minimum pair difference | Sort then adjacent scan |
-> | Keep all ties | Clear on a new minimum; append on equal |
-> | Sorted output | Scan sorted input order |
+>
+> | Goal                    | Technique                               |
+> | ----------------------- | --------------------------------------- |
+> | Minimum pair difference | Sort then adjacent scan                 |
+> | Keep all ties           | Clear on a new minimum; append on equal |
+> | Sorted output           | Scan sorted input order                 |
 
 ## 4. Approaches
 
@@ -64,11 +65,12 @@ flowchart TD
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > Sorted input `[1,2,4,6]`:
-> | Pair | Gap | Action |
-> |---|---:|---|
-> | `(1,2)` | 1 | New minimum; save |
-> | `(2,4)` | 2 | Ignore |
-> | `(4,6)` | 2 | Ignore |
+>
+> | Pair    | Gap | Action            |
+> | ------- | --: | ----------------- |
+> | `(1,2)` |   1 | New minimum; save |
+> | `(2,4)` |   2 | Ignore            |
+> | `(4,6)` |   2 | Ignore            |
 
 ## 9. Complexity
 

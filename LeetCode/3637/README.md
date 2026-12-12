@@ -13,7 +13,7 @@ A trionic array has three strict phases: increasing, then decreasing, then incre
 
 Finite-state scan for monotonic phases. हा मुख्य pattern आहे.
 | Clue | What it suggests |
-|---|---|
+| --------------------------------------------------------- | ----------------------------------------------------------- |
 | Output depends on finite-state scan for monotonic phases. | Keep only the relevant state; avoid unrelated recomputation |
 | Need to preserve the stated condition | State an invariant before coding |
 | Input scan/order matters | Update once per item and test boundaries |
@@ -53,12 +53,13 @@ Flow समजताना decision condition आणि update invariant शी 
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Step | State / action |
-> |---:|---|
-> | 1 | `[1,3,2,4]`: state rise consumes 1→3 |
-> | 2 | fall consumes 3→2 |
-> | 3 | final rise consumes 2→4 |
-> | 4 | all phases exist. |
+>
+> | Step | State / action                       |
+> | ---: | ------------------------------------ |
+> |    1 | `[1,3,2,4]`: state rise consumes 1→3 |
+> |    2 | fall consumes 3→2                    |
+> |    3 | final rise consumes 2→4              |
+> |    4 | all phases exist.                    |
 
 ## 9. Complexity
 

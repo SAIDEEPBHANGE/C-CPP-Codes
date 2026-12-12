@@ -13,7 +13,7 @@ An operation flips exactly three consecutive bits. Find the minimum operations t
 
 Greedy forced left-to-right bit fixing. हा मुख्य pattern आहे.
 | Clue | What it suggests |
-|---|---|
+| --------------------------------------------------------- | ----------------------------------------------------------- |
 | Output depends on greedy forced left-to-right bit fixing. | Keep only the relevant state; avoid unrelated recomputation |
 | Need to preserve the stated condition | State an invariant before coding |
 | Input scan/order matters | Update once per item and test boundaries |
@@ -53,11 +53,12 @@ Flow समजताना decision condition आणि update invariant शी 
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Step | State / action |
-> |---:|---|
-> | 1 | `[0,0,0,0,1]`: flip 0–2 → `[1,1,1,0,1]` |
-> | 2 | flip 3–5 unavailable, so final bit 3 remains 0 |
-> | 3 | return -1. |
+>
+> | Step | State / action                                 |
+> | ---: | ---------------------------------------------- |
+> |    1 | `[0,0,0,0,1]`: flip 0–2 → `[1,1,1,0,1]`        |
+> |    2 | flip 3–5 unavailable, so final bit 3 remains 0 |
+> |    3 | return -1.                                     |
 
 ## 9. Complexity
 

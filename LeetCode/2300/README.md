@@ -14,11 +14,12 @@ For each spell, count potions for which `spell * potion >= success`. Return coun
 ## 3. Pattern identification + cheat sheet
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | One operand fixed per query | Derive threshold |
-> | Sorted values with monotonic predicate | Lower-bound binary search |
-> | Need count of all values above boundary | `n - firstValidIndex` |
+>
+> | Clue                                    | Pattern                   |
+> | --------------------------------------- | ------------------------- |
+> | One operand fixed per query             | Derive threshold          |
+> | Sorted values with monotonic predicate  | Lower-bound binary search |
+> | Need count of all values above boundary | `n - firstValidIndex`     |
 
 ## 4. Approaches
 

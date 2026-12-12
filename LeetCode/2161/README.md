@@ -14,11 +14,12 @@ Rearrange values so that elements smaller than pivot come first, then values equ
 ## 3. Pattern identification + cheat sheet
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Requirement | Pattern |
-> |---|---|
-> | Three value classes | Stable partition |
+>
+> | Requirement             | Pattern              |
+> | ----------------------- | -------------------- |
+> | Three value classes     | Stable partition     |
 > | Preserve original order | Scan in source order |
-> | Small number of buckets | Multi-pass append |
+> | Small number of buckets | Multi-pass append    |
 
 ## 4. Approaches
 

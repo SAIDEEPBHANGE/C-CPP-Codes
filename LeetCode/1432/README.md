@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **greedy digit replacement by place value**, with a leading-digit constraint.
-> | Goal | First eligible digit | Replacement |
-> |---|---|---|
-> | Maximize | First digit not 9 | Replace all its copies with 9 |
-> | Minimize, first digit | First digit not 1 or 0 | Replace all copies with 1 |
-> | Minimize, later digit | First digit not 0 or 1 | Replace all copies with 0 |
+>
+> | Goal                  | First eligible digit   | Replacement                   |
+> | --------------------- | ---------------------- | ----------------------------- |
+> | Maximize              | First digit not 9      | Replace all its copies with 9 |
+> | Minimize, first digit | First digit not 1 or 0 | Replace all copies with 1     |
+> | Minimize, later digit | First digit not 0 or 1 | Replace all copies with 0     |
 
 ## 4. Approaches
 
@@ -79,11 +80,12 @@ Dry run मध्ये स्थानमूल्य पाहून निव
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > For `num=555`:
-> | Construction | Replacement | Result |
-> |---|---|---:|
-> | Maximum | `5→9` | 999 |
-> | Minimum | leading `5→1` | 111 |
-> | Difference | `999-111` | 888 |
+>
+> | Construction | Replacement   | Result |
+> | ------------ | ------------- | -----: |
+> | Maximum      | `5→9`         |    999 |
+> | Minimum      | leading `5→1` |    111 |
+> | Difference   | `999-111`     |    888 |
 
 ## 9. Complexity
 

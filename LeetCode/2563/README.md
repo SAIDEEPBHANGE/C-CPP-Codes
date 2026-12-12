@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **sort + binary search over valid partner ranges**.
-> | Need for each `i` | Search |
-> |---|---|
-> | First partner sum `>= lower` | `lower_bound(lower-nums[i])` |
-> | First partner sum `> upper` | `upper_bound(upper-nums[i])` |
-> | Keep `i<j` | Search only suffix beginning at `i+1` |
+>
+> | Need for each `i`            | Search                                |
+> | ---------------------------- | ------------------------------------- |
+> | First partner sum `>= lower` | `lower_bound(lower-nums[i])`          |
+> | First partner sum `> upper`  | `upper_bound(upper-nums[i])`          |
+> | Keep `i<j`                   | Search only suffix beginning at `i+1` |
 
 ## 4. Approaches
 
@@ -75,12 +76,13 @@ Dry run मध्ये sorted array मध्ये योग्य partner च
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > For `[1,3,5]`, bounds `[4,6]`:
-> | `i`, value | acceptable partner values | Added |
-> |---|---|---:|
-> | 0, 1 | `[3,5]` | 2 |
-> | 1, 3 | `[1,3]` in suffix `[5]`: none | 0 |
-> | 2, 5 | no suffix | 0 |
-> Total `2`.
+>
+> | `i`, value | acceptable partner values     | Added |
+> | ---------- | ----------------------------- | ----: |
+> | 0, 1       | `[3,5]`                       |     2 |
+> | 1, 3       | `[1,3]` in suffix `[5]`: none |     0 |
+> | 2, 5       | no suffix                     |     0 |
+> | Total `2`. |
 
 ## 9. Complexity
 

@@ -14,11 +14,12 @@ Reorder the given two-letter words and concatenate selected words into the longe
 ## 3. Pattern identification + cheat sheet
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Word type | Pairing rule |
-> |---|---|
-> | `ab`, where `a != b` | Pair with `ba` |
-> | `aa` | Pair two for 4; possibly keep one for center |
-> | Count-based matching | Frequency map / greedy complement |
+>
+> | Word type            | Pairing rule                                 |
+> | -------------------- | -------------------------------------------- |
+> | `ab`, where `a != b` | Pair with `ba`                               |
+> | `aa`                 | Pair two for 4; possibly keep one for center |
+> | Count-based matching | Frequency map / greedy complement            |
 
 ## 4. Approaches
 

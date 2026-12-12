@@ -14,12 +14,13 @@ Delete any characters from a binary string, preserving order, so the resulting b
 ## 3. Pattern identification + cheat sheet
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Bit position | Greedy decision |
-> |---|---|
-> | Scan from right to left | Low bits first |
-> | `0` contributes no value | Always keep |
-> | `1` has current place value | Keep if it fits remaining `k` |
-> Pattern: **greedy by positional weight**.
+>
+> | Bit position                              | Greedy decision               |
+> | ----------------------------------------- | ----------------------------- |
+> | Scan from right to left                   | Low bits first                |
+> | `0` contributes no value                  | Always keep                   |
+> | `1` has current place value               | Keep if it fits remaining `k` |
+> | Pattern: **greedy by positional weight**. |
 
 ## 4. Approaches
 

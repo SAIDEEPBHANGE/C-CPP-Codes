@@ -14,11 +14,12 @@ Repeatedly replace adjacent non-coprime numbers by their least common multiple u
 ## 3. Pattern identification + cheat sheet
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | Only adjacent items interact | Stack |
+>
+> | Clue                             | Pattern                                   |
+> | -------------------------------- | ----------------------------------------- |
+> | Only adjacent items interact     | Stack                                     |
 > | A merge can enable another merge | Repeatedly compare new value to stack top |
-> | Need LCM | `a/gcd(a,b)*b` |
+> | Need LCM                         | `a/gcd(a,b)*b`                            |
 
 ## 4. Approaches
 

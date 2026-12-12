@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **ordered triplet optimization / prefix maximum + best difference**.
-> | At current `k` | Maintain |
-> |---|---|
-> | Best `nums[i]-nums[j]` with `i<j<k` | `MaxDiff` |
-> | Best earlier value for a future `j` | `MaxLeft` |
-> | Best product so far | `MaxResult` |
+>
+> | At current `k`                      | Maintain    |
+> | ----------------------------------- | ----------- |
+> | Best `nums[i]-nums[j]` with `i<j<k` | `MaxDiff`   |
+> | Best earlier value for a future `j` | `MaxLeft`   |
+> | Best product so far                 | `MaxResult` |
 
 ## 4. Approaches
 
@@ -75,13 +76,14 @@ Dry run मध्ये आधीचा सर्वोत्तम फरक �
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > For `[12,6,1,2,7]`:
+>
 > | Current index/value | Best result before | `MaxDiff` update | `MaxLeft` after |
-> |---|---:|---:|---:|
-> | 0 / 12 | 0 | 0 | 12 |
-> | 1 / 6 | 0 | 6 | 12 |
-> | 2 / 1 | 0 | 11 | 12 |
-> | 3 / 2 | 22 | 11 | 12 |
-> | 4 / 7 | 77 | 11 | 12 |
+> | ------------------- | -----------------: | ---------------: | --------------: |
+> | 0 / 12              |                  0 |                0 |              12 |
+> | 1 / 6               |                  0 |                6 |              12 |
+> | 2 / 1               |                  0 |               11 |              12 |
+> | 3 / 2               |                 22 |               11 |              12 |
+> | 4 / 7               |                 77 |               11 |              12 |
 
 ## 9. Complexity
 

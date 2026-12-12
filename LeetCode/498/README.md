@@ -16,11 +16,12 @@ Source: `498.cpp`; `findDiagonalOrder(vector<vector<int>>& mat)`.
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > Matrix elements share diagonal index `d=r+c`; parity controls direction.
-> | Clue | Pattern |
-> |---|---|
-> | Same `r+c` | Diagonal grouping |
-> | Alternating sweep direction | Parity-based traversal |
-> | Need each cell once | Boundary-clamped coordinates |
+>
+> | Clue                        | Pattern                      |
+> | --------------------------- | ---------------------------- |
+> | Same `r+c`                  | Diagonal grouping            |
+> | Alternating sweep direction | Parity-based traversal       |
+> | Need each cell once         | Boundary-clamped coordinates |
 
 ## 4. Approaches
 
@@ -64,11 +65,12 @@ The start is clamped to the last row or column so rectangular matrices work.
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | `d` | Cells visited | Direction |
-> |---:|---|---|
-> | 0 | `(0,0)` | up-right |
-> | 1 | `(0,1),(1,0)` | down-left |
-> | 2 | `(2,0),(1,1),(0,2)` | up-right |
+>
+> | `d` | Cells visited       | Direction |
+> | --: | ------------------- | --------- |
+> |   0 | `(0,0)`             | up-right  |
+> |   1 | `(0,1),(1,0)`       | down-left |
+> |   2 | `(2,0),(1,1),(0,2)` | up-right  |
 
 ## 9. Complexity
 

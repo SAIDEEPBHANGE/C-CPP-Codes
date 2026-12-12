@@ -14,11 +14,12 @@ Use this page to choose the right code-specific revision note. या folder म
 ## 3. Available solutions
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Code-derived topic | Revision notes | Source |
-> |---|---|---|
+>
+> | Code-derived topic                                        | Revision notes                                                             | Source                                                                          |
+> | --------------------------------------------------------- | -------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
 > | 3×3 neighborhood sum, square-root transform, maximum scan | [Neighborhood transform](./max-farm-land-neighborhood-transform/README.md) | `max-farm-land-neighborhood-transform/max-farm-land-neighborhood-transform.cpp` |
-> | Decimal digit reversal and absolute difference | [Mirror distance](./mirror-distance-number-reversal/README.md) | `mirror-distance-number-reversal/mirror-distance-number-reversal.cpp` |
-> | Check whether a target occurs in a vector | [Target presence](./target-presence-check-min-operations/README.md) | `target-presence-check-min-operations/target-presence-check-min-operations.cpp` |
+> | Decimal digit reversal and absolute difference            | [Mirror distance](./mirror-distance-number-reversal/README.md)             | `mirror-distance-number-reversal/mirror-distance-number-reversal.cpp`           |
+> | Check whether a target occurs in a vector                 | [Target presence](./target-presence-check-min-operations/README.md)        | `target-presence-check-min-operations/target-presence-check-min-operations.cpp` |
 
 ## 4. How to use this index
 

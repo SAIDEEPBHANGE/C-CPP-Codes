@@ -14,11 +14,12 @@ Partition all values into the fewest groups so that within each group, `max-min 
 ## 3. Pattern identification + cheat sheet
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | Minimize number of groups under max-min bound | Sort + greedy |
-> | Group constraint depends on smallest value | Fix group minimum |
-> | Values are bounded nonnegative integers | Counting array alternative |
+>
+> | Clue                                          | Pattern                    |
+> | --------------------------------------------- | -------------------------- |
+> | Minimize number of groups under max-min bound | Sort + greedy              |
+> | Group constraint depends on smallest value    | Fix group minimum          |
+> | Values are bounded nonnegative integers       | Counting array alternative |
 
 ## 4. Approaches
 

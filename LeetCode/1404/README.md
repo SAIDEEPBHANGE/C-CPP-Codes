@@ -20,10 +20,11 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **binary arithmetic by scanning bits with carry**.
-> | Effective low bit | Operation | Steps |
-> |---|---|---:|
-> | 0 | Divide by 2 | 1 |
-> | 1 | Add 1, then divide | 2 |
+>
+> | Effective low bit | Operation          | Steps |
+> | ----------------- | ------------------ | ----: |
+> | 0                 | Divide by 2        |     1 |
+> | 1                 | Add 1, then divide |     2 |
 
 ## 4. Approaches
 
@@ -75,11 +76,12 @@ Dry run मध्ये उजवीकडून bits आणि carry तपा�
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > For `"10"`:
-> | Bit processed | Carry in | Effective bit | Steps added | Carry out |
-> |---|---:|---:|---:|---:|
-> | index 1 (`0`) | 0 | 0 | 1 | 0 |
-> | leading bit | — | — | final 0 | — |
-> Answer `1` (`10` → `1`).
+>
+> | Bit processed            | Carry in | Effective bit | Steps added | Carry out |
+> | ------------------------ | -------: | ------------: | ----------: | --------: |
+> | index 1 (`0`)            |        0 |             0 |           1 |         0 |
+> | leading bit              |        — |             — |     final 0 |         — |
+> | Answer `1` (`10` → `1`). |
 
 ## 9. Complexity
 

@@ -20,10 +20,11 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **DP by remainder**: keep the best sum for each residue modulo 3.
-> | State | Meaning |
-> |---|---|
-> | `dp[r]` | Best reachable sum with remainder `r` |
-> | Add value `x` | Move to `(r+x)%3` |
+>
+> | State             | Meaning                                         |
+> | ----------------- | ----------------------------------------------- |
+> | `dp[r]`           | Best reachable sum with remainder `r`           |
+> | Add value `x`     | Move to `(r+x)%3`                               |
 > | Unreachable state | A negative sentinel makes reachability explicit |
 
 ## 4. Approaches
@@ -75,10 +76,11 @@ Dry run मध्ये प्रत्येक बाकीकरिता स
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > Correct DP for `[2]`:
-> | Step | `dp[0]` | `dp[1]` | `dp[2]` |
-> |---|---:|---:|---:|
-> | Start | 0 | 0 (unreachable placeholder) | 0 (unreachable placeholder) |
-> | Use 2 or skip | 0 | 0 | 2 |
+>
+> | Step          | `dp[0]` |                     `dp[1]` |                     `dp[2]` |
+> | ------------- | ------: | --------------------------: | --------------------------: |
+> | Start         |       0 | 0 (unreachable placeholder) | 0 (unreachable placeholder) |
+> | Use 2 or skip |       0 |                           0 |                           2 |
 
 ## 9. Complexity
 

@@ -13,7 +13,7 @@ A string of N/S/E/W moves traces a path. You may change at most k moves to maxim
 
 Prefix scan; maximize base displacement plus bounded repair gain. हा मुख्य pattern आहे.
 | Clue | What it suggests |
-|---|---|
+| ------------------------------------- | ----------------------------------------------------------- |
 | Output depends on prefix scan | Keep only the relevant state; avoid unrelated recomputation |
 | Need to preserve the stated condition | State an invariant before coding |
 | Input scan/order matters | Update once per item and test boundaries |
@@ -53,11 +53,12 @@ Flow समजताना decision condition आणि update invariant शी 
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Step | State / action |
-> |---:|---|
-> | 1 | For `"EW"`, k=0: after E distance=1 |
-> | 2 | after W distance=0 |
-> | 3 | best prefix remains 1. |
+>
+> | Step | State / action                      |
+> | ---: | ----------------------------------- |
+> |    1 | For `"EW"`, k=0: after E distance=1 |
+> |    2 | after W distance=0                  |
+> |    3 | best prefix remains 1.              |
 
 ## 9. Complexity
 

@@ -13,7 +13,7 @@ Given removable horizontal and vertical bars, find the largest square opening. C
 
 Longest consecutive run in two independent dimensions; answer is `min(runH, runV)+1`, squared. हा मुख्य pattern आहे.
 | Clue | What it suggests |
-|---|---|
+| ----------------------------------------------------------------------- | ----------------------------------------------------------- |
 | Output depends on longest consecutive run in two independent dimensions | Keep only the relevant state; avoid unrelated recomputation |
 | Need to preserve the stated condition | State an invariant before coding |
 | Input scan/order matters | Update once per item and test boundaries |
@@ -53,10 +53,11 @@ Flow समजताना decision condition आणि update invariant शी 
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Step | State / action |
-> |---:|---|
-> | 1 | `hBars=[2,3,5]`: scan 2→3 extends run to 2 |
-> | 2 | 5 resets it to 1. `vBars=[1,2,3]` has run 3. Side=`min(2,3)+1=3`, area=9. |
+>
+> | Step | State / action                                                            |
+> | ---: | ------------------------------------------------------------------------- |
+> |    1 | `hBars=[2,3,5]`: scan 2→3 extends run to 2                                |
+> |    2 | 5 resets it to 1. `vBars=[1,2,3]` has run 3. Side=`min(2,3)+1=3`, area=9. |
 
 ## 9. Complexity
 

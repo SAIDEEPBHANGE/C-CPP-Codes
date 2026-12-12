@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **row-wise histogram widths + vertical minimum accumulation**.
-> | State | Meaning |
-> |---|---|
-> | `dp[i][j]` | Consecutive ones ending at column `j` in row `i` |
-> | Extend upward | Minimum width over chosen row range |
-> | Add minimum | Number of rectangles ending at current bottom-right |
+>
+> | State         | Meaning                                             |
+> | ------------- | --------------------------------------------------- |
+> | `dp[i][j]`    | Consecutive ones ending at column `j` in row `i`    |
+> | Extend upward | Minimum width over chosen row range                 |
+> | Add minimum   | Number of rectangles ending at current bottom-right |
 
 ## 4. Approaches
 
@@ -78,13 +79,14 @@ Dry run मध्ये प्रत्येक तळाच्या कोप
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > For all-one `2×2`, widths are `[[1,2],[1,2]]`:
+>
 > | Bottom-right | Upward widths | Contribution |
-> |---|---|---:|
-> | (0,0) | 1 | 1 |
-> | (0,1) | 2 | 2 |
-> | (1,0) | 1,1 | 2 |
-> | (1,1) | 2,2 | 4 |
-> Total `9`.
+> | ------------ | ------------- | -----------: |
+> | (0,0)        | 1             |            1 |
+> | (0,1)        | 2             |            2 |
+> | (1,0)        | 1,1           |            2 |
+> | (1,1)        | 2,2           |            4 |
+> | Total `9`.   |
 
 ## 9. Complexity
 

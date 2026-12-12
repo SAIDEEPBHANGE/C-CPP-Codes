@@ -20,10 +20,11 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **custom comparator sorting** with a derived key `(popcount, value)`.
-> | Key component | Purpose |
-> |---|---|
-> | Popcount | Primary order |
-> | Integer value | Tie-break |
+>
+> | Key component  | Purpose                         |
+> | -------------- | ------------------------------- |
+> | Popcount       | Primary order                   |
+> | Integer value  | Tie-break                       |
 > | Cache popcount | Avoid recomputing in comparator |
 
 ## 4. Approaches
@@ -76,12 +77,13 @@ Dry run मध्ये popcount आणि मूल्य या जोडी�
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > For `[3,4,1]`:
-> | Value | Binary | Set bits |
-> |---:|---|---:|
-> | 1 | `001` | 1 |
-> | 4 | `100` | 1 |
-> | 3 | `011` | 2 |
-> Sorted result: `[1,4,3]`.
+>
+> |                     Value | Binary | Set bits |
+> | ------------------------: | ------ | -------: |
+> |                         1 | `001`  |        1 |
+> |                         4 | `100`  |        1 |
+> |                         3 | `011`  |        2 |
+> | Sorted result: `[1,4,3]`. |
 
 ## 9. Complexity
 

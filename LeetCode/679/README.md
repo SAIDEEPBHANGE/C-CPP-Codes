@@ -16,11 +16,12 @@ Source: `679.cpp`; `judgePoint24` converts cards to doubles and calls recursive 
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > Small input plus arbitrary operation order/parentheses suggests exhaustive backtracking over pairs.
-> | Clue | Pattern |
-> |---|---|
-> | Any two values may combine next | Pairwise search |
-> | Operations change remaining state size | Backtracking |
-> | Floating arithmetic | Epsilon comparison |
+>
+> | Clue                                   | Pattern            |
+> | -------------------------------------- | ------------------ |
+> | Any two values may combine next        | Pairwise search    |
+> | Operations change remaining state size | Backtracking       |
+> | Floating arithmetic                    | Epsilon comparison |
 
 ## 4. Approaches
 
@@ -66,11 +67,12 @@ Each branch shrinks the list by one and restores its temporary value after recur
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Remaining values | Choice | Next state |
-> |---|---|---|
-> | `[4,1,8,7]` | combine `8-4` | `[1,7,4]` |
-> | `[1,7,4]` | combine `7-1` | `[6,4]` |
-> | `[6,4]` | multiply `6*4` | `[24]` → true |
+>
+> | Remaining values | Choice         | Next state    |
+> | ---------------- | -------------- | ------------- |
+> | `[4,1,8,7]`      | combine `8-4`  | `[1,7,4]`     |
+> | `[1,7,4]`        | combine `7-1`  | `[6,4]`       |
+> | `[6,4]`          | multiply `6*4` | `[24]` → true |
 
 ## 9. Complexity
 

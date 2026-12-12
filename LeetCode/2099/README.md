@@ -14,12 +14,13 @@ Choose exactly `k` elements with maximum possible sum, preserving the original r
 ## 3. Pattern identification + cheat sheet
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | Select top `k` by score | Sort or size-k heap |
-> | Preserve original order | Carry indices, restore by index |
-> | Ties allowed | Any valid maximum-sum choice |
-> Pattern: **selection followed by stable reconstruction**.
+>
+> | Clue                                                      | Pattern                         |
+> | --------------------------------------------------------- | ------------------------------- |
+> | Select top `k` by score                                   | Sort or size-k heap             |
+> | Preserve original order                                   | Carry indices, restore by index |
+> | Ties allowed                                              | Any valid maximum-sum choice    |
+> | Pattern: **selection followed by stable reconstruction**. |
 
 ## 4. Approaches
 

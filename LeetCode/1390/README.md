@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **divisor enumeration with paired factors**, plus an optional number-theory classification.
-> | Divisor found | Pair |
-> |---|---|
-> | `i` divides `n` | `n/i` |
-> | `i*i==n` | Count only once |
-> | Exactly four divisors | Add their sum |
+>
+> | Divisor found         | Pair            |
+> | --------------------- | --------------- |
+> | `i` divides `n`       | `n/i`           |
+> | `i*i==n`              | Count only once |
+> | Exactly four divisors | Add their sum   |
 
 ## 4. Approaches
 
@@ -84,11 +85,12 @@ Dry run मध्ये वर्गमूळापर्यंत विभा�
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > For `n=21`, factor pairs are:
-> | `i` | Paired factor | Count | Sum |
-> |---:|---:|---:|---:|
-> | 1 | 21 | 2 | 22 |
-> | 3 | 7 | 4 | 32 |
-> Exactly four, so add `32`.
+>
+> |                        `i` | Paired factor | Count | Sum |
+> | -------------------------: | ------------: | ----: | --: |
+> |                          1 |            21 |     2 |  22 |
+> |                          3 |             7 |     4 |  32 |
+> | Exactly four, so add `32`. |
 
 ## 9. Complexity
 

@@ -13,7 +13,7 @@ Count length-n arrays over m values with exactly k equal adjacent pairs, modulo 
 
 Combinatorics: choose equal edges, then multiply independent choices. हा मुख्य pattern आहे.
 | Clue | What it suggests |
-|---|---|
+| --------------------------------------------------------------------------------------- | ----------------------------------------------------------- |
 | Output depends on combinatorics: choose equal edges, then multiply independent choices. | Keep only the relevant state; avoid unrelated recomputation |
 | Need to preserve the stated condition | State an invariant before coding |
 | Input scan/order matters | Update once per item and test boundaries |
@@ -53,9 +53,10 @@ Flow समजताना decision condition आणि update invariant शी 
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Step | State / action |
-> |---:|---|
-> | 1 | n=3,m=2,k=1: `2*C(2,1)*1^(1)=4`. |
+>
+> | Step | State / action                   |
+> | ---: | -------------------------------- |
+> |    1 | n=3,m=2,k=1: `2*C(2,1)*1^(1)=4`. |
 
 ## 9. Complexity
 

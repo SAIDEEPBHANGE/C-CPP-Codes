@@ -8,21 +8,23 @@ Example: `nums1=[1,2,3]`, `nums2=[3,4]`, `count(5)=2` (`1+4`, `2+3`). Then `add(
 ## Pattern clues
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | many repeated sum queries | frequency map |
-> | only second array is mutable | update its count incrementally |
+>
+> | Clue                         | Pattern                           |
+> | ---------------------------- | --------------------------------- |
+> | many repeated sum queries    | frequency map                     |
+> | only second array is mutable | update its count incrementally    |
 > | pair count asks multiplicity | add frequency, not just existence |
 
 ## Approaches
 
 > **मराठी:** सोप्या उपायापासून सुरुवात करा आणि constraints नुसार योग्य optimization निवडा.
-> | Method | Status | Cost |
-> |---|---|---|
+>
+> | Method                                              | Status                                       | Cost |
+> | --------------------------------------------------- | -------------------------------------------- | ---- |
 > | Hash frequency of `nums2`; scan `nums1` complements | Selected; expected `count O(n1)`, `add O(1)` |
-> | Rebuild all pairs for every count | Correct brute force `O(n1*n2)` per query |
-> | Store only set of nums2 values | Incorrect; loses duplicate pair counts |
-> | Update value without decrement old frequency | Incorrect; stale counts remain |
+> | Rebuild all pairs for every count                   | Correct brute force `O(n1*n2)` per query     |
+> | Store only set of nums2 values                      | Incorrect; loses duplicate pair counts       |
+> | Update value without decrement old frequency        | Incorrect; stale counts remain               |
 
 ## Flowchart
 
@@ -42,11 +44,12 @@ Old frequency कमी केल्याशिवाय map actual `nums2`श�
 > **मराठी:** मुख्य observation समजल्यावर algorithm चे steps लक्षात ठेवणे सोपे होते.
 > `FindSumPairs` constructor copies arrays and builds `freq2`. `add` gets old value, decrements and erases zero frequency, changes the stored element and increments new frequency. `count` sums `freq2[tot-num]` for every `nums1` element. Distinct indices in `nums1` naturally each contribute.
 > Dry run (`nums1=[1,2,3]`, `nums2=[3,4]`, total 5):
+>
 > | `nums1` value | complement in nums2 | frequency | running count |
-> |---:|---:|---:|---:|
-> | 1 | 4 | 1 | 1 |
-> | 2 | 3 | 1 | 2 |
-> | 3 | 2 | 0 | 2 |
+> | ------------: | ------------------: | --------: | ------------: |
+> |             1 |                   4 |         1 |             1 |
+> |             2 |                   3 |         1 |             2 |
+> |             3 |                   2 |         0 |             2 |
 
 ## Edge cases
 

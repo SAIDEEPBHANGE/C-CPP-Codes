@@ -28,7 +28,7 @@ Ask: Are duplicate values equivalent at this depth? Have I distinguished skippin
 1. **Generate then deduplicate (provided brute variant):** Sort, recursively use each index once, collect results, sort/unique all answers. Correct but stores duplicate results and spends time deduplicating.
 2. **Skip duplicates during backtracking (optimized):** At a recursion level, if `i>start` and `a[i]==a[i-1]`, skip. Recurse from `i+1` so each index is used once. Sorted order also allows breaking when `a[i]>remaining`.
    | Approach | Time | Space | Pros | Cons |
-   |---|---:|---:|---|---|
+   | -------------------------- | ------------------------------: | ------------------------: | ------------------------------- | ---------------------------------- |
    | Generate + deduplicate | Exponential plus output sorting | Search + duplicate output | Easy correctness baseline | Wasteful memory/time |
    | Skip same-level duplicates | Exponential/output-sensitive | O(n) stack/path + output | Avoids duplicate branches early | Skip condition needs correct level |
 
@@ -65,7 +65,7 @@ Sort first. At each depth, choose one candidate index. Identical values at later
 
 Sorted `[1,1,2]`, target `3`:
 | Step | Variables | Condition | Action | Result |
-|---|---|---|---|---|
+| ---- | --------------------- | -------------------------- | -------------------- | --------------------------- |
 | 1 | `start=0, rem=3, i=0` | First 1 at level | Choose; recurse at 1 | Path `[1]`, rem 2 |
 | 2 | `start=1, rem=2, i=1` | First choice at this level | Choose 1; recurse | `[1,1]`, rem 1 |
 | 3 | deeper | 2 exceeds rem 1 | Break | Backtrack |

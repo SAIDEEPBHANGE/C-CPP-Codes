@@ -13,7 +13,7 @@ After deletions, every present character's frequency must differ from every othe
 
 Frequency histogram; enumerate a retained minimum frequency and cap others. हा मुख्य pattern आहे.
 | Clue | What it suggests |
-|---|---|
+| ------------------------------------- | ----------------------------------------------------------- |
 | Output depends on frequency histogram | Keep only the relevant state; avoid unrelated recomputation |
 | Need to preserve the stated condition | State an invariant before coding |
 | Input scan/order matters | Update once per item and test boundaries |
@@ -53,10 +53,11 @@ Flow समजताना decision condition आणि update invariant शी 
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Step | State / action |
-> |---:|---|
-> | 1 | Frequencies `[5,2]`, k=1: choose base=2 → keep 2, delete `5-(2+1)=2` |
-> | 2 | base=5 → delete the 2-count character entirely (2). Minimum is 2. |
+>
+> | Step | State / action                                                       |
+> | ---: | -------------------------------------------------------------------- |
+> |    1 | Frequencies `[5,2]`, k=1: choose base=2 → keep 2, delete `5-(2+1)=2` |
+> |    2 | base=5 → delete the 2-count character entirely (2). Minimum is 2.    |
 
 ## 9. Complexity
 

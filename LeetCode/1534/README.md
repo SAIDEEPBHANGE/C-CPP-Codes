@@ -16,13 +16,14 @@ Example: `[3,0,1,1,9,7]`, `(a,b,c)=(7,2,3)`: `(0,1,2)` values `(3,0,1)` satisfy 
 ## Approaches
 
 > **मराठी:** सोप्या उपायापासून सुरुवात करा आणि constraints नुसार योग्य optimization निवडा.
-> | Method | Correct? | Cost |
-> |---|---|---|
-> | Three nested loops + prune | Yes; selected, `O(n³)` worst, `O(1)` extra |
-> | Backtracking all 3-index combinations | Yes; source recursive method, `O(n³)` combinations, `O(1)` depth/selection |
-> | Check all pairs only / sort and greedily choose | No | all three pair constraints and original indices matter |
-> | Enumerate all subsets then inspect | Correct but more work | `O(2ⁿ)` vs only triples |
-> Source's “iterative greedy” is enumeration, not a greedy optimization.
+>
+> | Method                                                                 | Correct?                                                                   | Cost                                                   |
+> | ---------------------------------------------------------------------- | -------------------------------------------------------------------------- | ------------------------------------------------------ |
+> | Three nested loops + prune                                             | Yes; selected, `O(n³)` worst, `O(1)` extra                                 |
+> | Backtracking all 3-index combinations                                  | Yes; source recursive method, `O(n³)` combinations, `O(1)` depth/selection |
+> | Check all pairs only / sort and greedily choose                        | No                                                                         | all three pair constraints and original indices matter |
+> | Enumerate all subsets then inspect                                     | Correct but more work                                                      | `O(2ⁿ)` vs only triples                                |
+> | Source's “iterative greedy” is enumeration, not a greedy optimization. |
 
 ## Flowchart
 
@@ -48,7 +49,7 @@ First bound fail झाला तर त्या `i,j` साठी कोण�
 `countGoodTripletsIterative` वापरा. `i<j<k` uniqueness राखते; `abs(i-j)` fail झाल्यास `continue`; उरलेल्या दोन checks pass झाल्यावर count वाढतो. Recursive alternative `selected` मध्ये indices push/pop करून हाच triplet set बनवतो; `ak,bk,ck` parameters save करतो. `main` paired hard-coded cases चालवतो.
 Dry run (`[3,0,1]`, limits `7,2,3`):
 | `(i,j,k)` | Checks | Result |
-|---|---|---|
+| --------- | ------------------- | --------- |
 | `(0,1,2)` | `3≤7`, `1≤2`, `2≤3` | count = 1 |
 
 ## Edge cases

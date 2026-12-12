@@ -27,7 +27,7 @@ Ask: Can I define a subproblem with fixed boundaries? Which action gives a final
 3. **Memoization:** Cache each interval; O(n²) intervals and O(n) last choices.
 4. **Tabulation:** Fill intervals from shorter to longer dependency order. Provided code loops `left` descending, `right` ascending so subintervals are already available.
    | Approach | Time | Space | Pros | Cons |
-   |---|---:|---:|---|---|
+   | ---------------------- | --------------: | ----------: | ------------------------------ | ------------------ |
    | Enumerate burst orders | O(n!) (roughly) | O(n) stack | Literal model | Too many orders |
    | Memoized interval DP | O(n³) | O(n²)+stack | Natural recurrence | Recursive |
    | Bottom-up interval DP | O(n³) | O(n²) | Predictable iterative solution | Three nested loops |
@@ -63,12 +63,12 @@ In [`312.cpp`](./312.cpp), `solveRecursive` and `solveMemo` implement the interv
 
 For interval `[3,1,5]` with boundary values `1` and `8`:
 | Step | Variables | Condition | Action | Result |
-|---|---|---|---|---|
+| --------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- | ---------------- | --------------------------- | ------------------------------ |
 | 1 | `l=1,r=3` | Try `k=1` last | `1·3·8 + empty + best(1,3)` | Candidate |
 | 2 | `k=2` | Balloon `1` last | `1·1·8 + best(3) + best(5)` | Candidate `8 + 15 + 120 = 143` |
 | 3 | `k=3` | Balloon `5` last | `1·5·8 + best(3,1) + 0` | Candidate |
 | 4 | all `k` evaluated | — | Keep largest candidate | `dp[1][3]` |
-The precise calculation for each candidate uses already-optimal subintervals; this is why choosing “last” avoids simulating mutable neighbor lists.
+| The precise calculation for each candidate uses already-optimal subintervals; this is why choosing “last” avoids simulating mutable neighbor lists. |
 
 ## 9. Complexity Analysis
 

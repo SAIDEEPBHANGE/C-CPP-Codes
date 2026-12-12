@@ -8,21 +8,23 @@ Example: `0100`: `0101` साठी 1 flip, `1010` साठी 3; answer `1`. 
 ## Pattern clues
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | only two valid alternating shapes | compare candidate patterns |
-> | flip count equals mismatch count | Hamming distance |
+>
+> | Clue                                 | Pattern                      |
+> | ------------------------------------ | ---------------------------- |
+> | only two valid alternating shapes    | compare candidate patterns   |
+> | flip count equals mismatch count     | Hamming distance             |
 > | second target is complement of first | one count gives both answers |
 
 ## Approaches
 
 > **मराठी:** सोप्या उपायापासून सुरुवात करा आणि constraints नुसार योग्य optimization निवडा.
-> | Method | Status | Cost |
-> |---|---|---|
-> | Compare with both patterns in one scan | Selected `O(n)` / `O(1)` |
-> | Count mismatches against `0101...`, answer `min(x,n-x)` | Correct `O(n)` / `O(1)` |
-> | Build both target strings then compare | Correct, `O(n)` time / `O(n)` space |
-> | Greedily flip local equal pair without target | Incorrect; a flip affects both neighbors and may be suboptimal |
+>
+> | Method                                                  | Status                                                         | Cost |
+> | ------------------------------------------------------- | -------------------------------------------------------------- | ---- |
+> | Compare with both patterns in one scan                  | Selected `O(n)` / `O(1)`                                       |
+> | Count mismatches against `0101...`, answer `min(x,n-x)` | Correct `O(n)` / `O(1)`                                        |
+> | Build both target strings then compare                  | Correct, `O(n)` time / `O(n)` space                            |
+> | Greedily flip local equal pair without target           | Incorrect; a flip affects both neighbors and may be suboptimal |
 
 ## Flowchart
 
@@ -42,13 +44,14 @@ Only two possible patterns आहेत; त्यांपैकी कमी m
 > **मराठी:** मुख्य observation समजल्यावर algorithm चे steps लक्षात ठेवणे सोपे होते.
 > `approachPatternCompare` tests expected `'0'` at even indices and `'1'` at odd indices, while simultaneously counting opposite-start pattern mismatches. `approachGreedy` counts only first target and uses `n-mismatch`; `approachBuildPattern` materializes targets. `minOperations` forwards to compare method.
 > Dry run (`0100`):
+>
 > | Index | Actual | Pattern 0101 mismatch? | Pattern 1010 mismatch? |
-> |---:|---:|---|---|
-> | 0 | 0 | No | Yes |
-> | 1 | 1 | No | Yes |
-> | 2 | 0 | No | Yes |
-> | 3 | 0 | Yes | No |
-> | Total | — | 1 | 3 |
+> | ----: | -----: | ---------------------- | ---------------------- |
+> |     0 |      0 | No                     | Yes                    |
+> |     1 |      1 | No                     | Yes                    |
+> |     2 |      0 | No                     | Yes                    |
+> |     3 |      0 | Yes                    | No                     |
+> | Total |      — | 1                      | 3                      |
 
 ## Edge cases
 

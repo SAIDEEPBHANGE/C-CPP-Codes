@@ -35,10 +35,10 @@ Ask: Are searches independent or do words share prefixes? Can a prefix be abando
 1. **DFS once per word (provided brute variant):** Search from matching start cells, backtrack after each path. Correct, but repeats work for shared prefixes.
 2. **Trie + DFS (optimized):** Insert all words into a prefix tree, then walk the board while walking trie edges. A missing edge prunes that path. Store full word at terminal node; clear it after reporting to avoid duplicates.
    | Approach | Time | Space | Pros | Cons |
-   |---|---:|---:|---|---|
+   | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------: | ----------------------: | ----------------------------------------- | ---------------------------------------------- |
    | Separate word DFS | Up to O(W·R·C·4^L) | O(L) stack | Simple and reusable for one word | Repeats prefix exploration |
    | Trie + board DFS | Worst-case exponential in board path length; often much less via prefix pruning | O(total word chars + L) | Shares prefixes; efficient for word lists | Trie implementation/backtracking more involved |
-   `W` words, board `R×C`, max word length `L`. Trie does not make the theoretical worst case polynomial; its win is pruning common impossible prefixes. Brute force is correct but can time out on large inputs.
+   | `W` words, board `R×C`, max word length `L`. Trie does not make the theoretical worst case polynomial; its win is pruning common impossible prefixes. Brute force is correct but can time out on large inputs. |
 
 ## 5. Flowchart
 
@@ -75,7 +75,7 @@ Build a 26-child trie. Start DFS at every cell. Each DFS step must match a trie 
 
 For the path `o-a-t-h`:
 | Step | Variables | Condition | Action | Result |
-|---|---|---|---|---|
+| ---- | ------------------ | ------------------------- | ------------------------------ | ------------------------- |
 | 1 | cell `(0,0)`, root | Trie has `o` | Move to `o` node; mark visited | Prefix `o` |
 | 2 | `(0,1)` | Neighbor matches `a` edge | Move and mark | Prefix `oa` |
 | 3 | `(1,1)` | Neighbor matches `t` edge | Move and mark | Prefix `oat` |

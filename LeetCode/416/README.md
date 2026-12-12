@@ -16,11 +16,12 @@ Source: `416.cpp`; `canPartition(vector<int>& nums)`.
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > Equal partition is a 0/1 subset-sum problem.
-> | Clue | Pattern |
-> |---|---|
-> | Choose each number zero or one time | 0/1 knapsack |
-> | Reach a target sum | Boolean subset DP |
-> | Compress memory | 1D DP, iterate downward |
+>
+> | Clue                                | Pattern                 |
+> | ----------------------------------- | ----------------------- |
+> | Choose each number zero or one time | 0/1 knapsack            |
+> | Reach a target sum                  | Boolean subset DP       |
+> | Compress memory                     | 1D DP, iterate downward |
 
 ## 4. Approaches
 
@@ -64,13 +65,14 @@ Descending sums ensure the current number contributes at most once.
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Number processed | Reachable sums up to 11 |
-> |---|---|
-> | Start | `{0}` |
-> | 1 | `{0,1}` |
-> | 5 | `{0,1,5,6}` |
-> | 11 | target 11 becomes reachable |
-> | final 5 | remains true; answer `true` |
+>
+> | Number processed | Reachable sums up to 11     |
+> | ---------------- | --------------------------- |
+> | Start            | `{0}`                       |
+> | 1                | `{0,1}`                     |
+> | 5                | `{0,1,5,6}`                 |
+> | 11               | target 11 becomes reachable |
+> | final 5          | remains true; answer `true` |
 
 ## 9. Complexity
 

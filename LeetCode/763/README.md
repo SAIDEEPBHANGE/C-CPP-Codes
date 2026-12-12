@@ -16,11 +16,12 @@ Source: `763.cpp`; `partitionLabels(string s)`.
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > An interval must extend through the last occurrence of every character it contains.
-> | Clue | Pattern |
-> |---|---|
-> | Need all occurrences in same segment | Last-occurrence map |
+>
+> | Clue                                  | Pattern                 |
+> | ------------------------------------- | ----------------------- |
+> | Need all occurrences in same segment  | Last-occurrence map     |
 > | Segment end can expand while scanning | Greedy interval merging |
-> | Return segment sizes | Boundary difference |
+> | Return segment sizes                  | Boundary difference     |
 
 ## 4. Approaches
 
@@ -63,11 +64,12 @@ The segment closes only after every character in it has had its last appearance 
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Scanned chars | Last positions force end to | Segment |
-> |---|---:|---|
-> | `ababcbaca` | 8 | `[0..8]`, length 9 |
-> | `defegde` | 15 | `[9..15]`, length 7 |
-> | `hijhklij` | 23 | `[16..23]`, length 8 |
+>
+> | Scanned chars | Last positions force end to | Segment              |
+> | ------------- | --------------------------: | -------------------- |
+> | `ababcbaca`   |                           8 | `[0..8]`, length 9   |
+> | `defegde`     |                          15 | `[9..15]`, length 7  |
+> | `hijhklij`    |                          23 | `[16..23]`, length 8 |
 
 ## 9. Complexity
 

@@ -13,7 +13,7 @@ Support adding tasks, changing priority, removing tasks, and executing the task 
 
 Design data structure: ordered priority plus task lookup; lazy deletion for updates. हा मुख्य pattern आहे.
 | Clue | What it suggests |
-|---|---|
+| -------------------------------------------------------------------------- | ----------------------------------------------------------- |
 | Output depends on design data structure: ordered priority plus task lookup | Keep only the relevant state; avoid unrelated recomputation |
 | Need to preserve the stated condition | State an invariant before coding |
 | Input scan/order matters | Update once per item and test boundaries |
@@ -53,10 +53,11 @@ Flow समजताना decision condition आणि update invariant शी 
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Step | State / action |
-> |---:|---|
-> | 1 | Heap entries `(4,10),(4,12)`: highest pair is `(4,12)` → execute user 8/task 12 |
-> | 2 | remove it from active lookup. |
+>
+> | Step | State / action                                                                  |
+> | ---: | ------------------------------------------------------------------------------- |
+> |    1 | Heap entries `(4,10),(4,12)`: highest pair is `(4,12)` → execute user 8/task 12 |
+> |    2 | remove it from active lookup.                                                   |
 
 ## 9. Complexity
 

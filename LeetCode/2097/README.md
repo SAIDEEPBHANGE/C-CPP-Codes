@@ -482,7 +482,7 @@ Vertex `11` has difference `+1`, so `startPoint = 11`.
 
 For readability, assume each vertex has only the outgoing edge shown below.
 | Step | Current vertex | Unused outgoing edge? | Action | `result` after action |
-| ---: | -------------: | --------------------- | ------------------- | --------------------- |
+| ---------------: | -------------: | --------------------- | ------------------- | --------------------- |
 | 1 | 11 | Yes: `11 -> 9` | Remove edge; DFS(9) | `[]` |
 | 2 | 9 | Yes: `9 -> 4` | Remove edge; DFS(4) | `[]` |
 | 3 | 4 | Yes: `4 -> 5` | Remove edge; DFS(5) | `[]` |
@@ -492,7 +492,7 @@ For readability, assume each vertex has only the outgoing edge shown below.
 | 7 | 4 | No | Append `4`; return | `[1,5,4]` |
 | 8 | 9 | No | Append `9`; return | `[1,5,4,9]` |
 | 9 | 11 | No | Append `11`; return | `[1,5,4,9,11]` |
-After reversing:
+| After reversing: |
 
 ```text
 result = [11, 9, 4, 5, 1]

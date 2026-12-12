@@ -14,11 +14,12 @@ A descent period is a contiguous nonempty range where each next price is exactly
 ## 3. Pattern identification + cheat sheet
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | Contiguous subarrays | Consecutive-run counting |
-> | Each step follows a local relation | Rolling DP |
-> | Need count all subarrays ending here | Add current run length |
+>
+> | Clue                                 | Pattern                  |
+> | ------------------------------------ | ------------------------ |
+> | Contiguous subarrays                 | Consecutive-run counting |
+> | Each step follows a local relation   | Rolling DP               |
+> | Need count all subarrays ending here | Add current run length   |
 
 ## 4. Approaches
 
@@ -57,12 +58,13 @@ Each day contributes all valid descent subarrays that end on that day.
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
+>
 > | Price | Relation to previous | `dp` | Answer |
-> |---:|---|---:|---:|
-> | 3 | first | 1 | 1 |
-> | 2 | 3−1 | 2 | 3 |
-> | 1 | 2−1 | 3 | 6 |
-> | 4 | broken | 1 | 7 |
+> | ----: | -------------------- | ---: | -----: |
+> |     3 | first                |    1 |      1 |
+> |     2 | 3−1                  |    2 |      3 |
+> |     1 | 2−1                  |    3 |      6 |
+> |     4 | broken               |    1 |      7 |
 
 ## 9. Complexity
 

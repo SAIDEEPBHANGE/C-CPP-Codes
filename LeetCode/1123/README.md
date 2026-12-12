@@ -14,11 +14,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is a **postorder tree DP**: each subtree reports both a depth and a candidate answer.
-> | Subtree comparison | Answer |
-> |---|---|
-> | Equal deepest depths | Current node |
-> | Left deeper | Left candidate |
-> | Right deeper | Right candidate |
+>
+> | Subtree comparison   | Answer          |
+> | -------------------- | --------------- |
+> | Equal deepest depths | Current node    |
+> | Left deeper          | Left candidate  |
+> | Right deeper         | Right candidate |
 
 ## 4. Approaches
 
@@ -64,11 +65,12 @@ flowchart TD
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > At node `2`, its leaf children `7` and `4` have equal height:
-> | Node | Left height | Right height | Candidate returned |
-> |---|---:|---:|---|
-> | `7` leaf | 0 | 0 | `7`, height 1 |
-> | `4` leaf | 0 | 0 | `4`, height 1 |
-> | `2` | 1 | 1 | `2`, height 2 |
+>
+> | Node     | Left height | Right height | Candidate returned |
+> | -------- | ----------: | -----------: | ------------------ |
+> | `7` leaf |           0 |            0 | `7`, height 1      |
+> | `4` leaf |           0 |            0 | `4`, height 1      |
+> | `2`      |           1 |            1 | `2`, height 2      |
 
 ## 9. Complexity
 

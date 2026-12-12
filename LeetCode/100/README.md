@@ -56,11 +56,12 @@ Pairwise nodes compare करा. दोन्ही null म्हणजे त
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > `p=1(left=2)`, `q=1(right=2)`:
-> | pair | null/value check | result |
-> |---|---|---|
-> | `(1,1)` | values equal | compare children |
-> | `(2,null)` | exactly one null | false |
-> | root | left result false | false; right recursion unnecessary |
+>
+> | pair       | null/value check  | result                             |
+> | ---------- | ----------------- | ---------------------------------- |
+> | `(1,1)`    | values equal      | compare children                   |
+> | `(2,null)` | exactly one null  | false                              |
+> | root       | left result false | false; right recursion unnecessary |
 
 ## 9. Complexity
 

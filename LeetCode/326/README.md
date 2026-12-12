@@ -50,13 +50,14 @@ flowchart TD
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > `n=27`:
-> | candidate `pv` | comparison |
-> |---:|---|
-> | 1 | below 27 |
-> | 3 | below 27 |
-> | 9 | below 27 |
-> | 27 | equal → true |
-> `n=45`: maximum power modulo 45 nonzero → false.
+>
+> |                                   candidate `pv` | comparison   |
+> | -----------------------------------------------: | ------------ |
+> |                                                1 | below 27     |
+> |                                                3 | below 27     |
+> |                                                9 | below 27     |
+> |                                               27 | equal → true |
+> | `n=45`: maximum power modulo 45 nonzero → false. |
 
 ## 9. Complexity
 

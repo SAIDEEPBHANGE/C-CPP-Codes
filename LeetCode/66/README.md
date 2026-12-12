@@ -56,11 +56,12 @@ Rightmost digit ला 1 add करा. 9 नसल्यास काम सं
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > `[1,9,9]`:
-> | index (right→left) | digit | update | next |
-> |---:|---:|---|---|
-> | 2 | 9 | set to 0 | carry left |
-> | 1 | 9 | set to 0 | carry left |
-> | 0 | 1 | set to 2, return | `[2,0,0]` |
+>
+> | index (right→left) | digit | update           | next       |
+> | -----------------: | ----: | ---------------- | ---------- |
+> |                  2 |     9 | set to 0         | carry left |
+> |                  1 |     9 | set to 0         | carry left |
+> |                  0 |     1 | set to 2, return | `[2,0,0]`  |
 
 ## 9. Complexity
 

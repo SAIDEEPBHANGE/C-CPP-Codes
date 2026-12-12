@@ -15,11 +15,12 @@ Return a largest subset where every pair is divisible in one direction. For posi
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > Sorting makes divisibility order monotonic; the remaining task is a longest-path/subsequence DP.
-> | Clue | Pattern |
-> |---|---|
-> | Best chain ending at each index | 1D DP |
-> | Need actual subset, not just length | Parent/reconstruction |
-> | Pair relationship after sorting | LIS-style `O(n²)` transitions |
+>
+> | Clue                                | Pattern                       |
+> | ----------------------------------- | ----------------------------- |
+> | Best chain ending at each index     | 1D DP                         |
+> | Need actual subset, not just length | Parent/reconstruction         |
+> | Pair relationship after sorting     | LIS-style `O(n²)` transitions |
 
 ## 4. Approaches
 
@@ -61,10 +62,11 @@ Each `dp[i]` is the longest valid chain ending at `i`; backward scan madhun comp
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Sorted nums | DP update | Reconstruction |
-> |---|---|---|
-> | `[1,2,4,8]` | `[1,2,3,4]` | choose `8`, then `4`, `2`, `1` |
-> | result | — | `[8,4,2,1]` (valid; order need not be ascending) |
+>
+> | Sorted nums | DP update   | Reconstruction                                   |
+> | ----------- | ----------- | ------------------------------------------------ |
+> | `[1,2,4,8]` | `[1,2,3,4]` | choose `8`, then `4`, `2`, `1`                   |
+> | result      | —           | `[8,4,2,1]` (valid; order need not be ascending) |
 
 ## 9. Complexity
 

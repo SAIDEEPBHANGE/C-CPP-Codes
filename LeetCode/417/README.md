@@ -16,11 +16,12 @@ Source: `417.cpp`; DFS helper and `pacificAtlantic(vector<vector<int>>& heights)
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > Instead of checking a path outward from every cell, reverse edges and search inward from each destination boundary.
-> | Clue | Pattern |
-> |---|---|
-> | Reach a boundary destination from many cells | Reverse graph traversal |
-> | Reachability to two destinations | Two visited sets + intersection |
-> | Grid neighbors | DFS/BFS, 4 directions |
+>
+> | Clue                                         | Pattern                         |
+> | -------------------------------------------- | ------------------------------- |
+> | Reach a boundary destination from many cells | Reverse graph traversal         |
+> | Reachability to two destinations             | Two visited sets + intersection |
+> | Grid neighbors                               | DFS/BFS, 4 directions           |
 
 ## 4. Approaches
 
@@ -61,11 +62,12 @@ Reverse flow मध्ये current cellपेक्षा उंच किं�
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Reverse-search step | Height test | Result |
-> |---|---|---|
-> | At boundary `(0,0)`, height 1 | neighbor height 2 ≥ 1 | mark `(0,1)` |
-> | From `(0,1)`, height 2 | neighbor height 1 < 2 | do not visit it |
-> | Final scan | both visited flags true | include that cell |
+>
+> | Reverse-search step           | Height test             | Result            |
+> | ----------------------------- | ----------------------- | ----------------- |
+> | At boundary `(0,0)`, height 1 | neighbor height 2 ≥ 1   | mark `(0,1)`      |
+> | From `(0,1)`, height 2        | neighbor height 1 < 2   | do not visit it   |
+> | Final scan                    | both visited flags true | include that cell |
 
 ## 9. Complexity
 

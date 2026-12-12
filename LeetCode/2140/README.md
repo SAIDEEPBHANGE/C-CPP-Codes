@@ -14,10 +14,11 @@ Each question gives points and a brainpower skip count. Solve it to earn points,
 ## 3. Pattern identification + cheat sheet
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Choice | Next state |
-> |---|---|
-> | Skip question `i` | `i+1` |
-> | Take `(points, brainpower)` | `i+brainpower+1` |
+>
+> | Choice                             | Next state                 |
+> | ---------------------------------- | -------------------------- |
+> | Skip question `i`                  | `i+1`                      |
+> | Take `(points, brainpower)`        | `i+brainpower+1`           |
 > | Overlapping choices, optimal score | 1D DP / memoized recursion |
 
 ## 4. Approaches

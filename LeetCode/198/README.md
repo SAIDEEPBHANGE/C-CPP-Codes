@@ -87,12 +87,12 @@ Tabulation ला फक्त मागील दोन values लागता�
 - Time: `O(n)`, extra space: `O(1)`.
 - **Final recommended method:** `robOptimized`.
   | Approach | Time | Space | Pros | Cons |
-  |---|---:|---:|---|---|
+  | ----------------------------------------------------------------------------------------------------------------------------------------- | -------: | -----------: | ------------------------- | ---------------------------------- |
   | Plain recursion | `O(2^n)` | `O(n)` stack | Recurrence सहज derive होते | Repeated work, large input ला slow |
   | Memoization | `O(n)` | `O(n)` | Natural top-down DP | Cache व stack लागतात |
   | Tabulation | `O(n)` | `O(n)` | Iterative, states स्पष्ट | पूर्ण array लागतो |
   | Space optimized | `O(n)` | `O(1)` | Fast आणि memory efficient | State meaning नीट track करावा |
-  Plain recursion चुकीची नाही; फक्त inefficient आहे. Greedy पद्धतीने प्रत्येक वेळी मोठे घर निवडणे योग्य नाही—मोठ्या घरामुळे पुढची चांगली जोड गमावली जाऊ शकते.
+  | Plain recursion चुकीची नाही; फक्त inefficient आहे. Greedy पद्धतीने प्रत्येक वेळी मोठे घर निवडणे योग्य नाही—मोठ्या घरामुळे पुढची चांगली जोड गमावली जाऊ शकते. |
 
 ## 5. Flowchart
 
@@ -134,14 +134,14 @@ flowchart TD
 
 Input: `[2, 7, 9, 3, 1]`
 | Step | Variables | Condition | Action | Result |
-|---:|---|---|---|---:|
+| -----------: | ------------------ | ----------- | -------------------------------- | -------------------: |
 | 0 | `prev2=0, prev1=0` | Initial | अजून घर घेतलेले नाही | `0` |
 | 1 | amount `2` | Rob vs skip | `current=max(0,0+2)=2`; shift | `prev2=0, prev1=2` |
 | 2 | amount `7` | Rob vs skip | `current=max(2,0+7)=7`; shift | `prev2=2, prev1=7` |
 | 3 | amount `9` | Rob vs skip | `current=max(7,2+9)=11`; shift | `prev2=7, prev1=11` |
 | 4 | amount `3` | Rob vs skip | `current=max(11,7+3)=11`; shift | `prev2=11, prev1=11` |
 | 5 | amount `1` | Rob vs skip | `current=max(11,11+1)=12`; shift | `prev2=11, prev1=12` |
-Return `12`.
+| Return `12`. |
 
 ## 9. Complexity Analysis
 

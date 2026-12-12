@@ -96,12 +96,12 @@ Current characters समान असतील तर `1 + solve(i+1,j+1)`. व
 - Cons: फक्त length मिळते; पूर्ण table नसल्याने subsequence reconstruct करणे कठीण.
 - Recommended: length-only answer साठी `longestCommonSubsequenceOptimized`.
   | Approach | Time | Space | Pros | Cons |
-  |---|---:|---:|---|---|
+  | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------: | --------------: | ---------------------------- | -------------------------------------------- |
   | Recursion | Exponential | `O(m+n)` stack | Recurrence सोपी | Repeated work |
   | Memoization | `O(mn)` | `O(mn)` + stack | Natural top-down DP | Recursion overhead |
   | Tabulation | `O(mn)` | `O(mn)` | सर्व states inspect करता येतात | Full matrix memory |
   | Two-row DP | `O(mn)` | `O(n)` | Memory efficient | Length व्यतिरिक्त reconstruction साठी पुरेसे नाही |
-  Brute force logic बरोबर पण inefficient. **फक्त matching characters greedily घेणे चुकीचे ठरू शकते**, कारण कोणती match सर्वोत्तम subsequence देते हे पुढील characters वर अवलंबून असते.
+  | Brute force logic बरोबर पण inefficient. **फक्त matching characters greedily घेणे चुकीचे ठरू शकते**, कारण कोणती match सर्वोत्तम subsequence देते हे पुढील characters वर अवलंबून असते. |
 
 ## 5. Flowchart
 
@@ -148,7 +148,7 @@ flowchart TD
 
 `text1 = "abcde"`, `text2 = "ace"`. Rows म्हणजे `text1` prefix; columns म्हणजे `text2` prefix. प्रत्येक cell हा त्या दोन prefixes चा LCS length.
 | Prefix of `text1` \ Prefix of `text2` | `""` | `a` | `ac` | `ace` |
-|---|---:|---:|---:|---:|
+| -------------------------------------- | -----------------: | --------: | ---------------------: | -----------: |
 | `""` | 0 | 0 | 0 | 0 |
 | `a` | 0 | 1 | 1 | 1 |
 | `ab` | 0 | 1 | 1 | 1 |
@@ -156,12 +156,12 @@ flowchart TD
 | `abcd` | 0 | 1 | 2 | 2 |
 | `abcde` | 0 | 1 | 2 | 3 |
 | Step | Variables | Condition | Action | Result |
-|---:|---|---|---|---|
+| ---: | --- | --- | --- | --- |
 | 1 | `i=1,j=1`, `a`,`a` | Match | Diagonal `0+1` | `dp[1][1]=1` |
 | 2 | `i=2,j=2`, `b`,`c` | Mismatch | max(top `1`, left `1`) | `dp[2][2]=1` |
 | 3 | `i=3,j=2`, `c`,`c` | Match | Diagonal `dp[2][1]+1` | `dp[3][2]=2` |
 | 4 | `i=5,j=3`, `e`,`e` | Match | Diagonal `dp[4][2]+1` | `dp[5][3]=3` |
-Final answer `3`, subsequence `"ace"`.
+| Final answer `3`, subsequence `"ace"`. |
 
 ## 9. Complexity Analysis
 

@@ -50,13 +50,14 @@ flowchart TD
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > `n=16 (10000₂)`:
-> | Check | Value | Result |
-> |---|---|---|
-> | positive | yes | continue |
-> | `n&(n-1)` | `10000 & 01111 = 0` | one bit |
-> | `n&0xAAAAAAAA` | 0 | bit even-positioned |
-> | final | | true |
-> `n=8 (1000₂)` mask hits bit 3 → false.
+>
+> | Check                                  | Value               | Result              |
+> | -------------------------------------- | ------------------- | ------------------- |
+> | positive                               | yes                 | continue            |
+> | `n&(n-1)`                              | `10000 & 01111 = 0` | one bit             |
+> | `n&0xAAAAAAAA`                         | 0                   | bit even-positioned |
+> | final                                  |                     | true                |
+> | `n=8 (1000₂)` mask hits bit 3 → false. |
 
 ## 9. Complexity
 

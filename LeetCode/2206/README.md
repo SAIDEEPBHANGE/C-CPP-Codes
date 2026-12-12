@@ -14,11 +14,12 @@ Determine whether every array element can be used exactly once in a pair whose t
 ## 3. Pattern identification + cheat sheet
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | Pair only equal values | Frequency counting |
-> | Need matching adjacent values | Sort then compare pairs |
-> | Every item used once | Even frequency for each value |
+>
+> | Clue                          | Pattern                       |
+> | ----------------------------- | ----------------------------- |
+> | Pair only equal values        | Frequency counting            |
+> | Need matching adjacent values | Sort then compare pairs       |
+> | Every item used once          | Even frequency for each value |
 
 ## 4. Approaches
 

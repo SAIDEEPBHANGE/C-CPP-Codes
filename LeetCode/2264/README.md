@@ -14,10 +14,11 @@ Find the lexicographically/numerically largest length-3 substring made of the sa
 ## 3. Pattern identification + cheat sheet
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | Fixed length 3 | Sliding window |
-> | All characters equal | Adjacent comparisons |
+>
+> | Clue                  | Pattern                           |
+> | --------------------- | --------------------------------- |
+> | Fixed length 3        | Sliding window                    |
+> | All characters equal  | Adjacent comparisons              |
 > | Largest digit triplet | Lexicographic comparison (digits) |
 
 ## 4. Approaches

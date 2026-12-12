@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **frequency counting + filtered maximum**.
-> | Step | Operation |
-> |---|---|
-> | Count values | Hash map or bounded array |
-> | Lucky predicate | `value == frequency` |
-> | Select answer | Maximum qualifying value |
+>
+> | Step            | Operation                 |
+> | --------------- | ------------------------- |
+> | Count values    | Hash map or bounded array |
+> | Lucky predicate | `value == frequency`      |
+> | Select answer   | Maximum qualifying value  |
 
 ## 4. Approaches
 
@@ -77,10 +78,11 @@ Dry run मध्ये frequency table वापरून पात्र म�
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > For `[2,2,3,3,3]`:
+>
 > | Value | Frequency | Lucky? | Answer |
-> |---:|---:|---|---:|
-> | 2 | 2 | Yes | 2 |
-> | 3 | 3 | Yes | 3 |
+> | ----: | --------: | ------ | -----: |
+> |     2 |         2 | Yes    |      2 |
+> |     3 |         3 | Yes    |      3 |
 
 ## 9. Complexity
 

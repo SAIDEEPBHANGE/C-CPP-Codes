@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is a **left-to-right parser with lookahead**.
-> | Input cue | Consume |
-> |---|---|
-> | `s[i+2]=='#'` | Two digits and `#` |
-> | Otherwise | One digit |
-> | Letter value `v` | `'a'+v-1` |
+>
+> | Input cue        | Consume            |
+> | ---------------- | ------------------ |
+> | `s[i+2]=='#'`    | Two digits and `#` |
+> | Otherwise        | One digit          |
+> | Letter value `v` | `'a'+v-1`          |
 
 ## 4. Approaches
 
@@ -76,12 +77,13 @@ Dry run मध्ये # चिन्ह पाहून एक किंवा
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > Input `"10#11#12"`:
+>
 > | Index | Token | Value | Letter |
-> |---:|---|---:|---|
-> | 0 | `10#` | 10 | `j` |
-> | 3 | `11#` | 11 | `k` |
-> | 6 | `1` | 1 | `a` |
-> | 7 | `2` | 2 | `b` |
+> | ----: | ----- | ----: | ------ |
+> |     0 | `10#` |    10 | `j`    |
+> |     3 | `11#` |    11 | `k`    |
+> |     6 | `1`   |     1 | `a`    |
+> |     7 | `2`   |     2 | `b`    |
 
 ## 9. Complexity
 

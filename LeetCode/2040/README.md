@@ -8,21 +8,23 @@ Example: `[1,7]`, `[3,4]` products `[3,4,21,28]`; `k=3` → `21` (not `12`; prod
 ## Pattern clues
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | kth value in huge implicit product set | binary search answer |
-> | need count products `≤ mid` | monotone counting predicate |
-> | arrays sorted but multiplication changes direction for negatives | sign-aware binary search |
+>
+> | Clue                                                             | Pattern                     |
+> | ---------------------------------------------------------------- | --------------------------- |
+> | kth value in huge implicit product set                           | binary search answer        |
+> | need count products `≤ mid`                                      | monotone counting predicate |
+> | arrays sorted but multiplication changes direction for negatives | sign-aware binary search    |
 
 ## Approaches
 
 > **मराठी:** सोप्या उपायापासून सुरुवात करा आणि constraints नुसार योग्य optimization निवडा.
-> | Method | Status | Cost |
-> |---|---|---|
-> | Binary search product value + count `≤ mid` | Selected `O(n1 log n2 log range)` |
-> | Materialize and sort every product | Correct brute force `O(n1*n2 log(n1*n2))`, huge space |
+>
+> | Method                                                                  | Status                                                        | Cost |
+> | ----------------------------------------------------------------------- | ------------------------------------------------------------- | ---- |
+> | Binary search product value + count `≤ mid`                             | Selected `O(n1 log n2 log range)`                             |
+> | Materialize and sort every product                                      | Correct brute force `O(n1*n2 log(n1*n2))`, huge space         |
 > | Binary search partner identically for negative and positive multipliers | Incorrect; product direction reverses for negative multiplier |
-> | Use floating-point product bounds | Incorrect precision/range risk; use `long long` |
+> | Use floating-point product bounds                                       | Incorrect precision/range risk; use `long long`               |
 
 ## Flowchart
 

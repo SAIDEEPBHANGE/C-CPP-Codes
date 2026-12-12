@@ -55,11 +55,12 @@ flowchart TD
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > `[2,0,1]`, `(low,mid,high)=(0,0,2)`:
-> | current | operation | array | pointers |
-> |---:|---|---|---|
-> | 2 | swap mid/high | `[1,0,2]` | `(0,0,1)` |
-> | 1 | advance mid | `[1,0,2]` | `(0,1,1)` |
-> | 0 | swap low/mid | `[0,1,2]` | `(1,2,1)` done |
+>
+> | current | operation     | array     | pointers       |
+> | ------: | ------------- | --------- | -------------- |
+> |       2 | swap mid/high | `[1,0,2]` | `(0,0,1)`      |
+> |       1 | advance mid   | `[1,0,2]` | `(0,1,1)`      |
+> |       0 | swap low/mid  | `[0,1,2]` | `(1,2,1)` done |
 
 ## 9. Complexity
 

@@ -8,21 +8,23 @@ Example: `aababbab`: split नंतर left-side `b`s आणि right-side `a`s
 ## Pattern clues
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | final string is `a* b*` | choose split point |
+>
+> | Clue                                  | Pattern              |
+> | ------------------------------------- | -------------------- |
+> | final string is `a* b*`               | choose split point   |
 > | delete misplaced chars on either side | prefix/suffix counts |
-> | scan can retain best prefix state | one-pass DP/greedy |
+> | scan can retain best prefix state     | one-pass DP/greedy   |
 
 ## Approaches
 
 > **मराठी:** सोप्या उपायापासून सुरुवात करा आणि constraints नुसार योग्य optimization निवडा.
-> | Method | Status | Cost |
-> |---|---|---|
-> | Prefix `b` count + suffix `a` count for every split | Correct `O(n)` / `O(n)` |
-> | One-pass DP/greedy (`b_count`, `deletions`) | Selected `O(n)` / `O(1)` |
-> | Full DP array | Correct `O(n)` / `O(n)` |
-> | Delete first encountered `ba` pair repeatedly | Can be correct with iteration, but inefficient; arbitrary single deletion is not necessarily optimal |
+>
+> | Method                                              | Status                                                                                               | Cost |
+> | --------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---- |
+> | Prefix `b` count + suffix `a` count for every split | Correct `O(n)` / `O(n)`                                                                              |
+> | One-pass DP/greedy (`b_count`, `deletions`)         | Selected `O(n)` / `O(1)`                                                                             |
+> | Full DP array                                       | Correct `O(n)` / `O(n)`                                                                              |
+> | Delete first encountered `ba` pair repeatedly       | Can be correct with iteration, but inefficient; arbitrary single deletion is not necessarily optimal |
 
 ## Flowchart
 
@@ -44,7 +46,7 @@ flowchart TD
 `minimumDeletionsGreedy` हे recurrence लागू करतो. `minimumDeletionsPrefixSuffix` प्रत्येक splitचा `prefixB+suffixA`; `minimumDeletionsDP` हाच recurrence arrayमध्ये ठेवतो. `main` तीन पद्धती compare करतो.
 Dry run (`s="ba"`):
 | char | `b_count` before | decision | deletions after |
-|---|---:|---|---:|
+| ---- | ---------------: | ------------------------------------- | --------------: |
 | `b` | 0 | keep, increment b count | 0 |
 | `a` | 1 | min(delete `a`:1, delete prior `b`:1) | 1 |
 

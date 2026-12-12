@@ -14,11 +14,12 @@ Repeatedly replace each adjacent pair by their sum modulo 10 until one number re
 ## 3. Pattern identification + cheat sheet
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | Repeated adjacent reductions | In-place simulation |
-> | Modulo at each combine step | Local recurrence |
-> | Row shrinks by one | Triangular O(n²) process |
+>
+> | Clue                         | Pattern                  |
+> | ---------------------------- | ------------------------ |
+> | Repeated adjacent reductions | In-place simulation      |
+> | Modulo at each combine step  | Local recurrence         |
+> | Row shrinks by one           | Triangular O(n²) process |
 
 ## 4. Approaches
 

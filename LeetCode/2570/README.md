@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is a **merge by key / aggregation** task.
-> | Method | When useful |
-> |---|---|
-> | Ordered map accumulation | Simple; automatically sorts IDs (source method) |
-> | Two pointers | Optimal linear merge when both inputs are sorted |
-> | Nested scans | Correct but unnecessarily quadratic |
+>
+> | Method                   | When useful                                      |
+> | ------------------------ | ------------------------------------------------ |
+> | Ordered map accumulation | Simple; automatically sorts IDs (source method)  |
+> | Two pointers             | Optimal linear merge when both inputs are sorted |
+> | Nested scans             | Correct but unnecessarily quadratic              |
 
 ## 4. Approaches
 
@@ -69,12 +70,13 @@ Code मधील state आणि updates हे समान ID ची मू�
 Dry run मध्ये समान ID ची मूल्ये जमा करून क्रमाने निकाल देणे कसे घडते ते प्रत्येक टप्प्यावर तपासा.
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | ID | First contribution | Second contribution | Map total |
-> |---:|---:|---:|---:|
-> | 1 | 2 | — | 2 |
-> | 2 | 4 | 3 | 7 |
-> | 3 | — | 1 | 1 |
-> Output: `[[1,2],[2,7],[3,1]]`.
+>
+> |                             ID | First contribution | Second contribution | Map total |
+> | -----------------------------: | -----------------: | ------------------: | --------: |
+> |                              1 |                  2 |                   — |         2 |
+> |                              2 |                  4 |                   3 |         7 |
+> |                              3 |                  — |                   1 |         1 |
+> | Output: `[[1,2],[2,7],[3,1]]`. |
 
 ## 9. Complexity
 

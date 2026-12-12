@@ -16,11 +16,12 @@ Source: `944.cpp`; column-build/sort and direct-comparison approaches.
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > Independently validate each column by checking adjacent rows.
-> | Clue | Pattern |
-> |---|---|
-> | Constraint applies column by column | Outer loop over columns |
-> | Nondecreasing order | Compare adjacent rows |
-> | Count violations by column | Break after first inversion |
+>
+> | Clue                                | Pattern                     |
+> | ----------------------------------- | --------------------------- |
+> | Constraint applies column by column | Outer loop over columns     |
+> | Nondecreasing order                 | Compare adjacent rows       |
+> | Count violations by column          | Break after first inversion |
 
 ## 4. Approaches
 
@@ -63,11 +64,12 @@ One inversion is enough to delete a whole column, so the inner loop stops early.
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Column | Top-to-bottom | Sorted? | Delete? |
-> |---:|---|---|---|
-> | 0 | `c,d,g` | yes | no |
-> | 1 | `b,a,h` | no (`a<b`) | yes |
-> | 2 | `a,f,i` | yes | no |
+>
+> | Column | Top-to-bottom | Sorted?    | Delete? |
+> | -----: | ------------- | ---------- | ------- |
+> |      0 | `c,d,g`       | yes        | no      |
+> |      1 | `b,a,h`       | no (`a<b`) | yes     |
+> |      2 | `a,f,i`       | yes        | no      |
 
 ## 9. Complexity
 

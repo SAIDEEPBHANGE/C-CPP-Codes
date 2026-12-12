@@ -8,22 +8,24 @@ Example: `[3,5,2,3]` sort → `[2,3,3,5]`; opposite ends `(2,5),(3,3)` give sums
 ## Pattern clues
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | minimize largest pair sum | bottleneck pairing |
+>
+> | Clue                             | Pattern                    |
+> | -------------------------------- | -------------------------- |
+> | minimize largest pair sum        | bottleneck pairing         |
 > | sorted values, extremes dominate | pair smallest with largest |
-> | each element used once | greedy matching |
+> | each element used once           | greedy matching            |
 
 ## Approaches
 
 > **मराठी:** सोप्या उपायापासून सुरुवात करा आणि constraints नुसार योग्य optimization निवडा.
-> | Method | Status | Cost |
-> |---|---|---|
-> | Sort, pair opposite ends | Selected `O(n log n)` time |
-> | Counting sort then opposite extremes | Correct only for bounded nonnegative values; `O(n+MAXV)`, `O(MAXV)` space |
-> | Enumerate all pairings | Correct brute force, factorial-scale |
-> | Pair smallest with smallest | Incorrect greedy; not balancing large sums |
-> Source methods take vector by value, so sorting works on a copy: additional `O(n)` memory even though sorting itself is in-place.
+>
+> | Method                                                                                                                            | Status                                                                    | Cost |
+> | --------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ---- |
+> | Sort, pair opposite ends                                                                                                          | Selected `O(n log n)` time                                                |
+> | Counting sort then opposite extremes                                                                                              | Correct only for bounded nonnegative values; `O(n+MAXV)`, `O(MAXV)` space |
+> | Enumerate all pairings                                                                                                            | Correct brute force, factorial-scale                                      |
+> | Pair smallest with smallest                                                                                                       | Incorrect greedy; not balancing large sums                                |
+> | Source methods take vector by value, so sorting works on a copy: additional `O(n)` memory even though sorting itself is in-place. |
 
 ## Flowchart
 
@@ -44,10 +46,11 @@ Extremes एकत्र pair केल्याने high endpointवरचा
 > **मराठी:** मुख्य observation समजल्यावर algorithm चे steps लक्षात ठेवणे सोपे होते.
 > `minPairSum_sort` sorts then updates `ans=max(ans, nums[i]+nums[n-1-i])`. `minPairSum_twoPointers` same pairings with two indices. Counting method uses frequencies across fixed domain `[0,100000]`, consuming smallest and largest. `main` compares methods.
 > Dry run (`[3,5,2,3]`):
-> | Pair | Sum | Maximum so far |
-> |---|---:|---:|
-> | `2+5` | 7 | 7 |
-> | `3+3` | 6 | 7 |
+>
+> | Pair  | Sum | Maximum so far |
+> | ----- | --: | -------------: |
+> | `2+5` |   7 |              7 |
+> | `3+3` |   6 |              7 |
 
 ## Edge cases
 

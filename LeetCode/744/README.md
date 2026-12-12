@@ -16,11 +16,12 @@ Source: `744.cpp`; manual binary search, linear scan, and `upper_bound` variants
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > Need first element `> target`, i.e. upper bound, plus circular wrap.
-> | Need | Tool/pattern |
-> |---|---|
-> | First value strictly greater | Upper bound |
-> | Sorted array | Binary search |
-> | No match | Wrap to index zero |
+>
+> | Need                         | Tool/pattern       |
+> | ---------------------------- | ------------------ |
+> | First value strictly greater | Upper bound        |
+> | Sorted array                 | Binary search      |
+> | No match                     | Wrap to index zero |
 
 ## 4. Approaches
 
@@ -64,10 +65,11 @@ Binary search insertion point is the first index satisfying `letter > target`.
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | `letters` | target | Search outcome | answer |
-> |---|---|---|---|
-> | `c,f,j` | `c` | equal `c` skipped; first greater index 1 | `f` |
-> | `c,f,j` | `z` | insertion point `3` | `c` |
+>
+> | `letters` | target | Search outcome                           | answer |
+> | --------- | ------ | ---------------------------------------- | ------ |
+> | `c,f,j`   | `c`    | equal `c` skipped; first greater index 1 | `f`    |
+> | `c,f,j`   | `z`    | insertion point `3`                      | `c`    |
 
 ## 9. Complexity
 

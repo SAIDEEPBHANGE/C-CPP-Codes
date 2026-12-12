@@ -29,7 +29,7 @@ Ask: What is the farthest index reachable using all positions seen so far? If my
 2. **Memoization:** Cache whether each index can reach the end; O(n²) worst-case.
 3. **Greedy (provided):** Scan left to right. If `i>maxReach`, this position is unreachable and so is the end. Otherwise extend `maxReach=max(maxReach,i+nums[i])`. O(n).
    | Approach | Time | Space | Pros | Cons |
-   |---|---:|---:|---|---|
+   | ----------- | ----------: | -----------: | ---------------------- | --------------------------- |
    | Recursion | Exponential | O(n) stack | Directly models jumps | Repeats many routes |
    | Memoization | O(n²) | O(n) + stack | Avoids repeated states | More work than needed |
    | Greedy | O(n) | O(1) | Fast and compact | Need reachability invariant |
@@ -63,7 +63,7 @@ Reachable frontier च्या आत असलेलेच index process क�
 
 `[3,2,1,0,4]`:
 | Step | Variables | Condition | Action | Result |
-|---|---|---|---|---|
+| ---- | ---------------- | ------------------ | -------------------- | ------ |
 | 1 | `i=0,maxReach=0` | `0<=0` | Extend to `max(0,3)` | 3 |
 | 2 | `i=1,maxReach=3` | Reachable | Extend to `max(3,3)` | 3 |
 | 3 | `i=2,maxReach=3` | Reachable | Extend to `max(3,3)` | 3 |

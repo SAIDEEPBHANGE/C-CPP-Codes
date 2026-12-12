@@ -16,10 +16,11 @@ Source: `961.cpp`; frequency map, neighbor-check, and set variants.
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > Use the strong frequency guarantee to find a repeat early.
-> | Clue | Pattern |
-> |---|---|
-> | Need value occurring N times | Frequency map |
-> | Any duplicate is guaranteed | Seen set |
+>
+> | Clue                                | Pattern                        |
+> | ----------------------------------- | ------------------------------ |
+> | Need value occurring N times        | Frequency map                  |
+> | Any duplicate is guaranteed         | Seen set                       |
 > | Repeated N times among 2N positions | Check local distance at most 3 |
 
 ## 4. Approaches
@@ -64,9 +65,10 @@ If one value fills half the array, some two occurrences must be within three pos
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Index `i` | Compare | Outcome |
-> |---:|---|---|
-> | 0 (`2`) | next 1, +2 is 2 | return 2 |
+>
+> | Index `i` | Compare         | Outcome  |
+> | --------: | --------------- | -------- |
+> |   0 (`2`) | next 1, +2 is 2 | return 2 |
 
 ## 9. Complexity
 

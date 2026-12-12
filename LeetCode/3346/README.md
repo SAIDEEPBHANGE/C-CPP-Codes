@@ -13,7 +13,7 @@ Each operation may add any integer in `[-k,k]` to one chosen element; use at mos
 
 Interval coverage / sweep-line frequency over candidate target values. हा मुख्य pattern आहे.
 | Clue | What it suggests |
-|---|---|
+| ---------------------------------------------------------------------------------------- | ----------------------------------------------------------- |
 | Output depends on interval coverage / sweep-line frequency over candidate target values. | Keep only the relevant state; avoid unrelated recomputation |
 | Need to preserve the stated condition | State an invariant before coding |
 | Input scan/order matters | Update once per item and test boundaries |
@@ -53,10 +53,11 @@ Flow समजताना decision condition आणि update invariant शी 
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Step | State / action |
-> |---:|---|
-> | 1 | Target 5 is within distance 5 of both 0 and 10; two operations give count 2 |
-> | 2 | 1 is distance 2. Two operations yield count 2. Checked-in code never tests 3, demonstrating the gap. |
+>
+> | Step | State / action                                                                                       |
+> | ---: | ---------------------------------------------------------------------------------------------------- |
+> |    1 | Target 5 is within distance 5 of both 0 and 10; two operations give count 2                          |
+> |    2 | 1 is distance 2. Two operations yield count 2. Checked-in code never tests 3, demonstrating the gap. |
 
 ## 9. Complexity
 

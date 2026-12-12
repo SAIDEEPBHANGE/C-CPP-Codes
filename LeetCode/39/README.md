@@ -29,10 +29,10 @@ Ask: Is this one answer or all answers? Can an element repeat? How will I avoid 
 1. **Pick / skip recursion (provided):** At index `i`, either select it and recurse at `i` (reuse), or skip to `i+1`. Correct and covers possibilities.
 2. **Sorted backtracking (provided optimized):** Loop over candidates from `start`; choose one and recurse with the same index. Sorting enables `break` when a candidate exceeds remaining target. Both are exponential in the output/search tree; this is inherent when many combinations must be returned.
    | Approach | Time | Space | Pros | Cons |
-   |---|---:|---:|---|---|
+   | -------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------: | ----------------------: | ------------------------------------------ | ------------------------------------------ |
    | Pick / skip recursion | Exponential, output-sensitive | O(T/min) stack + output | Direct decision tree | Explores skip branches; no sorted pruning |
    | Sorted backtracking | Exponential, output-sensitive | O(T/min) stack + output | Clear combination construction and pruning | Sorting and recursion; output can be large |
-   `T` is target. Dynamic programming can count/decide more compactly, but returning every combination still requires output enumeration.
+   | `T` is target. Dynamic programming can count/decide more compactly, but returning every combination still requires output enumeration. |
 
 ## 5. Flowchart
 
@@ -66,7 +66,7 @@ Maintain `current`, `remaining`, and `start`. Select candidate `i`, subtract it,
 
 Candidates `[2,3]`, target `7`:
 | Step | Variables | Condition | Action | Result |
-|---|---|---|---|---|
+| ---- | ---------------- | ------------------- | ------------------------------- | ---------------- |
 | 1 | `start=0, rem=7` | Choose `2` | Append 2; recurse from 0, rem 5 | `[2]` |
 | 2 | `rem=5` | Choose 2 twice more | Continue same index | `[2,2,2]`, rem 1 |
 | 3 | `rem=1` | Next 2 is too large | Backtrack | Remove last 2 |

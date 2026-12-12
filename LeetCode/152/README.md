@@ -84,11 +84,11 @@ Array च left-to-right prefix product आणि right-to-left suffix product sc
 - तोटे: फक्त max track केला तर चुकीचे उत्तर येऊ शकते; swap/update क्रम महत्त्वाचा.
 - Code: `maxProductDP`; final selected approach म्हणून हा सर्वात सोपा proof-friendly पर्याय.
   | Approach | Time | Space | Pros | Cons |
-  |---|---:|---:|---|---|
+  | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------: | -----: | ---------------------- | ----------------------------- |
   | Brute force | `O(n²)` | `O(1)` | सहज समजतो, baseline | मोठ्या input वर slow |
   | Prefix/suffix | `O(n)` | `O(1)` | Linear, constant-space | Zero/negative-count reasoning |
   | Max-min DP | `O(n)` | `O(1)` | State transition स्पष्ट | दोन्ही extrema सांभाळावे लागतात |
-  **Logically incorrect:** फक्त current maximum ठेवणे; negative मुळे discard केलेला minimum पुढे maximum होऊ शकतो. **Correct but inefficient:** सर्व intervals तपासणे. **Optimal:** Prefix/suffix किंवा max-min DP, दोन्ही linear time आणि constant extra space.
+  | **Logically incorrect:** फक्त current maximum ठेवणे; negative मुळे discard केलेला minimum पुढे maximum होऊ शकतो. **Correct but inefficient:** सर्व intervals तपासणे. **Optimal:** Prefix/suffix किंवा max-min DP, दोन्ही linear time आणि constant extra space. |
 
 ## 5. Flowchart
 
@@ -131,12 +131,12 @@ DP मध्ये negative आल्यावर swap **multiplication आध�
 
 Input: `[2, 3, -2, 4]`
 | Step | Variables | Condition | Action | Result |
-|---:|---|---|---|---:|
+| ----------------------------------: | ---------------------- | ----------- | ------------------------------------------------------------------- | ---------: |
 | 0 | `currMax=2, currMin=2` | First value | Initialize | `result=2` |
 | 1 | `num=3` | Positive | max=`max(3,2*3)=6`; min=`min(3,2*3)=3` | `result=6` |
 | 2 | `num=-2` | Negative | Swap: max=3, min=6; then max=`max(-2,-6)=-2`, min=`min(-2,-12)=-12` | `result=6` |
 | 3 | `num=4` | Positive | max=`max(4,-8)=4`; min=`min(4,-48)=-48` | `result=6` |
-Final answer `6`, subarray `[2,3]`.
+| Final answer `6`, subarray `[2,3]`. |
 
 ## 9. Complexity Analysis
 

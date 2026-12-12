@@ -16,11 +16,12 @@ Source: `868.cpp`; bitset, right-shift bitwise, and binary-string variants.
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > Scan set-bit positions and compare consecutive positions.
-> | Need | Pattern |
-> |---|---|
-> | Visit bits | Shift and mask |
+>
+> | Need                         | Pattern                 |
+> | ---------------------------- | ----------------------- |
+> | Visit bits                   | Shift and mask          |
 > | Consecutive set-bit distance | Remember previous index |
-> | Fixed 32-bit bound | Bitset scan |
+> | Fixed 32-bit bound           | Bitset scan             |
 
 ## 4. Approaches
 
@@ -64,10 +65,11 @@ Zero bits are skipped; only pairs of neighboring set-bit positions matter.
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Value `22` scan (LSB index) | Set-bit indices | Gap |
-> |---|---|---:|
-> | `10110₂` | 1, 2, 4 | 1, then 2 |
-> | maximum | — | 2 |
+>
+> | Value `22` scan (LSB index) | Set-bit indices |       Gap |
+> | --------------------------- | --------------- | --------: |
+> | `10110₂`                    | 1, 2, 4         | 1, then 2 |
+> | maximum                     | —               |         2 |
 
 ## 9. Complexity
 

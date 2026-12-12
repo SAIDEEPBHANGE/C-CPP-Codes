@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **extract-sort-reinsert** with a fixed set of eligible characters.
-> | Step | Technique |
-> |---|---|
+>
+> | Step            | Technique                   |
+> | --------------- | --------------------------- |
 > | Identify vowels | membership set / small list |
-> | Reorder | `sort` extracted vowels |
-> | Preserve layout | replace only vowel slots |
+> | Reorder         | `sort` extracted vowels     |
+> | Preserve layout | replace only vowel slots    |
 
 ## 4. Approaches
 
@@ -74,9 +75,10 @@ Dry run मध्ये vowels वेगळे sort करून मूळ vowel
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > For `"lEetcOde"`:
-> | Original vowel positions | Collected | Sorted | Result |
-> |---|---|---|---|
-> | 1, 2, 5, 7 | `E,e,O,e` | `E,O,e,e` | `lEOtcede` |
+>
+> | Original vowel positions | Collected | Sorted    | Result     |
+> | ------------------------ | --------- | --------- | ---------- |
+> | 1, 2, 5, 7               | `E,e,O,e` | `E,O,e,e` | `lEOtcede` |
 
 ## 9. Complexity
 

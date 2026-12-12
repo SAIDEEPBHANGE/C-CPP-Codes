@@ -16,12 +16,13 @@ Example: `a a / a a` मध्ये चार `a` cellsचा cycle → true. �
 ## Approaches
 
 > **मराठी:** सोप्या उपायापासून सुरुवात करा आणि constraints नुसार योग्य optimization निवडा.
-> | Method | Status | Complexity |
-> |---|---|---|
-> | DFS + parent coordinates | Selected; `O(RC)` time, `O(RC)` visited + recursion |
-> | BFS + parent coordinates | Correct; `O(RC)` time/space |
-> | Union-Find on same-char right/down edges | Correct; optimized `O(RC α(RC))`, `O(RC)` space |
-> | Visited neighbor without excluding parent | Incorrect; every ordinary tree edge looks cyclic |
+>
+> | Method                                    | Status                                              | Complexity |
+> | ----------------------------------------- | --------------------------------------------------- | ---------- |
+> | DFS + parent coordinates                  | Selected; `O(RC)` time, `O(RC)` visited + recursion |
+> | BFS + parent coordinates                  | Correct; `O(RC)` time/space                         |
+> | Union-Find on same-char right/down edges  | Correct; optimized `O(RC α(RC))`, `O(RC)` space     |
+> | Visited neighbor without excluding parent | Incorrect; every ordinary tree edge looks cyclic    |
 
 ## Flowchart
 

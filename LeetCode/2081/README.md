@@ -15,11 +15,12 @@ A k-mirror number is a positive integer that reads the same in decimal and base 
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > Use **generate candidates by structure, then validate in another representation**.
-> | Clue | Pattern |
-> |---|---|
-> | Decimal palindrome required | Construct by mirroring half |
-> | Also palindrome in base `k` | Convert and two-pointer check |
-> | Need first `n` in numeric order | Enumerate by decimal length |
+>
+> | Clue                            | Pattern                       |
+> | ------------------------------- | ----------------------------- |
+> | Decimal palindrome required     | Construct by mirroring half   |
+> | Also palindrome in base `k`     | Convert and two-pointer check |
+> | Need first `n` in numeric order | Enumerate by decimal length   |
 
 ## 4. Approaches
 

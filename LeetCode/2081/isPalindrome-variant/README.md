@@ -14,12 +14,13 @@ Find the sum of the first `n` positive numbers that are palindromes in decimal a
 ## 3. Pattern identification + cheat sheet
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | Palindromic decimal candidates | Half-prefix mirroring |
-> | Second base has a different digit string | Convert, then two-pointer check |
-> | Need earliest `n` matches | Increase decimal length monotonically |
-> Pattern: **structured generation + validation**.
+>
+> | Clue                                             | Pattern                               |
+> | ------------------------------------------------ | ------------------------------------- |
+> | Palindromic decimal candidates                   | Half-prefix mirroring                 |
+> | Second base has a different digit string         | Convert, then two-pointer check       |
+> | Need earliest `n` matches                        | Increase decimal length monotonically |
+> | Pattern: **structured generation + validation**. |
 
 ## 4. Approaches
 

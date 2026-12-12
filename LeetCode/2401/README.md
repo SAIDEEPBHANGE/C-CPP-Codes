@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **sliding window + bitmask**: contiguous range, a validity condition that can be restored by moving the left pointer.
-> | Signal | Technique |
-> |---|---|
-> | Longest contiguous valid range | Two pointers |
-> | Pairwise bit conflicts | OR mask of active window |
-> | Remove a departing element | XOR, because active bits do not overlap |
+>
+> | Signal                         | Technique                               |
+> | ------------------------------ | --------------------------------------- |
+> | Longest contiguous valid range | Two pointers                            |
+> | Pairwise bit conflicts         | OR mask of active window                |
+> | Remove a departing element     | XOR, because active bits do not overlap |
 
 ## 4. Approaches
 
@@ -72,12 +73,13 @@ Code मधील state आणि updates हे bit mask वापरून स
 Dry run मध्ये bit mask वापरून संघर्ष होईपर्यंत window वाढवणे कसे घडते ते प्रत्येक टप्प्यावर तपासा.
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | right / value | action | window | mask | best |
-> |---|---|---|---:|---:|
-> | 0 / 1 | add | `[1]` | 1 | 1 |
-> | 1 / 3 | conflict with 1; remove 1, add 3 | `[3]` | 3 | 1 |
-> | 2 / 8 | add | `[3,8]` | 11 | 2 |
-> | 3 / 48 | add | `[3,8,48]` | 59 | 3 |
+>
+> | right / value | action                           | window     | mask | best |
+> | ------------- | -------------------------------- | ---------- | ---: | ---: |
+> | 0 / 1         | add                              | `[1]`      |    1 |    1 |
+> | 1 / 3         | conflict with 1; remove 1, add 3 | `[3]`      |    3 |    1 |
+> | 2 / 8         | add                              | `[3,8]`    |   11 |    2 |
+> | 3 / 48        | add                              | `[3,8,48]` |   59 |    3 |
 
 ## 9. Complexity
 

@@ -13,11 +13,12 @@ Each paired character in `s1` and `s2` is equivalent; equivalence is transitive.
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > This is **Disjoint Set Union (DSU)**: pairwise relations, transitivity, and queries for a component representative.
-> | Clue | Pattern |
-> |---|---|
-> | Merge equivalent items | Union-Find |
-> | Need smallest member | Keep minimum root |
-> | Many root lookups | Path compression |
+>
+> | Clue                   | Pattern           |
+> | ---------------------- | ----------------- |
+> | Merge equivalent items | Union-Find        |
+> | Need smallest member   | Keep minimum root |
+> | Many root lookups      | Path compression  |
 
 ## 4. Approaches
 
@@ -59,11 +60,12 @@ flowchart TD
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > For relation `a~c`, `c~e`: roots evolve `{a,c}` then `{a,c,e}`.
+>
 > | Letter in `baseStr` | Root | Output |
-> |---|---|---|
-> | `e` | `a` | `a` |
-> | `e` | `a` | `a` |
-> | `d` | `d` | `d` |
+> | ------------------- | ---- | ------ |
+> | `e`                 | `a`  | `a`    |
+> | `e`                 | `a`  | `a`    |
+> | `d`                 | `d`  | `d`    |
 
 ## 9. Complexity
 

@@ -8,21 +8,23 @@ Example: `S2="011"`, so `k=2` returns `1`, `k=3` middle is `1`. `S3="0111001"`; 
 ## Pattern clues
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
+>
+> | Clue                                   | Pattern                     |
+> | -------------------------------------- | --------------------------- |
 > | recursive string mirrored and inverted | divide-and-conquer symmetry |
-> | position reflected around middle | `len-k+1` mapping |
-> | only one bit requested | avoid building full string |
+> | position reflected around middle       | `len-k+1` mapping           |
+> | only one bit requested                 | avoid building full string  |
 
 ## Approaches
 
 > **मराठी:** सोप्या उपायापासून सुरुवात करा आणि constraints नुसार योग्य optimization निवडा.
-> | Method | Status | Complexity |
-> |---|---|---|
-> | Iteratively fold position toward left half; track inversion | Best / selected `O(n)` time, `O(1)` space |
-> | Recursive divide-and-conquer | Correct `O(n)` time, `O(n)` stack |
-> | Construct all `Sn` | Correct but inefficient `O(2ⁿ)` time/space |
-> | Reflect right half without flipping bit | Incorrect; inversion is part of recurrence |
+>
+> | Method                                                      | Status                                     | Complexity |
+> | ----------------------------------------------------------- | ------------------------------------------ | ---------- |
+> | Iteratively fold position toward left half; track inversion | Best / selected `O(n)` time, `O(1)` space  |
+> | Recursive divide-and-conquer                                | Correct `O(n)` time, `O(n)` stack          |
+> | Construct all `Sn`                                          | Correct but inefficient `O(2ⁿ)` time/space |
+> | Reflect right half without flipping bit                     | Incorrect; inversion is part of recurrence |
 
 ## Flowchart
 

@@ -20,11 +20,12 @@
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > Use **greedy positional value**: modify the most significant eligible digit.
-> | Objective | Choice |
-> |---|---|
-> | Maximize number | First/leftmost `6` |
+>
+> | Objective          | Choice                 |
+> | ------------------ | ---------------------- |
+> | Maximize number    | First/leftmost `6`     |
 > | At most one change | Stop after first match |
-> | No match | Return original |
+> | No match           | Return original        |
 
 ## 4. Approaches
 
@@ -75,11 +76,12 @@ Dry run मध्ये सर्वात डावीकडील 6 चे 9 �
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > For `9669`:
-> | Scan digit | Action | Current result |
-> |---|---|---|
-> | 9 | Keep | 9 |
-> | 6 | Change to 9; stop changing | 99 |
-> | 6, 9 | Keep | 9969 |
+>
+> | Scan digit | Action                     | Current result |
+> | ---------- | -------------------------- | -------------- |
+> | 9          | Keep                       | 9              |
+> | 6          | Change to 9; stop changing | 99             |
+> | 6, 9       | Keep                       | 9969           |
 
 ## 9. Complexity
 

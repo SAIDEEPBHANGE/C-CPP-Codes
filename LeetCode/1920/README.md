@@ -8,21 +8,23 @@ Example: `[0,2,1,5,3,4]`: `i=0` gives `nums[nums[0]]=0`; `i=1` gives `nums[2]=1`
 ## Pattern clues
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | output position references input position twice | composition of mapping |
-> | each result independent from original | direct indexed transform |
-> | permutation bounds indices | no search needed |
+>
+> | Clue                                            | Pattern                  |
+> | ----------------------------------------------- | ------------------------ |
+> | output position references input position twice | composition of mapping   |
+> | each result independent from original           | direct indexed transform |
+> | permutation bounds indices                      | no search needed         |
 
 ## Approaches
 
 > **मराठी:** सोप्या उपायापासून सुरुवात करा आणि constraints नुसार योग्य optimization निवडा.
-> | Method | Status | Cost |
-> |---|---|---|
-> | Build separate result vector | Selected, correct `O(n)` time / `O(n)` output |
-> | In-place encoding | Possible with extra encoding constraints, not used here |
-> | Search for value at every step | Correct but unnecessary `O(n²)` |
-> | Use `nums[i]` only | Incorrect; misses second lookup |
+>
+> | Method                         | Status                                                  | Cost |
+> | ------------------------------ | ------------------------------------------------------- | ---- |
+> | Build separate result vector   | Selected, correct `O(n)` time / `O(n)` output           |
+> | In-place encoding              | Possible with extra encoding constraints, not used here |
+> | Search for value at every step | Correct but unnecessary `O(n²)`                         |
+> | Use `nums[i]` only             | Incorrect; misses second lookup                         |
 
 ## Flowchart
 
@@ -42,14 +44,15 @@ flowchart TD
 > **मराठी:** मुख्य observation समजल्यावर algorithm चे steps लक्षात ठेवणे सोपे होते.
 > `buildArray` loops `i=0..n-1` and pushes `nums[nums[i]]` to `Result`. `main` copies test vector, calls method and prints output.
 > Dry run (`[0,2,1,5,3,4]`):
-> | i | `nums[i]` | `nums[nums[i]]` |
-> |---:|---:|---:|
-> | 0 | 0 | 0 |
-> | 1 | 2 | 1 |
-> | 2 | 1 | 2 |
-> | 3 | 5 | 4 |
-> | 4 | 3 | 5 |
-> | 5 | 4 | 3 |
+>
+> |   i | `nums[i]` | `nums[nums[i]]` |
+> | --: | --------: | --------------: |
+> |   0 |         0 |               0 |
+> |   1 |         2 |               1 |
+> |   2 |         1 |               2 |
+> |   3 |         5 |               4 |
+> |   4 |         3 |               5 |
+> |   5 |         4 |               3 |
 
 ## Edge cases
 

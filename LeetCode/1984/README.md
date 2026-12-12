@@ -8,22 +8,24 @@ Example: `[9,4,1,7]`, `k=2`: sort `[1,4,7,9]`; adjacent windows differences `3,3
 ## Pattern clues
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
+>
+> | Clue                            | Pattern                  |
+> | ------------------------------- | ------------------------ |
 > | minimize range of chosen values | sort then sliding window |
-> | selected group has k elements | contiguous sorted window |
-> | only max-min matters | compare window endpoints |
+> | selected group has k elements   | contiguous sorted window |
+> | only max-min matters            | compare window endpoints |
 
 ## Approaches
 
 > **मराठी:** सोप्या उपायापासून सुरुवात करा आणि constraints नुसार योग्य optimization निवडा.
-> | Method | Status | Cost |
-> |---|---|---|
-> | Sort and scan length-k windows | Selected, `O(n log n)` time |
-> | Enumerate all k-subsets | Correct brute force, `O(C(n,k)*k)` time, exponential in general |
-> | Sort and two pointers | Same correct approach, `O(n log n)` |
-> | Choose k arbitrary adjacent original elements | Incorrect; best set need not be adjacent before sorting |
-> Source sorting methods take vector by value, so input-copy storage is `O(n)`; brute uses a recursive subset selection.
+>
+> | Method                                                                                                                 | Status                                                          | Cost |
+> | ---------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- | ---- |
+> | Sort and scan length-k windows                                                                                         | Selected, `O(n log n)` time                                     |
+> | Enumerate all k-subsets                                                                                                | Correct brute force, `O(C(n,k)*k)` time, exponential in general |
+> | Sort and two pointers                                                                                                  | Same correct approach, `O(n log n)`                             |
+> | Choose k arbitrary adjacent original elements                                                                          | Incorrect; best set need not be adjacent before sorting         |
+> | Source sorting methods take vector by value, so input-copy storage is `O(n)`; brute uses a recursive subset selection. |
 
 ## Flowchart
 
@@ -46,11 +48,12 @@ Sorted निवडलेल्या कोणत्याही `k` valuesच�
 > **मराठी:** मुख्य observation समजल्यावर algorithm चे steps लक्षात ठेवणे सोपे होते.
 > `minimumDifference_sorting` early-returns for `k≤1`, sorts its copy, then minimizes `nums[i+k-1]-nums[i]`. `minimumDifference_twoPointers` compares `right-left` while both advance. `minimumDifference_bruteforce` picks/skips values and evaluates every size-k subset. `main` skips brute for large arrays.
 > Dry run (`[9,4,1,7]`, `k=2`):
+>
 > | Sorted window | Difference |
-> |---|---:|
-> | `[1,4]` | 3 |
-> | `[4,7]` | 3 |
-> | `[7,9]` | 2 |
+> | ------------- | ---------: |
+> | `[1,4]`       |          3 |
+> | `[4,7]`       |          3 |
+> | `[7,9]`       |          2 |
 
 ## Edge cases
 

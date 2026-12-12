@@ -14,11 +14,12 @@ Use available digits to form every distinct three-digit even number. A digit can
 ## 3. Pattern identification + cheat sheet
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
-> | Clue | Pattern |
-> |---|---|
-> | Tiny fixed output domain (100–999) | Enumerate candidates |
-> | Reuse limited by multiplicity | Frequency array |
-> | Distinct sorted answers | Ordered set or ascending scan |
+>
+> | Clue                               | Pattern                       |
+> | ---------------------------------- | ----------------------------- |
+> | Tiny fixed output domain (100–999) | Enumerate candidates          |
+> | Reuse limited by multiplicity      | Frequency array               |
+> | Distinct sorted answers            | Ordered set or ascending scan |
 
 ## 4. Approaches
 

@@ -34,13 +34,14 @@ Quickly revise the source's three ways to reverse a non-negative decimal integer
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > For `n = 1200`, preserve the original while extracting and appending digits:
-> | Input | State | Action | Result |
-> |---|---|---|---|
-> | `n = 1200` | Working `n=1200`, reversed `0` | Extract `n % 10` | Digit `0` |
-> | `n = 1200` | Working `n=120`, reversed `0` | Append extracted digit `0` | Reversed `0` |
-> | `n = 1200` | Working `n=12`, reversed `0` | Extract and append digit `2` | Reversed `2` |
-> | `n = 1200` | Working `n=1`, reversed `2` | Extract and append digit `1` | Reversed `21` |
-> | `n = 1200` | Working `n=0`, reversed `21` | Compute `abs(original - reversed)` | Distance `1179` |
+>
+> | Input      | State                          | Action                             | Result          |
+> | ---------- | ------------------------------ | ---------------------------------- | --------------- |
+> | `n = 1200` | Working `n=1200`, reversed `0` | Extract `n % 10`                   | Digit `0`       |
+> | `n = 1200` | Working `n=120`, reversed `0`  | Append extracted digit `0`         | Reversed `0`    |
+> | `n = 1200` | Working `n=12`, reversed `0`   | Extract and append digit `2`       | Reversed `2`    |
+> | `n = 1200` | Working `n=1`, reversed `2`    | Extract and append digit `1`       | Reversed `21`   |
+> | `n = 1200` | Working `n=0`, reversed `21`   | Compute `abs(original - reversed)` | Distance `1179` |
 
 ## 7. Pseudocode
 

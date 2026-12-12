@@ -55,10 +55,11 @@ Palindrome चे दोन्ही टोक center पासून बाह�
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > `"cbbd"`:
-> | center | kind | expansion | length | best |
-> |---:|---|---|---:|---|
-> | 1 | even (1,2) | `"bb"` then mismatch | 2 | `"bb"` |
-> | 0,1,2,3 | odd/even others | single chars or empty | ≤1 | `"bb"` |
+>
+> |  center | kind            | expansion             | length | best   |
+> | ------: | --------------- | --------------------- | -----: | ------ |
+> |       1 | even (1,2)      | `"bb"` then mismatch  |      2 | `"bb"` |
+> | 0,1,2,3 | odd/even others | single chars or empty |     ≤1 | `"bb"` |
 
 ## 9. Complexity
 

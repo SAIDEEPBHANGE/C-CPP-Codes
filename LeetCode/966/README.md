@@ -16,11 +16,12 @@ Source: `966.cpp`; `spellchecker(wordlist, queries)`.
 
 > **मराठी:** या clues मुळे योग्य pattern ओळखता येतो; constraints आणि relations नीट तपासा.
 > Ordered matching rules suggest layered hash indexes keyed by normalized forms.
-> | Priority | Key/index |
-> |---|---|
-> | 1 | Exact word set |
-> | 2 | Lowercase word → first original spelling |
-> | 3 | Lowercase with vowels masked → first original spelling |
+>
+> | Priority | Key/index                                              |
+> | -------- | ------------------------------------------------------ |
+> | 1        | Exact word set                                         |
+> | 2        | Lowercase word → first original spelling               |
+> | 3        | Lowercase with vowels masked → first original spelling |
 
 ## 4. Approaches
 
@@ -62,11 +63,12 @@ The order is part of the specification; do not merge these three checks.
 ## 8. Dry run
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
-> | Query | Exact? | Lowercase key | Masked key | Result |
-> |---|---|---|---|---|
-> | `Kite` | no | `kite` → `KiTe` | — | `KiTe` |
-> | `HARE` | no | `hare` → `hare` | — | `hare` |
-> | `Hear` | no | absent | `h**r` absent | `""` |
+>
+> | Query  | Exact? | Lowercase key   | Masked key    | Result |
+> | ------ | ------ | --------------- | ------------- | ------ |
+> | `Kite` | no     | `kite` → `KiTe` | —             | `KiTe` |
+> | `HARE` | no     | `hare` → `hare` | —             | `hare` |
+> | `Hear` | no     | absent          | `h**r` absent | `""`   |
 
 ## 9. Complexity
 

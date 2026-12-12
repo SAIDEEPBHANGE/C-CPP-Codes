@@ -33,13 +33,14 @@ Visit each value and insert `k` into an `unordered_set` when a match is found. S
 
 > **मराठी:** प्रत्येक महत्त्वाच्या step नंतर variable ची value trace करा.
 > For `nums = {1, 3, 3, 5}`, `k = 3`, trace the scan and set:
-> | Input | State | Action | Result |
-> |---|---|---|---|
-> | `1`, `k=3` | Set `{}` | Compare; values differ | Set remains `{}` |
-> | First `3`, `k=3` | Set `{}` | Match; insert `k` | Set becomes `{3}` |
+>
+> | Input             | State     | Action                      | Result            |
+> | ----------------- | --------- | --------------------------- | ----------------- |
+> | `1`, `k=3`        | Set `{}`  | Compare; values differ      | Set remains `{}`  |
+> | First `3`, `k=3`  | Set `{}`  | Match; insert `k`           | Set becomes `{3}` |
 > | Second `3`, `k=3` | Set `{3}` | Match; insert duplicate `k` | Set remains `{3}` |
-> | `5`, `k=3` | Set `{3}` | Compare; values differ | Set remains `{3}` |
-> | End of input | Set `{3}` | Return set size | Result `1` |
+> | `5`, `k=3`        | Set `{3}` | Compare; values differ      | Set remains `{3}` |
+> | End of input      | Set `{3}` | Return set size             | Result `1`        |
 
 ## 7. Pseudocode
 
